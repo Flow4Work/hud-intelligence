@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-29",
+  "source": "https://www.hud.ai/",
+  "sourceRead": "2026-12-29T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 22297355,
+  "perkOpens": 4831034,
+  "registeredUsers": 22297355,
+  "livePerks": 13764,
+  "monthlyVisitors": 83460,
+  "monthlyOpens": 0,
+  "catalogueCount": 8,
+  "top": [
+    [
+      "hud ai",
+      2130
+    ],
+    [
+      "ai hud",
+      470
+    ],
+    [
+      "hud ai arxiv papers",
+      170
+    ],
+    [
+      "hud data buy ai",
+      120
+    ],
+    [
+      "hud platform and marketplace for rl environments and ai data",
+      400
+    ]
+  ],
+  "issues": [
+    {
+      "id": "no-public-pricing",
+      "severity": "high",
+      "url": "https://www.hud.ai/pricing",
+      "title": "No public pricing page; /pricing is a 404 and plans live only inside the docs",
+      "titleKo": "공개 요금 페이지 없음: /pricing은 404이고 요금제는 문서 안에만 존재",
+      "reproduce": "Open https://www.hud.ai/pricing, then scan the header and footer navigation for a Pricing link.",
+      "reproduceKo": "https://www.hud.ai/pricing 를 열고, 상단·하단 내비게이션에서 Pricing 링크를 찾아봅니다.",
+      "observed": "/pricing returns HTTP 404. The header lists only Research, Products, Docs, Blog, About, Careers, Contact (plus Log in / Sign up) and the footer groups Products/Resources/Company with no Pricing entry. The only plan table found is docs.hud.ai/platform/billing.md: Pay as you go (no subscription), Pro $50/mo, Enterprise custom.",
+      "observedKo": "/pricing는 HTTP 404를 반환합니다. 상단에는 Research·Products·Docs·Blog·About·Careers·Contact(및 로그인/가입)만 있고, 하단의 Products/Resources/Company 어디에도 Pricing 항목이 없습니다. 요금제 표는 docs.hud.ai/platform/billing.md에만 있습니다: Pay as you go(구독 없음), Pro 월 $50, Enterprise 별도 협의.",
+      "impact": "Self-serve visitors who compare evaluation/data vendors (Braintrust publishes $0/$249, Confident AI $0/$200, Scale and Surge stay sales-led) cannot self-qualify on HUD and must contact sales or dig into docs, which weakens the 'start building for free' funnel.",
+      "impactKo": "평가·데이터 벤더를 비교하는 셀프서브 방문자(Braintrust는 $0/$249, Confident AI는 $0/$200를 공개, Scale·Surge는 영업 주도)가 HUD에서 스스로 적합성을 판단할 수 없어 영업 문의나 문서 탐색으로 이탈하며, '무료로 시작' 퍼널이 약해집니다.",
+      "recommendation": "Add a /pricing page with the three plans, credit mechanics and limits, and link it in the header and footer.",
+      "recommendationKo": "세 가지 요금제·크레딧 과금 방식·한도를 정리한 /pricing 페이지를 만들고 상단·하단 내비게이션에 링크하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "datavendor-brand-split",
+      "severity": "medium",
+      "url": "https://www.hud.ai/",
+      "title": "DataVendor is a second brand on a second domain and the homepage has to explain the relationship",
+      "titleKo": "DataVendor가 별도 도메인의 두 번째 브랜드라 홈페이지가 둘의 관계를 직접 설명",
+      "reproduce": "On https://www.hud.ai/ click 'Explore DataVendor' or the footer 'DataVendor' link, then read the homepage FAQ.",
+      "reproduceKo": "https://www.hud.ai/ 에서 'Explore DataVendor' 또는 하단 'DataVendor' 링크를 누르고, 홈페이지 FAQ를 읽어봅니다.",
+      "observed": "Every DataVendor link points to the separate domain datavendor.ai and opens in a new tab. The homepage FAQ itself opens with 'What is HUD?' followed by 'How is DataVendor related to HUD?', and the earnings dashboard shown on hud.ai ('Earnings this month $112,650', 'List them on DataVendor') is only a product illustration while listings actually happen on datavendor.ai.",
+      "observedKo": "모든 DataVendor 링크가 별도 도메인 datavendor.ai로 연결되며 새 탭으로 열립니다. 홈페이지 FAQ가 'What is HUD?'에 이어 'How is DataVendor related to HUD?'를 먼저 다루고, hud.ai에 표시된 수익 대시보드('Earnings this month $112,650', 'List them on DataVendor')는 제품 예시일 뿐 실제 등록은 datavendor.ai에서 이뤄집니다.",
+      "impact": "Data owners and buyers landing on either domain must learn two product names, and sign-up, SEO authority and trust signals are split between hud.ai and datavendor.ai.",
+      "impactKo": "어느 도메인으로 유입된 데이터 보유자·구매자 모두 두 개의 제품명을 익혀야 하고, 가입·SEO 권한·신뢰 신호가 hud.ai와 datavendor.ai로 나뉩니다.",
+      "recommendation": "Use one shared navigation and a persistent 'HUD Platform + DataVendor' lockup, cross-link both ways, and repeat the one-line relationship on every hero.",
+      "recommendationKo": "공통 내비게이션과 'HUD Platform + DataVendor' 병기 로고를 쓰고, 양방향 상호 링크와 함께 모든 히어로에 관계를 한 줄로 반복하세요.",
+      "screenshot": null
+    },
+    {
+      "id": "three-positioning-headlines",
+      "severity": "medium",
+      "url": "https://www.hud.ai/",
+      "title": "Three different category headlines across the page title, H1 and docs",
+      "titleKo": "페이지 타이틀·H1·문서가 서로 다른 세 가지 카테고리 문구를 사용",
+      "reproduce": "Load https://www.hud.ai/ and compare the browser tab title, the H1 and the first docs page.",
+      "reproduceKo": "https://www.hud.ai/ 를 열어 브라우저 탭 제목, H1, 문서 첫 페이지를 비교합니다.",
+      "observed": "The <title> is 'HUD - AI Agent Evaluation & RL Training Platform', the H1 is 'The ecosystem for training data teams.' with the subline 'A marketplace for proprietary datasets and RL environments, and the tools to build, run, and assess your own.', while docs.hud.ai/introduction opens with 'Build reinforcement learning tasks, evaluate models, and verify rewards on HUD' (the domains report title is 'HUD — Build RL environments').",
+      "observedKo": "<title>은 'HUD - AI Agent Evaluation & RL Training Platform', H1은 'The ecosystem for training data teams.'이고 부제는 'A marketplace for proprietary datasets and RL environments, and the tools to build, run, and assess your own.'입니다. 반면 docs.hud.ai 소개 페이지는 'Build reinforcement learning tasks, evaluate models, and verify rewards on HUD'로 시작합니다(도메인 리포트 제목은 'HUD — Build RL environments').",
+      "impact": "A first-time buyer sees an 'ecosystem', an 'evaluation & RL training platform' and a 'marketplace' in the first screen, so the category is ambiguous in search snippets, link previews and sales conversations.",
+      "impactKo": "첫 화면에서 '생태계', '평가·RL 트레이닝 플랫폼', '마켓플레이스'가 동시에 보여 검색 스니펫·링크 미리보기·영업 대화에서 카테고리가 모호해집니다.",
+      "recommendation": "Pick one canonical category sentence and use it in <title>, H1, meta description and docs intro; keep 'marketplace' as a second clause.",
+      "recommendationKo": "하나의 표준 카테고리 문장을 정해 <title>, H1, 메타 설명, 문서 소개에 동일하게 쓰고 '마켓플레이스'는 뒤 절로 두세요.",
+      "screenshot": null
+    },
+    {
+      "id": "free-cta-vs-prepaid-credits",
+      "severity": "medium",
+      "url": "https://docs.hud.ai/platform/billing.md",
+      "title": "'Start building for free' CTA meets a prepaid-credit plan table with no free plan",
+      "titleKo": "'무료로 시작' CTA와 무료 요금제가 없는 선불 크레딧 요금표의 불일치",
+      "reproduce": "Compare the homepage call to action 'Start building for free. No credit card required.' with the Plans table at https://docs.hud.ai/platform/billing.md.",
+      "reproduceKo": "홈페이지 CTA 'Start building for free. No credit card required.'와 https://docs.hud.ai/platform/billing.md 의 Plans 표를 비교합니다.",
+      "observed": "The homepage repeats 'Create your first environment in minutes. No credit card required. Start building for free.' but the billing docs list only Pay as you go, Pro ($50/mo) and Enterprise, state 'HUD bills in prepaid credits denominated in US dollars' and that credits are bought with a card for at least $10; no free plan or trial credit amount is documented on that page.",
+      "observedKo": "홈페이지는 'Create your first environment in minutes. No credit card required. Start building for free.'를 반복하지만, 결제 문서의 요금제는 Pay as you go·Pro(월 $50)·Enterprise뿐이고 'HUD bills in prepaid credits denominated in US dollars', 크레딧은 카드로 최소 $10부터 구매한다고 안내합니다. 해당 페이지에는 무료 요금제나 체험 크레딧 금액이 없습니다.",
+      "impact": "Users who sign up expecting a free tier can hit a prepaid-credit requirement before running a single task, which undercuts trust at the exact moment HUD asks them to create their first environment.",
+      "impactKo": "무료 요금제를 기대하고 가입한 사용자가 첫 태스크를 돌리기도 전에 선불 크레딧 요구에 부딪혀, 첫 환경을 만들라고 요청하는 시점에 신뢰가 떨어집니다.",
+      "recommendation": "State exactly what is free (trial credits, limits) next to the CTA and add a 'Free' row to the plans table, or change the CTA to 'No subscription needed'.",
+      "recommendationKo": "CTA 옆에 무엇이 무료인지(체험 크레딧·한도)를 명시하고 요금표에 'Free' 행을 추가하거나, CTA를 'No subscription needed'로 바꾸세요.",
+      "screenshot": null
+    },
+    {
+      "id": "footer-careers-bare-number",
+      "severity": "low",
+      "url": "https://www.hud.ai/",
+      "title": "Footer renders 'Careers 33' as an unlabeled number",
+      "titleKo": "하단 푸터에 'Careers 33'이라는 설명 없는 숫자가 노출",
+      "reproduce": "Scroll to the footer of https://www.hud.ai/ and look at the Company column.",
+      "reproduceKo": "https://www.hud.ai/ 하단 푸터의 Company 열을 확인합니다.",
+      "observed": "The footer text reads 'About Careers 33 Help Contact' with the 33 shown as a bare count beside Careers; the careers page confirms 33 roles across Engineering & Research (12), GTM (12), Marketing & Communications (1), Operations (2), Design & Product (5) and Other (1).",
+      "observedKo": "푸터 텍스트가 'About Careers 33 Help Contact'로 표시되어 Careers 옆에 숫자 33만 붙어 있습니다. 채용 페이지 기준 총 33개 공고(Engineering & Research 12, GTM 12, Marketing & Communications 1, Operations 2, Design & Product 5, Other 1)입니다.",
+      "impact": "Visitors read a stray number with no unit, so the hiring signal (a 24-person company hiring 33 roles) is lost or looks like a UI bug.",
+      "impactKo": "단위 없는 숫자로 보여 채용 신호(24명 규모 회사가 33개 직무 채용)가 전달되지 않거나 UI 오류처럼 보입니다.",
+      "recommendation": "Label it 'Careers · 33 open roles' or drop the number from the footer.",
+      "recommendationKo": "'Careers · 33 open roles'로 표기하거나 푸터에서 숫자를 빼세요.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "inference calls",
+      "labelKo": "추론 호출 수",
+      "display": "22,297,355",
+      "value": 22297355,
+      "sourceUrl": "https://www.hud.ai/",
+      "quote": "22,297,355 Inference calls"
+    },
+    {
+      "label": "task runs",
+      "labelKo": "태스크 실행 수",
+      "display": "4,831,034",
+      "value": 4831034,
+      "sourceUrl": "https://www.hud.ai/",
+      "quote": "4,831,034 Task runs"
+    },
+    {
+      "label": "environments built",
+      "labelKo": "구축된 환경 수",
+      "display": "13,764",
+      "value": 13764,
+      "sourceUrl": "https://www.hud.ai/",
+      "quote": "13,764 Environments built"
+    },
+    {
+      "label": "businesses using HUD",
+      "labelKo": "HUD 사용 기업",
+      "display": "50+",
+      "value": 50,
+      "sourceUrl": "https://www.ycombinator.com/companies/hud",
+      "quote": "Over 50 businesses use HUD to build RL environments, sell them to AI labs, or train their own models from them."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "inference calls",
+    "registeredUsersKo": "추론 호출 수",
+    "perkOpensEn": "task runs",
+    "perkOpensKo": "태스크 실행 수",
+    "livePerksEn": "environments built",
+    "livePerksKo": "구축된 환경 수",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

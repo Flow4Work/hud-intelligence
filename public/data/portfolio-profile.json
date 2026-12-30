@@ -1,0 +1,21 @@
+{
+  "brand": "HUD",
+  "domain": "hud.ai",
+  "markets": [
+    "US",
+    "SEA"
+  ],
+  "jobRole": "Product Manager, Platform",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-29T13:01:56.237Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

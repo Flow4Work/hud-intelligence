@@ -1,0 +1,2067 @@
+{
+  "briefing": {},
+  "proposals": [
+    {
+      "id": "review-fix-list",
+      "topic": {
+        "en": "Review feedback",
+        "ko": "리뷰 피드백"
+      },
+      "title": {
+        "en": "Turn every review into a fix list",
+        "ko": "판정을 수정 목록으로"
+      },
+      "problem": {
+        "en": "Rejected vendors get a verdict, not the grader case behind it, so they resubmit the same mistake.",
+        "ko": "반려된 벤더는 판정만 받고 채점기 근거를 못 받아 같은 실수를 다시 제출합니다."
+      },
+      "feature": {
+        "en": "Every review returns a scored rubric: what passed, what the grader failed, and the next fix.",
+        "ko": "리뷰마다 점수 루브릭과 통과·실패 항목, 다음 수정 하나를 함께 돌려줍니다."
+      },
+      "how": [
+        {
+          "en": "Score each submission on one shared rubric and attach the failing grader case.",
+          "ko": "같은 루브릭으로 제출물을 채점하고 실패한 채점 사례를 붙입니다."
+        },
+        {
+          "en": "Give one next fix, a revision window, and a re-review on the same checks.",
+          "ko": "다음 수정 하나와 수정 기간, 같은 검사를 다시 돌리는 재심을 줍니다."
+        }
+      ],
+      "flow": {
+        "en": "Review → fix list → resubmit → verified",
+        "ko": "리뷰 → 수정 목록 → 재제출 → 검증"
+      },
+      "success": {
+        "en": "Re-review pass rate",
+        "ko": "재심 통과율"
+      },
+      "validation": {
+        "en": "4-week vendor pilot",
+        "ko": "4주 벤더 시험"
+      },
+      "planTask": {
+        "id": "pm-review-fix-list",
+        "en": "Ship scored review feedback for vendors",
+        "ko": "벤더 리뷰 피드백 점수화 배포",
+        "kind": "building",
+        "phase": 1,
+        "start": 12,
+        "end": 30,
+        "stepsEn": [
+          "Write one rubric that every reviewer and QA agent scores against.",
+          "Send each vendor the rubric, the failing case and one next fix.",
+          "Re-run the same checks on the revision and mark the listing verified."
+        ],
+        "stepsKo": [
+          "모든 리뷰어와 QA 에이전트가 같은 루브릭으로 채점하게 만듭니다.",
+          "벤더마다 루브릭, 실패 사례, 다음 수정 하나를 보냅니다.",
+          "수정본에 같은 검사를 다시 돌리고 통과하면 등록을 검증 상태로 바꿉니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "In daytona-rl fix_calc the reward is 1.0 while calc.py stays broken because the test file is editable.",
+            "ko": "daytona-rl fix_calc 환경은 테스트 파일을 수정할 수 있어 calc.py가 고쳐지지 않아도 보상이 1.0입니다."
+          },
+          "source": "GitHub · Issue #736",
+          "url": "https://github.com/hud-evals/hud-python/issues/736",
+          "domain": "github.com",
+          "logo": "/brands/pm/logo-github-com.png"
+        },
+        {
+          "quote": {
+            "en": "An agent can drop a failed run from Job.reward by making the hidden tests exit before writing JUnit XML.",
+            "ko": "에이전트가 숨은 테스트를 JUnit XML 작성 전에 종료시켜 실패한 실행을 Job.reward에서 숨길 수 있습니다."
+          },
+          "source": "GitHub · Issue #737",
+          "url": "https://github.com/hud-evals/hud-python/issues/737",
+          "domain": "github.com",
+          "logo": "/brands/pm/logo-github-com.png"
+        },
+        {
+          "quote": {
+            "en": "After 70+ hours on the transcription project, QA decisions contradicted the guidelines and there was no effective dispute mechanism.",
+            "ko": "70시간 넘게 일한 뒤 가이드라인과 상충하는 QA 판정을 받았고, 실효성 있는 이의 절차가 없었습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b16b1247e9cbf808de52b53",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Alignerr pays less than owed and late, and removes people from projects without notice after positively reviewed work.",
+            "ko": "받아야 할 금액보다 적고 늦게 지급하며, 좋은 평가를 받은 작업 뒤에도 예고 없이 프로젝트에서 뺍니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b32b5a006e7bac428d84c5c",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "A fix list with every verdict",
+          "ko": "판정마다 수정 목록"
+        },
+        "problem": {
+          "en": "Rejected vendors are told no, not what to fix.",
+          "ko": "반려된 벤더는 무엇을 고칠지 모릅니다."
+        },
+        "opportunity": {
+          "en": "Each review returns a rubric and one next fix.",
+          "ko": "리뷰마다 루브릭과 다음 수정 하나를 줍니다."
+        },
+        "detail": {
+          "en": "Users posted that graders give a perfect score while the task stays broken. With a fix list on every verdict, they can resubmit against a clear rubric.",
+          "ko": "유저들은 채점기가 망가진 과제에 만점을 준다고 게시했습니다. 이에 따라, 판정마다 수정 목록을 주는 해결책을 통해 같은 실수를 줄일 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "Labelbox",
+          "domain": "labelbox.com",
+          "logo": ""
+        },
+        {
+          "name": "Snorkel AI",
+          "domain": "snorkel.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Vendor quality lead",
+            "ko": "벤더 품질 담당"
+          },
+          "sub": {
+            "en": "revisions that pass",
+            "ko": "통과하는 수정본"
+          },
+          "activity": {
+            "en": "Scores every submission on one rubric, explains the failing grader case and re-checks the vendor's revision.",
+            "ko": "한 루브릭으로 제출물을 채점하고 실패한 채점 사례를 설명한 뒤, 수정본에 같은 검사를 다시 돌립니다."
+          }
+        },
+        "children": [
+          {
+            "id": "rubric-score",
+            "name": {
+              "en": "Rubric scoring",
+              "ko": "루브릭 채점"
+            },
+            "activity": {
+              "en": "Scores each listing on task clarity, test coverage, grader fit and reward-hacking risk.",
+              "ko": "과제 명확성, 테스트 범위, 채점기 적합성, 리워드 해킹 위험을 점수로 매깁니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "grader-audit",
+            "name": {
+              "en": "Grader audit",
+              "ko": "채점기 감사"
+            },
+            "activity": {
+              "en": "Runs QA agents over failed traces to separate a bad answer from a bad grader.",
+              "ko": "QA 에이전트로 실패 트레이스를 훑어 오답과 채점기 오류를 나눕니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "fix-list",
+            "name": {
+              "en": "Fix list",
+              "ko": "수정 목록"
+            },
+            "activity": {
+              "en": "Sends the vendor what passed, what failed and the one next fix with a revision window.",
+              "ko": "통과·실패 항목과 다음 수정 하나를 수정 기간과 함께 벤더에게 보냅니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "re-review",
+            "name": {
+              "en": "Re-review queue",
+              "ko": "재심 대기열"
+            },
+            "activity": {
+              "en": "Queues the revision, re-runs the same checks and alerts the reviewer when it is ready.",
+              "ko": "수정본을 대기열에 넣고 같은 검사를 다시 돌린 뒤 준비되면 리뷰어에게 알립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Scored rubric, failing case, fix window and re-review.",
+              "ko": "점수 루브릭, 실패 사례, 수정 기간, 재심."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "First 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Review feedback v1",
+              "ko": "리뷰 피드백 v1"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One rubric with pass or fail per criterion",
+                  "ko": "기준별 통과·실패가 적힌 루브릭"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Failing grader case attached to each verdict",
+                  "ko": "판정마다 붙는 실패 채점 사례"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Re-review that re-runs the same checks",
+                  "ko": "같은 검사를 다시 돌리는 재심"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Vendor score trend over time",
+                  "ko": "시간에 따른 벤더 점수 추이"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of revised submissions that pass re-review.",
+              "ko": "수정본이 재심을 통과하는 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "60% pass on first re-review",
+              "ko": "첫 재심 통과 60%"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Re-review pass rate",
+              "ko": "재심 통과율"
+            },
+            "cardDesc": {
+              "en": "Revisions that pass",
+              "ko": "수정본 통과 비율"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Half of rejected tasks pass re-review",
+                  "ko": "반려 과제 절반이 첫 재심에서 통과"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted only after the same checks re-run",
+                  "ko": "같은 검사를 다시 돌린 경우만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Split by vendor and by failure type",
+                  "ko": "벤더별·실패 유형별로 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Four-week pilot with new vendors and one reviewer pod.",
+              "ko": "신규 벤더와 리뷰어 조 한 곳으로 4주간 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "4 weeks · 2 vendor cohorts",
+              "ko": "4주 · 벤더 2개군"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Vendor pilot",
+              "ko": "벤더 파일럿"
+            },
+            "cardDesc": {
+              "en": "2 cohorts, 4 weeks",
+              "ko": "2개군, 4주"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 1-2: score 20 rejected tasks",
+                  "ko": "1~2주: 반려 과제 20건 채점"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 3-4: send fix lists, re-run checks",
+                  "ko": "3~4주: 수정 목록 발송 후 재검사"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Keep it if the pass rate doubles",
+                  "ko": "재심 통과율이 두 배면 유지"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Vendors argue with the rubric",
+              "ko": "벤더가 루브릭에 이의 제기"
+            },
+            "fix": {
+              "en": "Publish the rubric before submission.",
+              "ko": "제출 전에 루브릭을 공개합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Reviewers score tasks differently",
+              "ko": "리뷰어마다 점수가 다름"
+            },
+            "fix": {
+              "en": "QA agents sample reviewer scores weekly.",
+              "ko": "QA 에이전트가 매주 표본 검사합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "The vendor sees what failed, fixes it once and the listing is marked verified.",
+          "ko": "벤더가 무엇이 실패했는지 보고 한 번에 고치면 등록이 검증 상태로 바뀝니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A vendor submits a task",
+              "ko": "벤더가 과제를 제출합니다"
+            },
+            "description": {
+              "en": "The task goes through its first review. Every criterion is scored and any failing grader case is kept.",
+              "ko": "과제가 첫 리뷰를 거칩니다. 기준마다 점수가 매겨지고 실패한 채점 사례가 남습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Did the review pass?",
+              "ko": "리뷰를 통과했나요?"
+            },
+            "description": {
+              "en": "If the rubric score is above the bar the listing is verified. If not, the vendor gets a fix list instead of a bare no.",
+              "ko": "루브릭 점수가 기준을 넘으면 등록이 검증됩니다. 아니면 벤더는 그냥 반려가 아니라 수정 목록을 받습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Fix once and re-review",
+              "ko": "한 번 고치고 다시 심사"
+            },
+            "description": {
+              "en": "The vendor fixes the named item and resubmits. The same checks re-run, QA agents audit again and the listing returns to verified.",
+              "ko": "벤더가 지목된 항목을 고쳐 다시 냅니다. 같은 검사를 다시 돌리고 QA 에이전트가 재감사한 뒤 등록이 검증으로 돌아옵니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Vendor submits",
+              "ko": "벤더 제출"
+            },
+            "note": {
+              "en": "After first review",
+              "ko": "첫 리뷰 뒤"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Passed review?",
+              "ko": "리뷰 통과?"
+            },
+            "note": {
+              "en": "Rubric score and grader",
+              "ko": "루브릭 점수·채점기"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Listing verified",
+              "ko": "등록 검증됨"
+            },
+            "note": {
+              "en": "Vendor sees rubric",
+              "ko": "벤더가 루브릭 확인"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "branch",
+            "type": "page",
+            "label": {
+              "en": "Fix list opened",
+              "ko": "수정 목록 열림"
+            },
+            "note": {
+              "en": "What failed and why",
+              "ko": "실패 항목과 이유"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Fix and resubmit",
+              "ko": "수정 후 재제출"
+            },
+            "note": {
+              "en": "One next fix",
+              "ko": "다음 수정 하나"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "act2",
+            "type": "action",
+            "label": {
+              "en": "Re-run checks",
+              "ko": "검사 재실행"
+            },
+            "note": {
+              "en": "QA agent audits again",
+              "ko": "QA 에이전트 재감사"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Audit grader",
+              "ko": "채점기 감사"
+            },
+            "note": {
+              "en": "QA agents",
+              "ko": "QA 에이전트"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "branch",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "branch",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "act2"
+          },
+          {
+            "from": "act2",
+            "to": "done",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Re-review pass rate",
+            "ko": "재심 통과율"
+          },
+          "activity": {
+            "en": "Share of revised submissions that pass the next review.",
+            "ko": "수정 제출물이 다음 리뷰를 통과한 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-pass",
+            "name": {
+              "en": "Pass after first fix",
+              "ko": "첫 수정 후 통과"
+            },
+            "activity": {
+              "en": "Revisions approved on the first re-review, by vendor.",
+              "ko": "첫 재심에서 승인된 수정본을 벤더별로 셉니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "Rubric A/B test",
+              "ko": "루브릭 A/B 시험"
+            },
+            "activity": {
+              "en": "Tests a three-line rubric against the full report on pass rates.",
+              "ko": "세 줄 루브릭과 전체 리포트 중 통과율이 높은 쪽을 봅니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-views",
+            "name": {
+              "en": "Feedback opens",
+              "ko": "피드백 열람"
+            },
+            "activity": {
+              "en": "Feedback pages vendors open and the fix item they click.",
+              "ko": "벤더가 연 피드백 페이지와 누른 수정 항목을 봅니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-note",
+            "name": {
+              "en": "Weekly quality note",
+              "ko": "주간 품질 알림"
+            },
+            "activity": {
+              "en": "Posts review pass rate and stalled revisions to the team channel.",
+              "ko": "리뷰 통과율과 멈춘 수정본을 팀 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "environment-trust-card",
+      "topic": {
+        "en": "Buyer trust",
+        "ko": "구매 신뢰"
+      },
+      "title": {
+        "en": "Trust cards for every environment",
+        "ko": "환경마다 신뢰 카드"
+      },
+      "problem": {
+        "en": "Buyers cannot tell a working environment from a broken one; an audit found bugs in 42.9% of 21 sampled.",
+        "ko": "구매자는 정상 환경과 고장 난 환경을 구분 못 하고, 감사에서 표본 21개 중 42.9%에서 버그가 나왔습니다."
+      },
+      "feature": {
+        "en": "Every listing shows a test pass rate, a grader audit, one sample task and a clear price.",
+        "ko": "모든 등록 환경에 테스트 통과율, 채점기 감사 결과, 샘플 과제, 가격을 붙입니다."
+      },
+      "how": [
+        {
+          "en": "Run each listed environment through one standard test set and a grader audit.",
+          "ko": "등록 환경마다 표준 테스트 한 벌과 QA 에이전트 채점 감사를 돌립니다."
+        },
+        {
+          "en": "Publish a comparable card and a sample task a lab can open first.",
+          "ko": "랩이 접근 요청 전에 열어 볼 비교 카드와 샘플 과제를 공개합니다."
+        }
+      ],
+      "flow": {
+        "en": "Listing → audit → trust card → access",
+        "ko": "등록 → 감사 → 신뢰 카드 → 접근"
+      },
+      "success": {
+        "en": "Listings with a full card",
+        "ko": "카드 채운 등록 비중"
+      },
+      "validation": {
+        "en": "2-week buyer test",
+        "ko": "2주 구매자 시험"
+      },
+      "planTask": {
+        "id": "pm-environment-trust-card",
+        "en": "Publish trust cards on every environment listing",
+        "ko": "환경 등록마다 신뢰 카드 공개",
+        "kind": "building",
+        "phase": 2,
+        "start": 22,
+        "end": 44,
+        "stepsEn": [
+          "Pick the fields a buyer compares first and one standard test set.",
+          "Run tests and a QA agent grader audit on the top 30 listings.",
+          "Publish the card and sample task, then measure access requests per listing."
+        ],
+        "stepsKo": [
+          "구매자가 먼저 보는 항목과 표준 테스트 한 벌을 정합니다.",
+          "상위 등록 30개의 테스트와 QA 에이전트 채점 감사를 돌립니다.",
+          "카드와 샘플 과제를 공개하고 등록당 접근 요청을 측정합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "I mapped 39 companies selling RL environments for LLM agents: only two publish a price.",
+            "ko": "RL 환경을 파는 회사 39곳을 정리했는데, 가격을 공개한 곳은 두 곳뿐이었습니다."
+          },
+          "source": "Reddit · r/reinforcementlearning",
+          "url": "https://www.reddit.com/r/reinforcementlearning/comments/1y0ajtp/i_mapped_39_companies_selling_rl_environments_for/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "I audited 21 live Hugging Face OpenEnv RL environments and 42.9% of them had bugs.",
+            "ko": "공개된 Hugging Face OpenEnv RL 환경 21개를 감사했더니 42.9%에서 버그가 나왔습니다."
+          },
+          "source": "Hacker News · EnvGuard audit",
+          "url": "https://news.ycombinator.com/item?id=50938750",
+          "domain": "news.ycombinator.com",
+          "logo": "/brands/pm/logo-news-ycombinator-com.png"
+        },
+        {
+          "quote": {
+            "en": "We are flooded with outreach from RL-environment vendors selling to frontier labs. Why do these companies exist?",
+            "ko": "RL 환경을 판다는 업체들의 영업 연락이 쏟아집니다. 이 회사들은 왜 존재할까요?"
+          },
+          "source": "Reddit · r/MachineLearning",
+          "url": "https://www.reddit.com/r/MachineLearning/comments/1xggw1k/what_is_the_value_proposition_of_rl_environment/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        },
+        {
+          "quote": {
+            "en": "Founders ask how hard it is to sell RL environments; commenters doubt it is a lasting business.",
+            "ko": "창업자들이 RL 환경 판매 난이도를 묻고, 댓글은 오래 갈 사업이 아니라고 말합니다."
+          },
+          "source": "Reddit · r/reinforcementlearning",
+          "url": "https://www.reddit.com/r/reinforcementlearning/comments/1uw70ur/selling_rl_environments/",
+          "domain": "reddit.com",
+          "logo": "/brands/pm/logo-reddit-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "One card to compare environments",
+          "ko": "환경 비교 카드"
+        },
+        "problem": {
+          "en": "Buyers cannot tell a good environment from a broken one.",
+          "ko": "구매자는 좋은 환경과 고장 난 환경을 구분 못 합니다."
+        },
+        "opportunity": {
+          "en": "Every listing gets a tested, measured trust card.",
+          "ko": "모든 등록 환경에 검증된 신뢰 카드를 붙입니다."
+        },
+        "detail": {
+          "en": "On Reddit, a builder mapped 39 RL vendors and found only two publish a price. With a tested card on every listing, they can compare before they ask.",
+          "ko": "레딧에서 RL 환경 업체 39곳 중 가격을 밝힌 곳이 둘뿐이라는 글이 올라왔습니다. 이에 따라, 환경마다 검증 카드를 붙이는 해결책을 통해 구매자가 믿고 비교할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Surge AI",
+          "domain": "surgehq.ai",
+          "logo": ""
+        },
+        {
+          "name": "Scale AI",
+          "domain": "scale.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Buyer trust lead",
+            "ko": "구매 신뢰 담당"
+          },
+          "sub": {
+            "en": "cards buyers compare",
+            "ko": "비교 가능한 카드"
+          },
+          "activity": {
+            "en": "Runs one standard test set and a grader audit on each listing, then publishes a comparable card.",
+            "ko": "등록마다 표준 테스트와 채점기 감사를 돌린 뒤, 샘플 과제가 있는 비교 카드를 공개합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "listing-audit",
+            "name": {
+              "en": "Listing audit",
+              "ko": "등록 감사"
+            },
+            "activity": {
+              "en": "Runs a standard test set on each listed environment and records the pass rate.",
+              "ko": "등록 환경마다 표준 테스트를 돌려 통과율을 기록합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "grader-audit",
+            "name": {
+              "en": "Grader audit",
+              "ko": "채점기 감사"
+            },
+            "activity": {
+              "en": "QA agents check each grader for false negatives and reward hacking.",
+              "ko": "QA 에이전트가 채점기의 오답 판정과 리워드 해킹을 점검합니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "card-build",
+            "name": {
+              "en": "Trust card",
+              "ko": "신뢰 카드"
+            },
+            "activity": {
+              "en": "Publishes pass rate, known issues, price and one sample task on the listing.",
+              "ko": "통과율, 알려진 문제, 가격, 샘플 과제 하나를 등록에 공개합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "card-views",
+            "name": {
+              "en": "Buyer views",
+              "ko": "구매자 열람"
+            },
+            "activity": {
+              "en": "Tracks which cards buyers open and which ones lead to an access request.",
+              "ko": "구매자가 연 카드와 접근 요청으로 이어진 카드를 추적합니다."
+            },
+            "integration": "posthog"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Pass rate, grader audit, sample task and price per listing.",
+              "ko": "등록마다 통과율, 채점기 감사, 샘플 과제, 가격."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "First 8 weeks",
+              "ko": "앞으로 8주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Trust card v1",
+              "ko": "신뢰 카드 v1"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Pass rate from one standard test set",
+                  "ko": "표준 테스트 통과율"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "QA agent grader audit result",
+                  "ko": "QA 에이전트 채점 감사 결과"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One sample task and a stated price",
+                  "ko": "샘플 과제 하나와 밝힌 가격"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Buyer reviews after a purchase",
+                  "ko": "구매 후 구매자 리뷰"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of listing views that become access requests.",
+              "ko": "등록 열람 중 접근 요청이 되는 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Double access requests",
+              "ko": "접근 요청 두 배"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Access request rate",
+              "ko": "접근 요청 전환율"
+            },
+            "cardDesc": {
+              "en": "Views that ask for access",
+              "ko": "열람 대비 요청 비율"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Access requests double on carded listings",
+                  "ko": "카드가 붙은 등록의 요청 두 배"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Only listings with a full card count",
+                  "ko": "카드를 다 채운 등록만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Compared before and after publishing",
+                  "ko": "공개 전후를 비교합니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Two-week test with six research teams and their shortlists.",
+              "ko": "리서치 팀 6곳의 후보 목록으로 2주간 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2 weeks · 6 research teams",
+              "ko": "2주 · 리서치 팀 6곳"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Buyer shortlist test",
+              "ko": "구매자 후보 시험"
+            },
+            "cardDesc": {
+              "en": "6 teams, 2 weeks",
+              "ko": "6팀, 2주"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Week 1: give teams cards and plain listings",
+                  "ko": "1주: 카드와 일반 등록 나눠 주기"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Week 2: ask which listing they request first",
+                  "ko": "2주: 먼저 요청할 등록을 묻습니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if carded listings win more requests",
+                  "ko": "카드 등록이 요청을 더 받으면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Owners refuse a failing audit",
+              "ko": "판매자가 낮은 감사 결과를 거부"
+            },
+            "fix": {
+              "en": "Let owners fix issues before publishing.",
+              "ko": "카드 공개 전에 수정 기간을 줍니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Audit lags a new listing",
+              "ko": "새 등록의 감사가 늦어짐"
+            },
+            "fix": {
+              "en": "Show an awaiting-audit state, not nothing.",
+              "ko": "숨기지 말고 감사 대기 상태로 표시합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A buyer compares tested environments on one card and asks for access with confidence.",
+          "ko": "구매자가 검증된 환경을 한 카드로 비교하고 안심하고 접근을 요청합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "An environment is listed",
+              "ko": "환경이 등록됩니다"
+            },
+            "description": {
+              "en": "The seller publishes tasks, tests and a price. The listing enters the audit queue instead of going live blind.",
+              "ko": "판매자가 과제, 테스트, 가격을 올립니다. 등록은 검증 없이 공개되지 않고 감사 대기열로 들어갑니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Did the audit pass?",
+              "ko": "감사를 통과했나요?"
+            },
+            "description": {
+              "en": "The standard test set runs and QA agents audit the grader. A clean listing earns a full card; a failing one goes back with fixes.",
+              "ko": "표준 테스트가 돌고 QA 에이전트가 채점기를 감사합니다. 깨끗한 등록은 카드를 받고, 실패한 등록은 수정 목록과 함께 돌아갑니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Buyers compare, then request",
+              "ko": "구매자가 비교하고 요청"
+            },
+            "description": {
+              "en": "Buyers see pass rate, known issues and a sample task on every card, then send an access request from the card they trust.",
+              "ko": "구매자는 카드마다 통과율, 알려진 문제, 샘플 과제를 보고 믿은 카드에서 접근을 요청합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "New listing",
+              "ko": "새 등록"
+            },
+            "note": {
+              "en": "Seller submits tasks",
+              "ko": "판매자 과제 제출"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Audit passed?",
+              "ko": "감사 통과?"
+            },
+            "note": {
+              "en": "Tests and grader audit",
+              "ko": "테스트·채점기 감사"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Trust card live",
+              "ko": "신뢰 카드 공개"
+            },
+            "note": {
+              "en": "Pass rate and price",
+              "ko": "통과율·가격"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "branch",
+            "type": "page",
+            "label": {
+              "en": "Fix list sent",
+              "ko": "수정 목록 발송"
+            },
+            "note": {
+              "en": "Failed checks named",
+              "ko": "실패 항목 명시"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Owner fixes it",
+              "ko": "판매자 수정"
+            },
+            "note": {
+              "en": "Tests and grader",
+              "ko": "테스트·채점기"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "act2",
+            "type": "action",
+            "label": {
+              "en": "Audit re-run",
+              "ko": "감사 재실행"
+            },
+            "note": {
+              "en": "Same test set",
+              "ko": "같은 테스트"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Run audit",
+              "ko": "감사 실행"
+            },
+            "note": {
+              "en": "QA agents",
+              "ko": "QA 에이전트"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "branch",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "branch",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "act2"
+          },
+          {
+            "from": "act2",
+            "to": "done",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Access request rate",
+            "ko": "접근 요청 전환율"
+          },
+          "activity": {
+            "en": "Share of listing card views that end in an access request.",
+            "ko": "카드 열람 중 접근 요청으로 이어진 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-req",
+            "name": {
+              "en": "Requests per card",
+              "ko": "카드당 요청"
+            },
+            "activity": {
+              "en": "Access requests each published card earns.",
+              "ko": "공개 카드가 받은 접근 요청 수입니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "Card layout A/B test",
+              "ko": "카드 구성 A/B 시험"
+            },
+            "activity": {
+              "en": "Tests summary-first cards against full reports.",
+              "ko": "요약 먼저인 카드와 전체 리포트를 견줍니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-views",
+            "name": {
+              "en": "Card opens",
+              "ko": "카드 열람"
+            },
+            "activity": {
+              "en": "Views of each card block and the sample task.",
+              "ko": "카드 항목과 샘플 과제의 열람 수입니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-note",
+            "name": {
+              "en": "Weekly buyer note",
+              "ko": "주간 구매자 알림"
+            },
+            "activity": {
+              "en": "Posts top cards and requests to the GTM channel.",
+              "ko": "인기 카드와 요청을 GTM 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "honest-run-status",
+      "topic": {
+        "en": "Run reliability",
+        "ko": "실행 신뢰성"
+      },
+      "title": {
+        "en": "Know which failures are real",
+        "ko": "진짜 실패만 오답으로"
+      },
+      "problem": {
+        "en": "A provider error mid-run is graded as a real zero, and crashed rollouts vanish from the job view.",
+        "ko": "실행 중 제공자 오류가 실제 0점으로 채점되고, 중간에 크래시한 롤아웃은 작업 화면에서 사라집니다."
+      },
+      "feature": {
+        "en": "Flag runner errors as errors, list crashed rollouts and show grader health on one page.",
+        "ko": "실행기 오류를 오답과 분리하고, 크래시 롤아웃 목록과 채점기 상태를 한 화면에 보여 줍니다."
+      },
+      "how": [
+        {
+          "en": "Label each run as answer, runner error, grader error or timeout before scoring.",
+          "ko": "채점 전에 각 실행을 응답·실행기 오류·채점기 오류·시간 초과로 표시합니다."
+        },
+        {
+          "en": "Show errors, crashes and QA findings on one job page with a clean retry.",
+          "ko": "오류·크래시 롤아웃·QA 결과를 작업 화면 하나에 모으고 재실행합니다."
+        }
+      ],
+      "flow": {
+        "en": "Run → error check → trace → retry",
+        "ko": "실행 → 오류 확인 → 트레이스 → 재실행"
+      },
+      "success": {
+        "en": "Errors scored as zero",
+        "ko": "오답 처리된 오류"
+      },
+      "validation": {
+        "en": "3-week team pilot",
+        "ko": "3주 팀 시험"
+      },
+      "planTask": {
+        "id": "pm-honest-run-status",
+        "en": "Separate run errors from wrong answers",
+        "ko": "실행 오류와 오답 분리",
+        "kind": "building",
+        "phase": 0,
+        "start": 6,
+        "end": 20,
+        "stepsEn": [
+          "Tag exit reasons on every run before a score is written.",
+          "Add a crashed-rollout list and an error count to the job page.",
+          "Publish a simple status and grader-health board."
+        ],
+        "stepsKo": [
+          "점수를 쓰기 전에 모든 실행에 종료 이유를 답니다.",
+          "작업 화면에 크래시 롤아웃 목록과 오류 수를 더합니다.",
+          "간단한 상태·채점기 상태 보드를 공개합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "A provider error in the middle of a run is graded as a real 0, and the job reports no errors.",
+            "ko": "실행 중 제공자 오류가 실제 0점으로 채점되고, 작업에는 오류가 없다고 보고됩니다."
+          },
+          "source": "GitHub · Issue #717",
+          "url": "https://github.com/hud-evals/hud-python/issues/717",
+          "domain": "github.com",
+          "logo": "/brands/pm/logo-github-com.png"
+        },
+        {
+          "quote": {
+            "en": "The CLI counts rollouts that crashed mid-run and were still graded, but the job view cannot list them.",
+            "ko": "중간에 크래시했지만 채점된 롤아웃을 CLI는 세지만 작업 화면에서는 볼 수 없습니다."
+          },
+          "source": "GitHub · Issue #836",
+          "url": "https://github.com/hud-evals/hud-python/issues/836",
+          "domain": "github.com",
+          "logo": "/brands/pm/logo-github-com.png"
+        },
+        {
+          "quote": {
+            "en": "Renaming a task breaks Harbor imports of earlier runs even when the task content is identical.",
+            "ko": "과제 이름만 바꿔도 내용이 같아도 이전 실행의 Harbor 가져오기가 거부됩니다."
+          },
+          "source": "GitHub · Issue #974",
+          "url": "https://github.com/hud-evals/hud-python/issues/974",
+          "domain": "github.com",
+          "logo": "/brands/pm/logo-github-com.png"
+        },
+        {
+          "quote": {
+            "en": "Model-side 429s and broken sandboxes are scored 0.0 as wrong answers and reported with exit 0.",
+            "ko": "모델 측 429와 망가진 샌드박스가 오답(0.0)으로 채점되고 exit 0으로 보고됩니다."
+          },
+          "source": "Agent Tested · 3/5",
+          "url": "https://agenttested.dev/directory/hud-sdk",
+          "domain": "agenttested.dev",
+          "logo": "/brands/pm/logo-agenttested-dev.png"
+        },
+        {
+          "quote": {
+            "en": "No status page, SLA or changelog, and a new team starts with zero credits before its first hosted run.",
+            "ko": "상태 페이지·SLA·변경 로그가 없고, 새 팀은 첫 호스팅 실행 전에 크레딧이 0입니다."
+          },
+          "source": "Anchor Terminal · 55.8/100",
+          "url": "https://www.anchorterminal.com/tools/hud",
+          "domain": "anchorterminal.com",
+          "logo": "/brands/pm/logo-anchorterminal-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Runs that say what really failed",
+          "ko": "실패 이유를 말하는 실행"
+        },
+        "problem": {
+          "en": "Runner errors and crashes are scored as wrong answers.",
+          "ko": "실행기 오류와 크래시가 오답으로 채점됩니다."
+        },
+        "opportunity": {
+          "en": "Errors, crashes and grader health in one job view.",
+          "ko": "오류·크래시·채점기 상태를 한 화면에 모읍니다."
+        },
+        "detail": {
+          "en": "Developers filed issues that mid-run provider errors are graded as a real zero. With runner errors split from wrong answers, they can trust the score.",
+          "ko": "개발자들은 실행 중 오류가 실제 0점으로 채점된다고 이슈를 올렸습니다. 이에 따라, 실행기 오류를 오답과 분리하는 해결책을 통해 진짜 점수를 확인할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-wrench.svg",
+      "competitors": [
+        {
+          "name": "Braintrust",
+          "domain": "braintrust.dev",
+          "logo": ""
+        },
+        {
+          "name": "Confident AI",
+          "domain": "confident-ai.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Run quality lead",
+            "ko": "실행 품질 담당"
+          },
+          "sub": {
+            "en": "scores teams trust",
+            "ko": "믿을 수 있는 점수"
+          },
+          "activity": {
+            "en": "Labels each run with its exit reason and separates runner and grader errors from model answers.",
+            "ko": "실행마다 종료 이유를 붙여 실행기·채점기 오류를 모델 응답과 나눕니다."
+          }
+        },
+        "children": [
+          {
+            "id": "exit-reason",
+            "name": {
+              "en": "Exit reasons",
+              "ko": "종료 이유"
+            },
+            "activity": {
+              "en": "Labels every run as answer, runner error, grader error or timeout before scoring.",
+              "ko": "채점 전에 모든 실행을 응답, 실행기 오류, 채점기 오류, 시간 초과로 표시합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "crash-list",
+            "name": {
+              "en": "Crash list",
+              "ko": "크래시 목록"
+            },
+            "activity": {
+              "en": "Lists rollouts that crashed mid-run and shows whether they were still graded.",
+              "ko": "중간에 크래시한 롤아웃을 모아 계속 채점됐는지 보여 줍니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "trace-audit",
+            "name": {
+              "en": "Trace audit",
+              "ko": "트레이스 점검"
+            },
+            "activity": {
+              "en": "QA agents review failed traces to tell a bad answer from a bad grader.",
+              "ko": "QA 에이전트가 실패 트레이스를 보고 오답과 채점기 오류를 가립니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "bug-reports",
+            "name": {
+              "en": "Bug reports",
+              "ko": "오류 제보"
+            },
+            "activity": {
+              "en": "Links each open error to the public HUD bug report that tracks it.",
+              "ko": "열린 오류마다 이를 추적하는 공개 HUD 오류 제보를 연결합니다."
+            },
+            "integration": "issues"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Exit reasons, crash list, grader health and a clean retry.",
+              "ko": "종료 이유, 크래시 목록, 채점기 상태, 깨끗한 재실행."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "First 4 weeks",
+              "ko": "앞으로 4주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Run status v1",
+              "ko": "실행 상태 v1"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Exit reason on every run before scoring",
+                  "ko": "채점 전 모든 실행에 종료 이유"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Crashed-rollout list on the job page",
+                  "ko": "작업 화면의 크래시 롤아웃 목록"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Grader-health and uptime board",
+                  "ko": "채점기 상태·가동 보드"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Automatic retry for error runs",
+                  "ko": "오류 실행 자동 재실행"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Error runs that no longer count as wrong answers.",
+              "ko": "오답으로 세지 않게 된 오류 실행 수."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Zero errors scored as zero",
+              "ko": "오답 처리 오류 0건"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Errors scored as zero",
+              "ko": "오답 처리된 오류"
+            },
+            "cardDesc": {
+              "en": "Target: none",
+              "ko": "목표: 0건"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "No runner error scored as a wrong answer",
+                  "ko": "실행기 오류를 오답으로 채점하지 않음"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "QA agents confirm each flagged run",
+                  "ko": "표시된 실행은 QA 에이전트가 확인"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Reported weekly with grader bugs",
+                  "ko": "채점기 버그와 함께 매주 보고"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Three weeks with two internal teams running weekly evals.",
+              "ko": "주간 평가를 돌리는 내부 팀 2곳과 3주간 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "3 weeks · 2 teams",
+              "ko": "3주 · 팀 2곳"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Team pilot",
+              "ko": "팀 파일럿"
+            },
+            "cardDesc": {
+              "en": "2 teams, 3 weeks",
+              "ko": "2팀, 3주"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Week 1: tag exit reasons on existing jobs",
+                  "ko": "1주: 기존 작업에 종료 이유 표시"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 2-3: compare pre/post retry scores",
+                  "ko": "2~3주: 재실행 전후 점수를 비교"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if error runs drop out of the score",
+                  "ko": "오류 실행이 점수에서 빠지면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Teams prefer the lower score",
+              "ko": "팀이 낮은 점수를 그대로 원함"
+            },
+            "fix": {
+              "en": "Keep both numbers: all runs and valid runs.",
+              "ko": "전체 실행과 유효 실행 두 숫자를 함께 둡니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "QA agents mislabel an error",
+              "ko": "QA 에이전트가 오류를 잘못 분류"
+            },
+            "fix": {
+              "en": "One-click override with the reason saved.",
+              "ko": "한 번에 고치고 사유를 저장하게 합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "Every failed run shows whether the model, the runner or the grader caused it, and only real answers are scored.",
+          "ko": "실패한 실행마다 모델·실행기·채점기 중 누가 원인인지 보이고, 진짜 응답만 채점됩니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A run finishes or fails",
+              "ko": "실행이 끝나거나 실패합니다"
+            },
+            "description": {
+              "en": "The job records how the run ended and holds the score until the exit reason is known.",
+              "ko": "작업이 실행이 어떻게 끝났는지 기록하고, 종료 이유를 알 때까지 점수를 보류합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Was it a real answer?",
+              "ko": "진짜 응답이었나요?"
+            },
+            "description": {
+              "en": "Clean answers are scored. Runner errors and crashes go to the error path with a retry, and QA agents check the grader.",
+              "ko": "정상 응답은 채점됩니다. 실행기 오류와 크래시는 재실행과 함께 오류 경로로 가고, QA 에이전트가 채점기를 확인합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Retry and keep the score honest",
+              "ko": "재실행하고 점수를 정직하게"
+            },
+            "description": {
+              "en": "The error run is retried and the job page shows both the raw and the valid score. Only valid runs stay in the result.",
+              "ko": "오류 실행을 다시 돌리고 작업 화면에 원점수와 유효 점수를 함께 보여 줍니다. 결과에는 유효 실행만 남습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Run ends",
+              "ko": "실행 종료"
+            },
+            "note": {
+              "en": "Exit code captured",
+              "ko": "종료 코드 기록"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Real answer?",
+              "ko": "진짜 응답?"
+            },
+            "note": {
+              "en": "Exit reason and timeout",
+              "ko": "종료 이유·시간 초과"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Valid score",
+              "ko": "유효 점수"
+            },
+            "note": {
+              "en": "Raw score kept too",
+              "ko": "원점수도 보관"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "branch",
+            "type": "page",
+            "label": {
+              "en": "Marked as error",
+              "ko": "오류로 표시"
+            },
+            "note": {
+              "en": "Runner or grader",
+              "ko": "실행기·채점기"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Retry the run",
+              "ko": "실행 재시도"
+            },
+            "note": {
+              "en": "Clean environment",
+              "ko": "깨끗한 환경"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "act2",
+            "type": "action",
+            "label": {
+              "en": "QA checks grader",
+              "ko": "채점기 점검"
+            },
+            "note": {
+              "en": "Agent reviews trace",
+              "ko": "에이전트 트레이스 확인"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Alert on errors",
+              "ko": "오류 알림"
+            },
+            "note": {
+              "en": "Sentry and Slack",
+              "ko": "Sentry·Slack"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "branch",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "branch",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "act2"
+          },
+          {
+            "from": "act2",
+            "to": "done",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Errors scored as zero",
+            "ko": "오답 처리된 오류"
+          },
+          "activity": {
+            "en": "Error runs still scored as wrong answers.",
+            "ko": "오류로 표시됐는데 오답으로 채점된 실행 수입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-caught",
+            "name": {
+              "en": "Errors caught early",
+              "ko": "채점 전 잡은 오류"
+            },
+            "activity": {
+              "en": "Error runs flagged before a score is written.",
+              "ko": "점수가 쓰이기 전에 표시된 오류 실행입니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "Retry A/B test",
+              "ko": "재실행 A/B 시험"
+            },
+            "activity": {
+              "en": "Tests automatic retry against manual retry on error runs.",
+              "ko": "오류 실행에서 자동 재실행과 수동 재실행을 견줍니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-alert",
+            "name": {
+              "en": "Runner error alerts",
+              "ko": "실행기 오류 알림"
+            },
+            "activity": {
+              "en": "Sends spike alerts when error runs pass a threshold.",
+              "ko": "오류 실행이 기준을 넘으면 급증 알림을 보냅니다."
+            },
+            "integration": "sentry"
+          },
+          {
+            "id": "tr-note",
+            "name": {
+              "en": "Weekly reliability note",
+              "ko": "주간 신뢰성 알림"
+            },
+            "activity": {
+              "en": "Posts error rate and open grader bugs to the team channel.",
+              "ko": "오류율과 열린 채점기 버그를 팀 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    }
+  ]
+}

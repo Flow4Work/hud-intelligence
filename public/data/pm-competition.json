@@ -1,0 +1,221 @@
+{
+  "checkedAt": "2026-12-29",
+  "ownId": "hud",
+  "title": {
+    "benchmark": {
+      "en": "Product Benchmark",
+      "ko": "제품 벤치마크"
+    },
+    "demand": {
+      "en": "AI Data Marketplace Demand",
+      "ko": "AI 데이터 마켓 수요"
+    }
+  },
+  "benchmark": {
+    "columns": [
+      {
+        "id": "hud",
+        "name": "HUD",
+        "own": true
+      },
+      {
+        "id": "labelbox",
+        "name": "Labelbox"
+      },
+      {
+        "id": "scale",
+        "name": "Scale AI"
+      },
+      {
+        "id": "surge",
+        "name": "Surge AI"
+      }
+    ],
+    "rows": [
+      {
+        "id": "self-serve-env-sdk",
+        "label": "Self-serve env SDK",
+        "labelKo": "셀프서브 환경 SDK",
+        "cells": {
+          "hud": {
+            "v": "yes",
+            "note": "Free platform with pip install hud, an SDK, community environments and Harbor task import; start building with no credit card.",
+            "noteKo": "pip install hud, SDK, 커뮤니티 환경, Harbor 과제 가져오기를 제공하는 무료 플랫폼. 카드 등록 없이 시작.",
+            "sourceUrl": "https://www.hud.ai/"
+          },
+          "labelbox": {
+            "v": "no",
+            "note": "Horizon RL environments sit behind 'Contact us'; Labelbox's self-serve Recursion product is managed agents, not an environment SDK.",
+            "noteKo": "Horizon RL 환경은 문의 판매이고, 셀프서브 Recursion은 환경 SDK가 아닌 매니지드 에이전트 제품.",
+            "sourceUrl": "https://labelbox.com/products/horizon/"
+          },
+          "scale": {
+            "v": "no",
+            "note": "Off-the-shelf data, RL environments and evals are requested via the catalog or sales ('Meet with our team'); no self-serve SDK is published.",
+            "noteKo": "RL 환경·평가·데이터는 카탈로그 요청이나 영업 문의로만 제공하며 셀프서브 SDK는 없음.",
+            "sourceUrl": "https://scale.com/pricing"
+          },
+          "surge": {
+            "v": "no",
+            "note": "RL environments, verifiers and datasets are engaged via Contact or Login; no self-serve environment SDK or free tier is published.",
+            "noteKo": "RL 환경·검증기·데이터는 문의나 로그인으로 이용하며 셀프서브 SDK나 무료 요금제는 없음.",
+            "sourceUrl": "https://www.surgehq.ai/products"
+          }
+        }
+      },
+      {
+        "id": "grader-qa-agents",
+        "label": "Grader QA agents",
+        "labelKo": "채점기 QA 에이전트",
+        "cells": {
+          "hud": {
+            "v": "yes",
+            "note": "QA agents audit every trace for grader mistakes, false negatives and positives, prompt-grader misalignment and reward hacking.",
+            "noteKo": "QA 에이전트가 모든 트레이스에서 채점 오류, 거짓 음성·양성, 프롬프트-채점기 불일치, 보상 해킹을 점검.",
+            "sourceUrl": "https://www.hud.ai/"
+          },
+          "labelbox": {
+            "v": "no",
+            "note": "Horizon ships a verifier or reward per environment and Alignerr outputs are graded and validated, but no automated grader-audit agent is named.",
+            "noteKo": "환경마다 검증기·보상을 붙이고 Alignerr 산출물은 채점·검증하지만 자동 채점기 감사 에이전트는 없음.",
+            "sourceUrl": "https://labelbox.com/products/horizon/"
+          },
+          "scale": {
+            "v": "no",
+            "note": "Datasets are built to Scale's benchmark quality standards and kept apart from benchmark test sets; no automated grader-audit agent is named.",
+            "noteKo": "벤치마크 품질 기준으로 만들고 테스트셋과 분리 보관하지만 자동 채점기 감사 에이전트는 없음.",
+            "sourceUrl": "https://scale.com/off-the-shelf-data"
+          },
+          "surge": {
+            "v": "no",
+            "note": "Surge designs verifiers and rubrics for RL environments; its product pages name no automated grader-audit agent or reward-hacking detector.",
+            "noteKo": "RL 환경용 검증기와 루브릭을 설계하지만 자동 채점기 감사나 보상 해킹 탐지 에이전트는 없음.",
+            "sourceUrl": "https://www.surgehq.ai/products"
+          }
+        }
+      },
+      {
+        "id": "list-data-for-sale",
+        "label": "List data for sale",
+        "labelKo": "데이터 판매 등록",
+        "cells": {
+          "hud": {
+            "v": "yes",
+            "note": "DataVendor public beta: 4,000+ vendors set their own prices on 50,000+ assets, buyers are vetted and access is invitation-only.",
+            "noteKo": "DataVendor 공개 베타: 4,000여 벤더가 5만여 자산의 가격을 직접 정하고 바이어는 심사 후 초대제.",
+            "sourceUrl": "https://www.hud.ai/blog/datavendor-public-beta"
+          },
+          "labelbox": {
+            "v": "partial",
+            "note": "Prism lets scientists and companies upload a data sample; Labelbox pays $1,000 to $100,000 per dataset if it fits, so sellers do not set list prices.",
+            "noteKo": "Prism에 데이터 샘플을 올리면 Labelbox가 적합 시 데이터셋당 1천~10만 달러를 지급. 판매자가 가격을 정하지는 못함.",
+            "sourceUrl": "https://labelbox.com/prism/"
+          },
+          "scale": {
+            "v": "partial",
+            "note": "A Dataset Collection Initiative and data partnerships invite owners to submit data, but no marketplace with vendor-set listing prices is published.",
+            "noteKo": "Dataset Collection Initiative와 데이터 파트너십으로 데이터를 제출받지만 벤더가 가격을 정하는 마켓플레이스는 없음.",
+            "sourceUrl": "https://scale.com/datasets"
+          },
+          "surge": {
+            "v": "no",
+            "note": "Surge sells its own expert-produced data and pays contractors $200-400/hour; no listing or licensing program for third-party company data is published.",
+            "noteKo": "자체 전문가 데이터를 팔고 계약자에게 시급 200~400달러를 지급할 뿐, 제3자 기업 데이터 등록 프로그램은 없음.",
+            "sourceUrl": "https://www.surgehq.ai/workforce"
+          }
+        }
+      },
+      {
+        "id": "vetted-expert-pool",
+        "label": "Vetted expert pool",
+        "labelKo": "검증된 전문가 풀",
+        "cells": {
+          "hud": {
+            "v": "no",
+            "note": "HUD publishes no expert network of its own; expert-authored tasks come through partners such as Toptal's ExpertCrowd, with HUD hosting the infrastructure.",
+            "noteKo": "자체 전문가 네트워크가 없고 Toptal ExpertCrowd 같은 파트너가 만든 과제를 HUD 인프라에서 실행.",
+            "sourceUrl": "https://www.hud.ai/blog/expertcrowd-swe-press-release"
+          },
+          "labelbox": {
+            "v": "yes",
+            "note": "Alignerr supplies 4M+ contributors, 50K+ PhDs and 85K licensed professionals across 200+ domains, credential-verified by skills tests.",
+            "noteKo": "Alignerr가 200개 이상 분야 기여자 400만 명 이상, 박사 5만 명 이상을 스킬 테스트로 검증해 공급.",
+            "sourceUrl": "https://labelbox.com/products/alignerr/"
+          },
+          "scale": {
+            "v": "yes",
+            "note": "Scale deploys millions of experts across 370+ fields in 117 countries, with alumni of every Ivy League school and Fortune 500 experience.",
+            "noteKo": "117개국 370개 이상 분야에 수백만 명의 전문가를 보유, 아이비리그·포춘500 출신 중심.",
+            "sourceUrl": "https://scale.com/experts"
+          },
+          "surge": {
+            "v": "yes",
+            "note": "Surge's expert workforce hires specialists at $200-400 per hour and works with OpenAI, Anthropic, Meta and Google.",
+            "noteKo": "전문가 워크포스가 시급 200~400달러로 전문 인력을 채용하고 OpenAI·앤트로픽·메타·구글과 협력.",
+            "sourceUrl": "https://www.surgehq.ai/workforce"
+          }
+        }
+      },
+      {
+        "id": "off-the-shelf-data",
+        "label": "Off-the-shelf data",
+        "labelKo": "기성 데이터셋",
+        "cells": {
+          "hud": {
+            "v": "partial",
+            "note": "DataVendor lists 50,000+ assets to buy or sample now, but public-beta buyer access is invitation-only and vendors set the prices.",
+            "noteKo": "DataVendor에 5만여 자산이 바로 구매·샘플 가능하나 공개 베타 바이어는 초대제이고 가격은 벤더가 정함.",
+            "sourceUrl": "https://www.hud.ai/blog/datavendor-public-beta"
+          },
+          "labelbox": {
+            "v": "no",
+            "note": "Labelbox offers Horizon environments and Alignerr expert-built signal, both through contact sales; no ready-made dataset catalog is published.",
+            "noteKo": "Horizon 환경과 Alignerr 전문가 시그널 모두 문의 판매이며 바로 사는 데이터셋 카탈로그는 없음.",
+            "sourceUrl": "https://labelbox.com/products/alignerr/"
+          },
+          "scale": {
+            "v": "yes",
+            "note": "Off-the-shelf frontier training data, evals and RL environments are ready to license now through the catalog, delivered in weeks.",
+            "noteKo": "프런티어 학습 데이터·평가·RL 환경을 카탈로그 요청으로 바로 라이선스하고 몇 주 안에 인도.",
+            "sourceUrl": "https://scale.com/off-the-shelf-data"
+          },
+          "surge": {
+            "v": "yes",
+            "note": "Surge sells off-the-shelf training data through its Off-the-Shelf Training and Training Lab pages, where labs train models and publish results.",
+            "noteKo": "Off-the-Shelf Training·Training Lab 페이지에서 기성 학습 데이터를 판매하며 랩이 학습 결과를 공개.",
+            "sourceUrl": "https://www.surgehq.ai/post-training"
+          }
+        }
+      }
+    ]
+  },
+  "basis": "Every cell comes from an official company page fetched on 2026-12-29 (see cells.<company>.sourceUrl); yes = stated on an official page; partial = offered with a named limitation; no = not offered on the official pages checked.",
+  "checkedPages": {
+    "hud": [
+      "https://www.hud.ai/",
+      "https://www.hud.ai/blog/datavendor-public-beta",
+      "https://www.hud.ai/blog/expertcrowd-swe-press-release",
+      "https://www.hud.ai/guides/how-ai-data-marketplaces-work"
+    ],
+    "labelbox": [
+      "https://labelbox.com/",
+      "https://labelbox.com/products/horizon/",
+      "https://labelbox.com/products/alignerr/",
+      "https://labelbox.com/products/recursion/",
+      "https://labelbox.com/prism/"
+    ],
+    "scale": [
+      "https://scale.com/",
+      "https://scale.com/off-the-shelf-data",
+      "https://scale.com/experts",
+      "https://scale.com/pricing",
+      "https://scale.com/datasets"
+    ],
+    "surge": [
+      "https://www.surgehq.ai/",
+      "https://www.surgehq.ai/products",
+      "https://www.surgehq.ai/workforce",
+      "https://www.surgehq.ai/post-training"
+    ]
+  }
+}

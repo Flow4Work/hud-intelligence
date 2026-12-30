@@ -1,0 +1,2572 @@
+{
+  "proposals": [
+    {
+      "id": "payout-ledger",
+      "topic": {
+        "en": "Payout clarity",
+        "ko": "정산 투명성"
+      },
+      "title": {
+        "en": "See what you have earned and why",
+        "ko": "번 돈과 이유를 보기"
+      },
+      "problem": {
+        "en": "Vendors cannot see which tasks are approved, held or paid, so a missing payment arrives as a surprise.",
+        "ko": "벤더는 제출 과제가 승인·보류·지급 중 어디인지 몰라, 빠진 지급을 뒤늦게 압니다."
+      },
+      "feature": {
+        "en": "A ledger lists every task with its pay state, amount, any hold reason and what happens next.",
+        "ko": "과제마다 지급 상태, 금액, 보류 사유와 다음 단계를 적은 원장을 보여 줍니다."
+      },
+      "how": [
+        {
+          "en": "Give each submitted task a pay state that changes as review and QA decide.",
+          "ko": "리뷰와 QA 결정에 따라 바뀌는 지급 상태를 과제마다 붙입니다."
+        },
+        {
+          "en": "Show amount, hold reason and payout date on one page, with a weekly email.",
+          "ko": "금액·보류 사유·지급일을 한 화면에 두고 주간 명세서를 메일로 보냅니다."
+        }
+      ],
+      "flow": {
+        "en": "Task → pay state → statement → payout",
+        "ko": "과제 → 지급 상태 → 명세서 → 지급"
+      },
+      "success": {
+        "en": "Held payments unresolved",
+        "ko": "풀리지 않은 보류"
+      },
+      "validation": {
+        "en": "3-week vendor test",
+        "ko": "3주 벤더 시험"
+      },
+      "planTask": {
+        "id": "pm-payout-ledger",
+        "en": "Ship the vendor payout ledger",
+        "ko": "벤더 정산 원장 배포",
+        "kind": "building",
+        "phase": 3,
+        "start": 30,
+        "end": 46,
+        "stepsEn": [
+          "Define the four pay states and where each one changes.",
+          "Backfill the last 90 days of tasks into the ledger.",
+          "Email a weekly statement and add a dispute button to each hold."
+        ],
+        "stepsKo": [
+          "지급 상태 네 가지와 상태가 바뀌는 지점을 정합니다.",
+          "최근 90일 과제를 원장에 채워 넣습니다.",
+          "주간 명세서를 메일로 보내고 보류마다 이의 버튼을 답니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Where each payment stands",
+          "ko": "지급이 어디까지 왔는지"
+        },
+        "problem": {
+          "en": "Vendors lose track of what they are owed.",
+          "ko": "벤더는 받을 돈을 추적하지 못합니다."
+        },
+        "opportunity": {
+          "en": "One ledger for every submitted task.",
+          "ko": "제출 과제마다 한 줄짜리 지급 원장."
+        },
+        "detail": {
+          "en": "Users posted that about $8,000 in pending earnings was frozen by one flagged submission. With a per-task payout ledger, they can see what they are owed and why.",
+          "ko": "유저들은 제출 한 건 때문에 대기 중이던 약 8,000달러가 묶였다고 게시했습니다. 이에 따라, 과제별 지급 원장을 보여 주는 해결책을 통해 받을 돈을 추적할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-card.svg",
+      "competitors": [
+        {
+          "name": "Labelbox",
+          "domain": "labelbox.com",
+          "logo": ""
+        },
+        {
+          "name": "Mercor",
+          "domain": "mercor.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Payout ledger lead",
+            "ko": "정산 원장 담당"
+          },
+          "sub": {
+            "en": "money that is clear",
+            "ko": "분명한 정산"
+          },
+          "activity": {
+            "en": "Tracks each submitted task from review to payment and shows the vendor the amount, the state and any hold.",
+            "ko": "제출 과제마다 리뷰부터 지급까지 추적해 금액과 상태, 보류 사유를 벤더에게 보여 줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "pay-state",
+            "name": {
+              "en": "Pay states",
+              "ko": "지급 상태"
+            },
+            "activity": {
+              "en": "Sets each task to pending, approved, held or paid as review and QA report.",
+              "ko": "리뷰·QA 결과에 따라 과제를 대기·승인·보류·지급으로 바꿉니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "hold-reason",
+            "name": {
+              "en": "Hold reasons",
+              "ko": "보류 사유"
+            },
+            "activity": {
+              "en": "Records the one-line reason and the owner behind every payment hold.",
+              "ko": "지급 보류마다 한 줄 사유와 담당자를 기록합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "statement",
+            "name": {
+              "en": "Weekly statement",
+              "ko": "주간 명세서"
+            },
+            "activity": {
+              "en": "Emails a weekly statement listing every task, amount and change.",
+              "ko": "과제·금액·변동을 담은 주간 명세서를 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          },
+          {
+            "id": "dispute",
+            "name": {
+              "en": "Dispute button",
+              "ko": "이의 버튼"
+            },
+            "activity": {
+              "en": "Lets the vendor question a hold on the task page with the record attached.",
+              "ko": "과제 화면에서 기록을 붙여 보류에 이의를 제기하게 합니다."
+            },
+            "icon": "shield"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Ledger row per task, hold reasons, weekly statement.",
+              "ko": "과제별 원장 줄, 보류 사유, 주간 명세서."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "First 4 weeks",
+              "ko": "앞으로 4주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Payout ledger v1",
+              "ko": "정산 원장 v1"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Pay state on every submitted task",
+                  "ko": "제출 과제마다 지급 상태"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One-line reason on every hold",
+                  "ko": "보류마다 한 줄 사유"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Weekly statement by email",
+                  "ko": "주간 명세서 메일"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Vendor payout export",
+                  "ko": "벤더용 지급 내역 내려받기"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Held payments disputed or released within 7 days.",
+              "ko": "보류 지급 중 7일 안에 이의 제기되거나 풀린 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "85% resolved in 7 days",
+              "ko": "7일 내 85% 해소"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Held payment disputes",
+              "ko": "보류 지급 이의"
+            },
+            "cardDesc": {
+              "en": "Resolved within 7 days",
+              "ko": "7일 내 해소"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "85% of holds resolved within 7 days",
+                  "ko": "보류의 85%를 7일 내 해소"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted from hold to final state",
+                  "ko": "보류부터 최종 상태까지 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Reviewed with support tickets",
+                  "ko": "지원 티켓과 함께 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Three-week test with five vendors that had a recent hold.",
+              "ko": "최근 보류를 겪은 벤더 5곳과 3주간 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "3 weeks · 5 vendors",
+              "ko": "3주 · 벤더 5곳"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Vendor test",
+              "ko": "벤더 시험"
+            },
+            "cardDesc": {
+              "en": "5 vendors, 3 weeks",
+              "ko": "5곳, 3주"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Week 1: backfill states for 90 days of tasks",
+                  "ko": "1주: 최근 90일 상태를 채웁니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 2-3: five vendors use the ledger daily",
+                  "ko": "2~3주: 벤더 5곳이 원장을 씁니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if missing-pay tickets halve",
+                  "ko": "빠진 지급 문의가 절반이면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "States disagree with billing",
+              "ko": "상태가 결제 내역과 어긋남"
+            },
+            "fix": {
+              "en": "Reconcile the ledger with billing nightly.",
+              "ko": "매일 밤 원장과 결제 내역을 맞춥니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Vendors read holds as penalties",
+              "ko": "벤더가 보류를 벌점으로 읽음"
+            },
+            "fix": {
+              "en": "Write every reason in plain words.",
+              "ko": "사유와 담당자를 쉬운 말로 적습니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "The vendor opens one page and sees every task's payment state, amount and next step.",
+          "ko": "벤더가 한 화면에서 과제별 지급 상태·금액·다음 단계를 봅니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A task is submitted",
+              "ko": "과제가 제출됩니다"
+            },
+            "description": {
+              "en": "The vendor submits a task for review. It appears in the ledger as pending, with no amount promised yet.",
+              "ko": "벤더가 과제를 리뷰에 올립니다. 원장에는 금액 없이 대기 상태로 나타납니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is the payment held?",
+              "ko": "지급이 보류됐나요?"
+            },
+            "description": {
+              "en": "If review or QA flags the task, the ledger marks it held and shows the reason. Otherwise it moves to approved and gets a payout date.",
+              "ko": "리뷰나 QA가 과제를 표시하면 원장이 보류로 바꾸고 사유를 보여 줍니다. 아니면 승인으로 넘어가 지급일이 붙습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Statement, then payout",
+              "ko": "명세서 다음 지급"
+            },
+            "description": {
+              "en": "The ledger updates to paid, the weekly email lists what changed, and the vendor can dispute a hold from the same line.",
+              "ko": "원장이 지급으로 바뀌고 주간 메일이 변동을 알리며, 벤더는 같은 줄에서 보류에 이의를 제기합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Task submitted",
+              "ko": "과제 제출"
+            },
+            "note": {
+              "en": "Ledger row created",
+              "ko": "원장 줄 생성"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Payment held?",
+              "ko": "지급 보류?"
+            },
+            "note": {
+              "en": "QA flag or review",
+              "ko": "QA 표시·리뷰"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Paid on schedule",
+              "ko": "예정대로 지급"
+            },
+            "note": {
+              "en": "Date and amount",
+              "ko": "날짜·금액"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "branch",
+            "type": "page",
+            "label": {
+              "en": "Hold shown",
+              "ko": "보류 표시"
+            },
+            "note": {
+              "en": "Reason on the row",
+              "ko": "줄마다 사유"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Vendor disputes",
+              "ko": "벤더 이의 제기"
+            },
+            "note": {
+              "en": "Record attached",
+              "ko": "기록 첨부"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "act2",
+            "type": "action",
+            "label": {
+              "en": "Reviewer decides",
+              "ko": "담당자 판정"
+            },
+            "note": {
+              "en": "Human review",
+              "ko": "사람이 검토"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Send statement",
+              "ko": "명세서 발송"
+            },
+            "note": {
+              "en": "Weekly email",
+              "ko": "주간 메일"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "branch",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "branch",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "act2"
+          },
+          {
+            "from": "act2",
+            "to": "done",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Held payment disputes",
+            "ko": "보류 지급 이의"
+          },
+          "activity": {
+            "en": "Share of held payments disputed or released within 7 days.",
+            "ko": "보류 지급 중 7일 안에 이의가 제기되거나 풀린 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-owed",
+            "name": {
+              "en": "Shown as owed",
+              "ko": "받을 돈으로 표시"
+            },
+            "activity": {
+              "en": "Total amount the ledger shows as owed to vendors.",
+              "ko": "원장이 벤더에게 받을 돈으로 보여 주는 총액입니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "Statement A/B test",
+              "ko": "명세서 A/B 시험"
+            },
+            "activity": {
+              "en": "Tests a one-line summary against the full table.",
+              "ko": "한 줄 요약과 전체 표 중 어느 쪽이 잘 읽히는지 봅니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-views",
+            "name": {
+              "en": "Ledger views",
+              "ko": "원장 열람"
+            },
+            "activity": {
+              "en": "Vendors who open the ledger and the rows they expand.",
+              "ko": "원장을 연 벤더와 펼쳐 본 줄을 셉니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-alert",
+            "name": {
+              "en": "Daily hold alerts",
+              "ko": "매일 보류 알림"
+            },
+            "activity": {
+              "en": "Lists holds older than three days for the ops channel.",
+              "ko": "사흘 넘은 보류를 운영 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "flagged-work-hold",
+      "topic": {
+        "en": "Fair holds",
+        "ko": "공정한 보류"
+      },
+      "title": {
+        "en": "Hold the task, not the account",
+        "ko": "계정 대신 과제만 보류"
+      },
+      "problem": {
+        "en": "One flagged submission freezes the whole balance with no stated reason and no way to ask for a review.",
+        "ko": "제출 한 건이 문제로 표시되면 계정 잔액 전체가 묶이는데, 이유도 재심 요청 경로도 없습니다."
+      },
+      "feature": {
+        "en": "A flag holds only that task's pay, says why, and opens a 7-day fix window with a human appeal.",
+        "ko": "표시된 과제 지급만 보류하고 이유를 밝히며, 7일 수정 기간과 사람 이의 절차를 엽니다."
+      },
+      "how": [
+        {
+          "en": "Keep the vendor's other tasks and payouts running while one task is reviewed.",
+          "ko": "과제 하나를 심사하는 동안 나머지 과제와 지급은 계속 진행합니다."
+        },
+        {
+          "en": "Send the flag reason, a fix window and a named reviewer decision.",
+          "ko": "표시 이유와 수정 기간, 담당자 판정을 보냅니다."
+        }
+      ],
+      "flow": {
+        "en": "Flag → task hold → fix or appeal → decision",
+        "ko": "표시 → 과제 보류 → 수정·이의 → 판정"
+      },
+      "success": {
+        "en": "Flags fixed, not lost",
+        "ko": "수정으로 끝난 표시"
+      },
+      "validation": {
+        "en": "4-week review pilot",
+        "ko": "4주 심사 시험"
+      },
+      "planTask": {
+        "id": "pm-flagged-work-hold",
+        "en": "Scope flags to one task with an appeal",
+        "ko": "표시를 과제 단위로 좁히고 이의 절차 추가",
+        "kind": "building",
+        "phase": 1,
+        "start": 18,
+        "end": 36,
+        "stepsEn": [
+          "Change the hold rule so a flag pauses only the flagged task.",
+          "Write the reason note template and the 7-day fix window.",
+          "Route every appeal to a named reviewer with a written decision."
+        ],
+        "stepsKo": [
+          "표시가 그 과제 지급만 멈추도록 규칙을 바꿉니다.",
+          "사유 안내 문구와 7일 수정 기간을 정합니다.",
+          "모든 이의를 담당자에게 보내 서면으로 판정하게 합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "A flag that hits one task only",
+          "ko": "과제 하나만 보류"
+        },
+        "problem": {
+          "en": "One flagged submission freezes all earnings.",
+          "ko": "제출 한 건이 모든 수익을 묶습니다."
+        },
+        "opportunity": {
+          "en": "Hold one task, explain it, allow an appeal.",
+          "ko": "과제 하나만 보류하고 설명하고 이의를 받습니다."
+        },
+        "detail": {
+          "en": "Users posted that one flagged submission froze about $8,000 they had earned. With a flag scoped to one task and a human appeal, they can keep working.",
+          "ko": "유저들은 제출 한 건 때문에 이미 번 약 8,000달러가 묶였다고 게시했습니다. 이에 따라, 표시를 과제 하나로 좁힌 해결책을 통해 계속 일하며 사람 판정을 받을 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Alignerr",
+          "domain": "alignerr.com",
+          "logo": ""
+        },
+        {
+          "name": "DataAnnotation",
+          "domain": "dataannotation.tech",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Flag review lead",
+            "ko": "표시 심사 담당"
+          },
+          "sub": {
+            "en": "flags that get fixed",
+            "ko": "고쳐지는 표시"
+          },
+          "activity": {
+            "en": "Keeps a flag on one task, sends the reason and fix window, and routes appeals to a person.",
+            "ko": "표시를 과제 하나에만 두고 사유와 수정 기간을 보내며, 모든 이의를 담당자에게 보냅니다."
+          }
+        },
+        "children": [
+          {
+            "id": "flag-scope",
+            "name": {
+              "en": "Flag scope",
+              "ko": "표시 범위"
+            },
+            "activity": {
+              "en": "Limits a hold to the flagged task instead of the vendor's balance.",
+              "ko": "보류를 벤더 잔액이 아니라 표시된 과제에만 적용합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "reason-note",
+            "name": {
+              "en": "Reason note",
+              "ko": "사유 안내"
+            },
+            "activity": {
+              "en": "Sends the vendor the plain reason and a 7-day fix window.",
+              "ko": "벤더에게 쉬운 말의 사유와 7일 수정 기간을 보냅니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "appeal",
+            "name": {
+              "en": "Appeal desk",
+              "ko": "이의 접수대"
+            },
+            "activity": {
+              "en": "Lets the vendor appeal with evidence; a named reviewer decides.",
+              "ko": "증거와 함께 이의를 받고 담당자가 판정합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "resume",
+            "name": {
+              "en": "Payout resume",
+              "ko": "지급 재개"
+            },
+            "activity": {
+              "en": "Releases the held pay and alerts the vendor when the fix passes.",
+              "ko": "수정이 통과되면 보류 금액을 풀고 벤더에게 알립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Task-level holds, reason notes, 7-day window and appeals.",
+              "ko": "과제 단위 보류, 사유 안내, 7일 기간, 이의 심사."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "First 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Scoped flags v1",
+              "ko": "범위 제한 표시 v1"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Hold limited to the flagged task",
+                  "ko": "표시된 과제에만 보류"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Reason note with a 7-day fix window",
+                  "ko": "7일 수정 기간이 있는 사유 안내"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Appeal that reaches a named reviewer",
+                  "ko": "담당자에게 닿는 이의 절차"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Repeat-flag pattern warnings",
+                  "ko": "반복 표시 패턴 경고"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Flags that end in a fixed task, not a lost vendor.",
+              "ko": "벤더를 잃지 않고 과제 수정으로 끝난 표시 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "70% of flags fixed",
+              "ko": "표시의 70% 수정"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Flags fixed first time",
+              "ko": "첫 수정 해결"
+            },
+            "cardDesc": {
+              "en": "Target: 70%",
+              "ko": "목표: 70%"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "70% of flagged tasks fixed in the window",
+                  "ko": "표시 과제의 70%를 기간 안에 수정"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted only when the same checks pass",
+                  "ko": "같은 검사를 통과한 경우만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Split by flag type and vendor size",
+                  "ko": "표시 유형·벤더 규모로 나눠 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Four-week pilot with one reviewer pod and QA agents.",
+              "ko": "리뷰어 조 한 곳과 QA 에이전트로 4주간 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "4 weeks · 1 review pod",
+              "ko": "4주 · 리뷰어 1개조"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Review pilot",
+              "ko": "심사 파일럿"
+            },
+            "cardDesc": {
+              "en": "4 weeks, one team",
+              "ko": "4주, 한 팀"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 1-2: shadow flags and write reasons",
+                  "ko": "1~2주: 표시를 따르며 사유 쓰기"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 3-4: send notes, appeals to people",
+                  "ko": "3~4주: 안내 발송, 이의는 사람이"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if time to fix drops below 3 days",
+                  "ko": "수정까지 3일 아래면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "More appeals than reviewers",
+              "ko": "리뷰어보다 이의가 많음"
+            },
+            "fix": {
+              "en": "Escalate only after a fix fails the checks.",
+              "ko": "수정이 검사를 통과 못할 때만 올립니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Vendors stop work over a hold",
+              "ko": "보류 때문에 벤더가 작업을 멈춤"
+            },
+            "fix": {
+              "en": "Cap holds at 14 days, then decide.",
+              "ko": "보류는 14일로 제한하고 판정합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A flagged task is held alone, the vendor fixes or appeals it, and a person decides.",
+          "ko": "표시된 과제만 보류되고 벤더가 고치거나 이의를 제기하면 사람이 판정합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A submission gets flagged",
+              "ko": "제출물이 표시됩니다"
+            },
+            "description": {
+              "en": "A QA agent or reviewer flags one task. Only that task's pay pauses and the rest of the vendor's work keeps paying.",
+              "ko": "QA 에이전트나 리뷰어가 과제 하나를 표시합니다. 그 과제 지급만 멈추고 벤더의 다른 작업은 계속 지급됩니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Fix or appeal?",
+              "ko": "고칠까요, 이의를 낼까요?"
+            },
+            "description": {
+              "en": "The vendor gets the reason and a 7-day fix window. If they disagree, they send an appeal to a named reviewer.",
+              "ko": "벤더는 사유와 7일 수정 기간을 받습니다. 동의하지 않으면 담당자에게 이의를 보냅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "A person decides",
+              "ko": "사람이 판정합니다"
+            },
+            "description": {
+              "en": "The reviewer either releases the pay or keeps the hold with a written reason. The vendor sees the decision on the task.",
+              "ko": "담당자는 지급을 풀거나 서면 사유와 함께 보류를 유지합니다. 벤더는 과제 화면에서 판정을 봅니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Task flagged",
+              "ko": "과제 표시"
+            },
+            "note": {
+              "en": "One task only",
+              "ko": "그 과제만"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Fix accepted?",
+              "ko": "수정 승인?"
+            },
+            "note": {
+              "en": "Same checks pass",
+              "ko": "같은 검사 통과"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Pay released",
+              "ko": "지급 재개"
+            },
+            "note": {
+              "en": "Other tasks untouched",
+              "ko": "다른 과제는 그대로"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "branch",
+            "type": "page",
+            "label": {
+              "en": "Why, and 7 days",
+              "ko": "사유·수정 기간"
+            },
+            "note": {
+              "en": "Plain words, 7 days",
+              "ko": "쉬운 말, 7일"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Fix or appeal",
+              "ko": "수정 또는 이의"
+            },
+            "note": {
+              "en": "Vendor chooses",
+              "ko": "벤더 선택"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "act2",
+            "type": "action",
+            "label": {
+              "en": "Human reviewer",
+              "ko": "사람 담당자"
+            },
+            "note": {
+              "en": "Written decision",
+              "ko": "서면 판정"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Notify vendor",
+              "ko": "벤더 알림"
+            },
+            "note": {
+              "en": "Email and Slack",
+              "ko": "메일·슬랙"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "branch",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "branch",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "act2"
+          },
+          {
+            "from": "act2",
+            "to": "done",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Flags fixed first time",
+            "ko": "첫 수정으로 해결된 표시"
+          },
+          "activity": {
+            "en": "Share of flagged tasks fixed in the window.",
+            "ko": "기간 안에 고쳐 같은 검사를 통과한 표시 과제의 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-holds",
+            "name": {
+              "en": "Tasks on hold",
+              "ko": "보류 중 과제"
+            },
+            "activity": {
+              "en": "Open holds by age and by flag type.",
+              "ko": "기간과 표시 유형별 열린 보류 수입니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "Notice A/B test",
+              "ko": "안내문 A/B 시험"
+            },
+            "activity": {
+              "en": "Tests a plain note against a formal notice on fix rate.",
+              "ko": "쉬운 안내문과 정식 통지문 중 수정률이 높은 쪽을 봅니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-open",
+            "name": {
+              "en": "Notice opens",
+              "ko": "안내문 열람"
+            },
+            "activity": {
+              "en": "Vendors who open the reason note and the fix link.",
+              "ko": "사유 안내문과 수정 링크를 연 벤더 수입니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-report",
+            "name": {
+              "en": "Weekly flag report",
+              "ko": "주간 표시 리포트"
+            },
+            "activity": {
+              "en": "Posts holds over 7 days and pending appeals.",
+              "ko": "7일 넘은 보류와 대기 중 이의를 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sample-preview-vault",
+      "topic": {
+        "en": "Safe previews",
+        "ko": "안전한 미리보기"
+      },
+      "title": {
+        "en": "A preview buyers cannot copy",
+        "ko": "복사되지 않는 미리보기"
+      },
+      "problem": {
+        "en": "Owners must send raw samples to get discovered, and once one is out they cannot tell who took it.",
+        "ko": "판매자는 알려지려고 원본 샘플을 보내야 하고, 한번 나가면 누가 열고 베꼈는지 알 수 없습니다."
+      },
+      "feature": {
+        "en": "A preview page shows masked rows, a per-viewer watermark and a log of every open or download.",
+        "ko": "가린 행, 열람자별 워터마크, 열람·다운로드 기록을 남기는 미리보기 페이지를 줍니다."
+      },
+      "how": [
+        {
+          "en": "Generate a masked sample from the dataset so raw rows never enter the catalog.",
+          "ko": "데이터셋에서 가린 샘플을 만들어 원본 행이 카탈로그에 올라가지 않게 합니다."
+        },
+        {
+          "en": "Stamp each view with the buyer's name and log opens, downloads and time.",
+          "ko": "열람마다 구매자 이름을 새기고 열람·다운로드·시간을 기록합니다."
+        }
+      ],
+      "flow": {
+        "en": "Dataset → masked preview → logged view → request",
+        "ko": "데이터셋 → 가린 미리보기 → 열람 기록 → 요청"
+      },
+      "success": {
+        "en": "Leaked sample reports",
+        "ko": "샘플 유출 신고"
+      },
+      "validation": {
+        "en": "4-week owner pilot",
+        "ko": "4주 판매자 시험"
+      },
+      "planTask": {
+        "id": "pm-sample-preview-vault",
+        "en": "Ship masked, watermarked sample previews",
+        "ko": "가린 워터마크 샘플 미리보기 배포",
+        "kind": "building",
+        "phase": 2,
+        "start": 28,
+        "end": 46,
+        "stepsEn": [
+          "Build the masking step that turns a dataset into a preview.",
+          "Add per-viewer watermarks and a view log with account and time.",
+          "Alert owners when one account views far more than usual."
+        ],
+        "stepsKo": [
+          "데이터셋을 미리보기로 바꾸는 가림 단계를 만듭니다.",
+          "열람자별 워터마크와 계정·시간이 남는 열람 기록을 답니다.",
+          "한 계정이 비정상적으로 많이 열람하면 판매자에게 알립니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "A preview that cannot be copied",
+          "ko": "복사할 수 없는 미리보기"
+        },
+        "problem": {
+          "en": "Owners cannot show a sample without risking it.",
+          "ko": "판매자는 위험 없이 샘플을 보여 줄 수 없습니다."
+        },
+        "opportunity": {
+          "en": "Masked rows, watermarks and a viewer log.",
+          "ko": "가린 행, 워터마크, 열람 기록."
+        },
+        "detail": {
+          "en": "Users posted that a broker sent their sample to buyers and the deal fell through. With masked previews and a viewer log, they can show enough to sell.",
+          "ko": "유저들은 중개인이 샘플을 구매자들에게 보내 거래가 깨졌다고 게시했습니다. 이에 따라, 가린 미리보기와 열람 기록을 남기는 해결책을 통해 원본을 넘기지 않고도 충분히 보여 줄 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Datarade",
+          "domain": "datarade.ai",
+          "logo": ""
+        },
+        {
+          "name": "AWS Data Exchange",
+          "domain": "aws.amazon.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Preview vault lead",
+            "ko": "미리보기 보관 담당"
+          },
+          "sub": {
+            "en": "previews that stay safe",
+            "ko": "안전하게 남는 미리보기"
+          },
+          "activity": {
+            "en": "Builds a masked preview from each dataset, watermarks every view and keeps a log of who opened what.",
+            "ko": "데이터셋마다 가린 미리보기를 만들고 열람마다 워터마크를 새기며 누가 무엇을 열었는지 기록합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "mask",
+            "name": {
+              "en": "Masking",
+              "ko": "가리기"
+            },
+            "activity": {
+              "en": "Hides sensitive columns and rows and keeps only what a buyer needs to judge fit.",
+              "ko": "민감한 열과 행을 가리고 구매자가 적합성을 판단할 만큼만 남깁니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "watermark",
+            "name": {
+              "en": "Per-viewer mark",
+              "ko": "열람자 표시"
+            },
+            "activity": {
+              "en": "Stamps each view with the buyer's name and time so a copy can be traced.",
+              "ko": "열람마다 구매자 이름과 시간을 새겨 복사본을 추적합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "view-log",
+            "name": {
+              "en": "View log",
+              "ko": "열람 기록"
+            },
+            "activity": {
+              "en": "Records every open and download with the account behind it.",
+              "ko": "열람과 다운로드마다 그 뒤의 계정을 기록합니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "leak-alert",
+            "name": {
+              "en": "Leak alert",
+              "ko": "유출 알림"
+            },
+            "activity": {
+              "en": "Alerts the owner when one account views far more than usual.",
+              "ko": "한 계정이 평소보다 훨씬 많이 열람하면 판매자에게 알립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Masked preview, per-viewer watermark, view log, leak alerts.",
+              "ko": "가린 미리보기, 열람자별 워터마크, 열람 기록, 유출 알림."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "First 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Preview vault v1",
+              "ko": "미리보기 보관 v1"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Masked preview built from the dataset",
+                  "ko": "데이터셋에서 만든 가린 미리보기"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Per-viewer watermark on every page",
+                  "ko": "모든 페이지에 열람자별 워터마크"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "View log with account and time",
+                  "ko": "계정·시간이 남는 열람 기록"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Automatic takedown requests",
+                  "ko": "자동 삭제 요청"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Sample views tied to a named account and time.",
+              "ko": "계정과 시간까지 추적된 샘플 열람 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "100% of views logged",
+              "ko": "모든 열람 기록"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Traced sample views",
+              "ko": "추적된 샘플 열람"
+            },
+            "cardDesc": {
+              "en": "Target: every view",
+              "ko": "목표: 모든 열람"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Every preview view tied to an account",
+                  "ko": "모든 미리보기 열람을 계정에 연결"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted only when account and time are saved",
+                  "ko": "계정과 시간이 저장된 경우만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Reviewed with owners monthly",
+                  "ko": "매달 판매자와 함께 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Four-week pilot with three codebase sellers and their buyers.",
+              "ko": "코드베이스 판매자 3곳과 구매자로 4주간 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "4 weeks · 3 sellers",
+              "ko": "4주 · 판매자 3곳"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Seller pilot",
+              "ko": "판매자 파일럿"
+            },
+            "cardDesc": {
+              "en": "3 sellers, 4 weeks",
+              "ko": "3곳, 4주"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 1-2: previews for three codebases",
+                  "ko": "1~2주: 코드베이스 3개 미리보기"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 3-4: buyers open previews, ask access",
+                  "ko": "3~4주: 열람 후 접근 요청"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if access requests hold steady",
+                  "ko": "접근 요청률이 같은 수준이면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Masking hides useful detail",
+              "ko": "가림이 쓸모 있는 정보를 가림"
+            },
+            "fix": {
+              "en": "Let owners see the preview as a buyer does.",
+              "ko": "판매자가 구매자 화면을 미리 보게 합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Watermark breaks real data",
+              "ko": "워터마크가 데이터를 망침"
+            },
+            "fix": {
+              "en": "Stamp the page and the log, not the rows.",
+              "ko": "행이 아니라 화면과 기록에만 표시합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "Owners publish a preview buyers can judge without anyone receiving the raw rows.",
+          "ko": "판매자는 원본을 넘기지 않고 구매자가 판단할 미리보기를 공개합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Owner uploads a dataset",
+              "ko": "판매자가 데이터셋을 올립니다"
+            },
+            "description": {
+              "en": "The owner connects a dataset and picks which columns to hint at and which to hide.",
+              "ko": "판매자가 데이터셋을 연결하고 어떤 열은 보여 주고 어떤 열은 가릴지 고릅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is the preview safe?",
+              "ko": "미리보기가 안전한가요?"
+            },
+            "description": {
+              "en": "The vault masks hidden fields and watermarks each view. A preview with too much exposed goes back to the owner.",
+              "ko": "보관소가 숨긴 항목을 가리고 열람마다 워터마크를 넣습니다. 너무 많이 드러난 미리보기는 판매자에게 돌아갑니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Every view is logged",
+              "ko": "모든 열람이 기록됩니다"
+            },
+            "description": {
+              "en": "Buyers open the preview, each open is tied to their account, and the owner sees the log and any leak alert.",
+              "ko": "구매자가 미리보기를 열면 열람마다 계정이 붙고, 판매자는 기록과 유출 알림을 봅니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Dataset uploaded",
+              "ko": "데이터셋 업로드"
+            },
+            "note": {
+              "en": "Owner picks columns",
+              "ko": "판매자가 열 선택"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Safe to publish?",
+              "ko": "공개해도 안전?"
+            },
+            "note": {
+              "en": "Masking check",
+              "ko": "가림 점검"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Preview live",
+              "ko": "미리보기 공개"
+            },
+            "note": {
+              "en": "Each view stamped",
+              "ko": "열람마다 표시"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "branch",
+            "type": "page",
+            "label": {
+              "en": "Too much exposed",
+              "ko": "노출 과다"
+            },
+            "note": {
+              "en": "Fields to hide",
+              "ko": "가릴 항목"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Adjust masking",
+              "ko": "가림 조정"
+            },
+            "note": {
+              "en": "Owner edits",
+              "ko": "판매자가 수정"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "act2",
+            "type": "action",
+            "label": {
+              "en": "Re-check preview",
+              "ko": "미리보기 재점검"
+            },
+            "note": {
+              "en": "Same check",
+              "ko": "같은 점검"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Log each view",
+              "ko": "열람 기록"
+            },
+            "note": {
+              "en": "Account and time",
+              "ko": "계정·시간"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "branch",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "branch",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "act2"
+          },
+          {
+            "from": "act2",
+            "to": "done",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Traced sample views",
+            "ko": "추적된 샘플 열람"
+          },
+          "activity": {
+            "en": "Share of sample views tied to a named account and time.",
+            "ko": "샘플 열람 중 계정과 시간까지 연결된 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-log",
+            "name": {
+              "en": "Views with a name",
+              "ko": "계정 붙은 열람"
+            },
+            "activity": {
+              "en": "Views that carry an account and timestamp in the log.",
+              "ko": "기록에 계정과 시각이 남은 열람 수입니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "Preview A/B test",
+              "ko": "미리보기 A/B 시험"
+            },
+            "activity": {
+              "en": "Tests five masked rows against a summary of columns and counts.",
+              "ko": "가린 행 5개와 열·건수 요약 중 어느 쪽이 더 신뢰받는지 봅니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-views",
+            "name": {
+              "en": "Preview opens",
+              "ko": "미리보기 열람"
+            },
+            "activity": {
+              "en": "Buyers who open a preview and how long they stay.",
+              "ko": "미리보기를 연 구매자와 머문 시간을 봅니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-report",
+            "name": {
+              "en": "Weekly leak report",
+              "ko": "주간 유출 리포트"
+            },
+            "activity": {
+              "en": "Lists unusual view patterns for the trust channel.",
+              "ko": "이상한 열람 패턴을 신뢰 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "buyer-gated-sample",
+      "topic": {
+        "en": "Approved samples",
+        "ko": "승인제 샘플"
+      },
+      "title": {
+        "en": "Only vetted buyers see your sample",
+        "ko": "검증된 구매자만 샘플 열람"
+      },
+      "problem": {
+        "en": "Owners cannot tell who is asking for a sample, so they send it to anyone or stop answering.",
+        "ko": "판매자는 샘플을 요청한 구매자가 누구인지 몰라, 아무에게나 보내거나 답을 멈춥니다."
+      },
+      "feature": {
+        "en": "Each request states the buyer's use, and the owner approves the release with terms attached.",
+        "ko": "구매자가 용도를 밝혀 요청하면, 판매자가 약관을 붙여 승인한 경우에만 샘플을 내줍니다."
+      },
+      "how": [
+        {
+          "en": "Ask each buyer for company, use case and retention before the owner sees it.",
+          "ko": "요청이 판매자에게 가기 전에 회사, 용도, 보관 기간을 구매자에게 묻습니다."
+        },
+        {
+          "en": "Attach signed terms to the release and record the approval beside the listing.",
+          "ko": "공개에 서명한 약관을 붙이고 승인 기록을 등록 옆에 남깁니다."
+        }
+      ],
+      "flow": {
+        "en": "Request → use check → owner approval → release",
+        "ko": "요청 → 용도 확인 → 판매자 승인 → 공개"
+      },
+      "success": {
+        "en": "Approved sample releases",
+        "ko": "승인된 샘플 공개"
+      },
+      "validation": {
+        "en": "3-week buyer test",
+        "ko": "3주 구매자 시험"
+      },
+      "planTask": {
+        "id": "pm-buyer-gated-sample",
+        "en": "Gate every sample release behind owner approval",
+        "ko": "모든 샘플 공개를 판매자 승인 뒤로",
+        "kind": "building",
+        "phase": 2,
+        "start": 34,
+        "end": 52,
+        "stepsEn": [
+          "Write the three-question use form buyers fill first.",
+          "Add approve, decline and ask controls to each request.",
+          "Attach license terms and keep the full timeline on the listing."
+        ],
+        "stepsKo": [
+          "구매자가 먼저 쓰는 세 문항 용도 확인서를 만듭니다.",
+          "요청마다 승인·거절·질문 버튼을 붙입니다.",
+          "라이선스 약관을 붙이고 전체 경과를 등록에 남깁니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Only approved buyers see samples",
+          "ko": "승인된 구매자만 샘플"
+        },
+        "problem": {
+          "en": "Anyone can ask for a sample, and owners cannot say no.",
+          "ko": "누구나 샘플을 요청하고 판매자는 안전하게 거절할 수 없습니다."
+        },
+        "opportunity": {
+          "en": "A use-case form and owner approval per release.",
+          "ko": "용도 확인서와 공개별 판매자 승인."
+        },
+        "detail": {
+          "en": "Users posted that a broker passed their sample to buyers. With owner-approved releases and signed terms, they can share only with chosen buyers.",
+          "ko": "유저들은 자기 샘플이 중개인을 통해 구매자들에게 넘어갔다고 게시했습니다. 이에 따라, 판매자 승인과 서명한 약관을 붙이는 해결책을 통해 고른 구매자에게만 샘플을 보낼 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "Hugging Face",
+          "domain": "huggingface.co",
+          "logo": ""
+        },
+        {
+          "name": "Snowflake",
+          "domain": "snowflake.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Sample access lead",
+            "ko": "샘플 공개 담당"
+          },
+          "sub": {
+            "en": "owners who say yes",
+            "ko": "판매자가 고르는 공개"
+          },
+          "activity": {
+            "en": "Collects the buyer's use, sends it to the owner, and releases the sample only on approval.",
+            "ko": "구매자의 용도를 받아 판매자에게 보내고, 승인된 경우에만 약관을 붙여 샘플을 공개합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "use-form",
+            "name": {
+              "en": "Use form",
+              "ko": "용도 확인서"
+            },
+            "activity": {
+              "en": "Asks the buyer for company, use case and retention before the request moves.",
+              "ko": "요청이 넘어가기 전에 회사, 용도, 보관 기간을 묻습니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "owner-approval",
+            "name": {
+              "en": "Owner approval",
+              "ko": "판매자 승인"
+            },
+            "activity": {
+              "en": "Shows the owner each request and lets them approve, decline or ask.",
+              "ko": "판매자에게 요청을 보여 주고 승인·거절·질문을 고르게 합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "terms",
+            "name": {
+              "en": "Terms attached",
+              "ko": "약관 첨부"
+            },
+            "activity": {
+              "en": "Attaches the owner's license terms and records acceptance before release.",
+              "ko": "공개 전에 판매자 라이선스 약관을 붙이고 동의를 기록합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "notice",
+            "name": {
+              "en": "Release notice",
+              "ko": "공개 알림"
+            },
+            "activity": {
+              "en": "Emails the buyer the released sample and tells the owner it was opened.",
+              "ko": "구매자에게 공개한 샘플을 메일로 보내고 판매자에게 열람을 알립니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Use form, owner approval, attached terms and release notice.",
+              "ko": "용도 확인서, 판매자 승인, 약관 첨부, 공개 알림."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "First 5 weeks",
+              "ko": "앞으로 5주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Approved samples v1",
+              "ko": "승인제 샘플 v1"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Three-question use form for buyers",
+                  "ko": "구매자용 세 문항 용도 확인서"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Approve, decline or ask on each request",
+                  "ko": "요청마다 승인·거절·질문"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "License terms attached before release",
+                  "ko": "공개 전 라이선스 약관 첨부"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Saved approved-buyer list per owner",
+                  "ko": "판매자별 승인 구매자 목록 저장"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Sample requests the owner answers within two days.",
+              "ko": "판매자가 이틀 안에 답한 샘플 요청 비율."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "90% answered in 2 days",
+              "ko": "2일 내 90% 응답"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Requests answered",
+              "ko": "답한 요청"
+            },
+            "cardDesc": {
+              "en": "Target: 90% in 2 days",
+              "ko": "목표: 2일 내 90%"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "90% of sample requests answered in 2 days",
+                  "ko": "샘플 요청의 90%를 이틀 안에 응답"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted from request to first owner answer",
+                  "ko": "요청부터 판매자 첫 응답까지 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Tracked by request age and decline reason",
+                  "ko": "요청 기간·거절 사유별로 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Three-week test with four data owners and eight buyers.",
+              "ko": "데이터 보유자 4곳과 구매자 8곳으로 3주간 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "3 weeks · 4 owners",
+              "ko": "3주 · 판매자 4곳"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Owner pilot",
+              "ko": "판매자 파일럿"
+            },
+            "cardDesc": {
+              "en": "4 owners, 8 buyers",
+              "ko": "4곳, 8명"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Week 1: owners set terms and default answers",
+                  "ko": "1주: 약관과 기본 답변을 정합니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Weeks 2-3: buyers request via the form",
+                  "ko": "2~3주: 확인서로 샘플 요청"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if owners answer more requests",
+                  "ko": "판매자 응답이 전보다 늘면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Buyers abandon a long form",
+              "ko": "긴 확인서에 구매자가 이탈"
+            },
+            "fix": {
+              "en": "Require three fields, the rest optional.",
+              "ko": "필수 세 항목만 두고 나머지는 선택입니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Owners rubber-stamp requests",
+              "ko": "판매자가 요청을 무조건 승인"
+            },
+            "fix": {
+              "en": "Show buyer history and past declines.",
+              "ko": "구매 이력과 과거 거절을 함께 보여 줍니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "The buyer states a real use, the owner approves, and the sample is released with terms on record.",
+          "ko": "구매자가 실제 용도를 밝히고 판매자가 승인하면 약관을 남기고 샘플이 공개됩니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A buyer requests a sample",
+              "ko": "구매자가 샘플을 요청합니다"
+            },
+            "description": {
+              "en": "The buyer fills a short form: company, use case, who will see it and how long they keep it.",
+              "ko": "구매자가 회사, 용도, 볼 사람, 보관 기간을 짧은 확인서에 적습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Does the owner approve?",
+              "ko": "판매자가 승인했나요?"
+            },
+            "description": {
+              "en": "The owner sees the request on the listing. Approving attaches license terms; declining sends the buyer a plain reason.",
+              "ko": "판매자가 등록에서 요청을 봅니다. 승인하면 약관이 붙고, 거절하면 구매자에게 쉬운 사유가 갑니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Release with a record",
+              "ko": "기록과 함께 공개"
+            },
+            "description": {
+              "en": "The sample goes out with terms accepted, the owner gets a notice, and every step stays on the listing.",
+              "ko": "약관에 동의한 샘플이 나가고 판매자는 알림을 받으며, 모든 단계가 등록에 남습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Buyer requests",
+              "ko": "구매자 요청"
+            },
+            "note": {
+              "en": "Company and use",
+              "ko": "회사·용도"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Owner approves?",
+              "ko": "판매자 승인?"
+            },
+            "note": {
+              "en": "Request and terms",
+              "ko": "요청·약관"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Sample released",
+              "ko": "샘플 공개"
+            },
+            "note": {
+              "en": "Terms on record",
+              "ko": "약관 기록"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "branch",
+            "type": "page",
+            "label": {
+              "en": "Declined / asked",
+              "ko": "거절·질문"
+            },
+            "note": {
+              "en": "Plain reason sent",
+              "ko": "쉬운 사유 발송"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "act",
+            "type": "action",
+            "label": {
+              "en": "Buyer replies",
+              "ko": "구매자 답변"
+            },
+            "note": {
+              "en": "More detail",
+              "ko": "상세 보충"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "act2",
+            "type": "action",
+            "label": {
+              "en": "Owner decides",
+              "ko": "판매자 재판단"
+            },
+            "note": {
+              "en": "Approve or close",
+              "ko": "승인 또는 종료"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Log the request",
+              "ko": "요청 기록"
+            },
+            "note": {
+              "en": "Listing timeline",
+              "ko": "등록 타임라인"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "branch",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "branch",
+            "to": "act"
+          },
+          {
+            "from": "act",
+            "to": "act2"
+          },
+          {
+            "from": "act2",
+            "to": "done",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "act",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Requests answered in 2 days",
+            "ko": "이틀 안에 답한 요청"
+          },
+          "activity": {
+            "en": "Share of sample requests answered within two days.",
+            "ko": "샘플 요청 중 판매자가 이틀 안에 답한 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-approved",
+            "name": {
+              "en": "Approved releases",
+              "ko": "승인된 공개"
+            },
+            "activity": {
+              "en": "Requests the owner approved, by listing.",
+              "ko": "판매자가 승인한 요청을 등록별로 셉니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "Form A/B test",
+              "ko": "확인서 A/B 시험"
+            },
+            "activity": {
+              "en": "Tests a three-field form against a detailed one on answer rate.",
+              "ko": "세 항목 확인서와 상세 확인서 중 응답률이 높은 쪽을 봅니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-funnel",
+            "name": {
+              "en": "Request funnel",
+              "ko": "요청 단계"
+            },
+            "activity": {
+              "en": "Where buyers drop between the form and a release.",
+              "ko": "확인서와 공개 사이에서 구매자가 이탈하는 지점입니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-note",
+            "name": {
+              "en": "Weekly request note",
+              "ko": "주간 요청 알림"
+            },
+            "activity": {
+              "en": "Posts unanswered requests older than two days.",
+              "ko": "이틀 넘게 답이 없는 요청을 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    }
+  ]
+}

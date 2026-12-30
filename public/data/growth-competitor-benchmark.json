@@ -1,0 +1,127 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "HUD",
+      "domain": "hud.ai",
+      "visits": 83460,
+      "mom": 58.01,
+      "search": 15.3,
+      "direct": 52.6,
+      "source": "https://vaneform.com/e/hud-ai",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Patronus AI",
+      "domain": "patronus.ai",
+      "visits": 71890,
+      "mom": 38.62,
+      "search": 53.8,
+      "direct": 33.1,
+      "source": "https://vaneform.com/e/patronus-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "LLM evaluation and AI security platform (Percival agent evaluators, Domains research benchmarks) selling to AI product and lab teams."
+    },
+    {
+      "name": "Confident AI",
+      "domain": "confident-ai.com",
+      "visits": 78200,
+      "mom": -6.24,
+      "search": 49,
+      "direct": 32,
+      "source": "https://vaneform.com/e/confident-ai-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "LLM evaluation and observability platform built around the open-source DeepEval framework; sells eval coverage to engineering and PM teams."
+    },
+    {
+      "name": "V7",
+      "domain": "v7labs.com",
+      "visits": 78440,
+      "mom": -32.91,
+      "search": 16.4,
+      "direct": 54.2,
+      "source": "https://vaneform.com/e/v7labs-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Data labeling and document-AI data engine, now positioned as agentic workflow automation (V7 Go) for document-heavy enterprises."
+    },
+    {
+      "name": "Snorkel AI",
+      "domain": "snorkel.ai",
+      "visits": 93470,
+      "mom": -34.98,
+      "search": 44.9,
+      "direct": 31.4,
+      "source": "https://vaneform.com/e/snorkel-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Expert data-as-a-service: research-led, expert-curated datasets and environment development for frontier labs and enterprises."
+    },
+    {
+      "name": "Surge AI",
+      "domain": "surgehq.ai",
+      "visits": 246260,
+      "mom": 0.46,
+      "search": 26.2,
+      "direct": 57.8,
+      "source": "https://vaneform.com/e/surgehq-ai",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Human/expert data and RL data supplier for frontier model labs, with benchmark and data-annotation product lines."
+    },
+    {
+      "name": "Encord",
+      "domain": "encord.com",
+      "visits": 185520,
+      "mom": -24.03,
+      "search": 25,
+      "direct": 44.2,
+      "source": "https://vaneform.com/e/encord-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Multimodal data layer for AI teams: annotation, curation and agent evaluation for vision and physical-AI data."
+    },
+    {
+      "name": "Braintrust",
+      "domain": "braintrust.dev",
+      "visits": 186990,
+      "mom": -22.15,
+      "search": 25.7,
+      "direct": 51.1,
+      "source": "https://vaneform.com/e/braintrust-dev",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI evaluation, tracing and observability platform for product and AI engineering teams, with an open-source SDK."
+    },
+    {
+      "name": "Scale AI",
+      "domain": "scale.com",
+      "visits": 536040,
+      "mom": -13.11,
+      "search": 44,
+      "direct": 31.4,
+      "source": "https://vaneform.com/e/scale-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Frontier data solutions: RL data, human data, test-and-evals for AI labs, governments and enterprises."
+    },
+    {
+      "name": "Labelbox",
+      "domain": "labelbox.com",
+      "visits": 930100,
+      "mom": 21.93,
+      "search": 5.8,
+      "direct": 47.2,
+      "source": "https://vaneform.com/e/labelbox-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "\"The RL data engine for AI teams\": datasets, expert feedback on demand and RL rubrics/environments via Alignerr experts."
+    }
+  ]
+}

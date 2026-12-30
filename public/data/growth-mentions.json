@@ -1,0 +1,603 @@
+{
+  "checkedAt": "2026-12-29",
+  "contentPages": [
+    [
+      "Home — The ecosystem for training data teams",
+      "홈 — 트레이닝 데이터 팀을 위한 생태계",
+      "https://www.hud.ai/"
+    ],
+    [
+      "Environments directory",
+      "환경(Environments) 디렉터리",
+      "https://www.hud.ai/environments"
+    ],
+    [
+      "Documentation — HUD platform",
+      "문서 — HUD 플랫폼",
+      "https://docs.hud.ai/"
+    ],
+    [
+      "Billing and usage — plans",
+      "결제 및 사용량 — 요금제",
+      "https://docs.hud.ai/platform/billing.md"
+    ],
+    [
+      "QA agents",
+      "QA 에이전트",
+      "https://docs.hud.ai/platform/qa-agents.md"
+    ],
+    [
+      "DataVendor — data marketplace",
+      "DataVendor — 데이터 마켓플레이스",
+      "https://datavendor.ai/"
+    ],
+    [
+      "Guides — how to sell data to model labs",
+      "가이드 — 모델 랩에 데이터 판매하기",
+      "https://www.hud.ai/guides"
+    ],
+    [
+      "Research — benchmarks and data research",
+      "리서치 — 벤치마크·데이터 연구",
+      "https://www.hud.ai/research"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Patronus AI",
+      "price": "Not published (contact sales)",
+      "free": [
+        "LLM evaluation and AI security platform (Percival agent evaluators, Domains research benchmarks) selling to AI product and lab teams.",
+        "LLM 평가·AI 보안 플랫폼(Percival 에이전트 평가, Domains 리서치 벤치마크)으로 AI 제품·랩 팀에 판매."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.patronus.ai/pricing",
+      "note": [
+        "LLM evaluation and AI security platform (Percival agent evaluators, Domains research benchmarks) selling to AI product and lab teams.",
+        "LLM 평가·AI 보안 플랫폼(Percival 에이전트 평가, Domains 리서치 벤치마크)으로 AI 제품·랩 팀에 판매."
+      ]
+    },
+    {
+      "name": "Confident AI",
+      "price": "$0 Free · $200/mo Starter · $2,000/mo Scale",
+      "free": [
+        "LLM evaluation and observability platform built around the open-source DeepEval framework; sells eval coverage to engineering and PM teams.",
+        "오픈소스 DeepEval 프레임워크 기반의 LLM 평가·관측 플랫폼으로 엔지니어링·PM 팀에 평가 커버리지를 판매."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.confident-ai.com/pricing",
+      "note": [
+        "LLM evaluation and observability platform built around the open-source DeepEval framework; sells eval coverage to engineering and PM teams.",
+        "오픈소스 DeepEval 프레임워크 기반의 LLM 평가·관측 플랫폼으로 엔지니어링·PM 팀에 평가 커버리지를 판매."
+      ]
+    },
+    {
+      "name": "V7",
+      "price": "Custom (contact sales)",
+      "free": [
+        "Data labeling and document-AI data engine, now positioned as agentic workflow automation (V7 Go) for document-heavy enterprises.",
+        "데이터 라벨링·문서 AI 데이터 엔진에서 문서 중심 기업용 에이전트 워크플로 자동화(V7 Go)로 포지셔닝을 옮긴 업체."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.v7labs.com/pricing",
+      "note": [
+        "Data labeling and document-AI data engine, now positioned as agentic workflow automation (V7 Go) for document-heavy enterprises.",
+        "데이터 라벨링·문서 AI 데이터 엔진에서 문서 중심 기업용 에이전트 워크플로 자동화(V7 Go)로 포지셔닝을 옮긴 업체."
+      ]
+    },
+    {
+      "name": "Snorkel AI",
+      "price": "Custom (enterprise, contact sales)",
+      "free": [
+        "Expert data-as-a-service: research-led, expert-curated datasets and environment development for frontier labs and enterprises.",
+        "전문가 데이터 서비스(Data-as-a-Service): 프런티어 랩과 기업을 위한 연구 기반·전문가 큐레이션 데이터셋과 환경 개발."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://snorkel.ai/pricing/",
+      "note": [
+        "Expert data-as-a-service: research-led, expert-curated datasets and environment development for frontier labs and enterprises.",
+        "전문가 데이터 서비스(Data-as-a-Service): 프런티어 랩과 기업을 위한 연구 기반·전문가 큐레이션 데이터셋과 환경 개발."
+      ]
+    },
+    {
+      "name": "Surge AI",
+      "price": "Not published (contact sales)",
+      "free": [
+        "Human/expert data and RL data supplier for frontier model labs, with benchmark and data-annotation product lines.",
+        "프런티어 모델 랩에 인적·전문가 데이터와 RL 데이터를 공급하며 벤치마크·데이터 어노테이션 제품군을 운영."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.surgehq.ai/",
+      "note": [
+        "Human/expert data and RL data supplier for frontier model labs, with benchmark and data-annotation product lines.",
+        "프런티어 모델 랩에 인적·전문가 데이터와 RL 데이터를 공급하며 벤치마크·데이터 어노테이션 제품군을 운영."
+      ]
+    },
+    {
+      "name": "Encord",
+      "price": "Custom (Starter tier listed, price not shown)",
+      "free": [
+        "Multimodal data layer for AI teams: annotation, curation and agent evaluation for vision and physical-AI data.",
+        "AI 팀용 멀티모달 데이터 레이어: 비전·피지컬 AI 데이터의 어노테이션, 큐레이션, 에이전트 평가."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://encord.com/pricing/",
+      "note": [
+        "Multimodal data layer for AI teams: annotation, curation and agent evaluation for vision and physical-AI data.",
+        "AI 팀용 멀티모달 데이터 레이어: 비전·피지컬 AI 데이터의 어노테이션, 큐레이션, 에이전트 평가."
+      ]
+    },
+    {
+      "name": "Braintrust",
+      "price": "$0/mo Starter · $249/mo Pro · Custom Enterprise",
+      "free": [
+        "AI evaluation, tracing and observability platform for product and AI engineering teams, with an open-source SDK.",
+        "오픈소스 SDK를 갖춘 AI 평가·트레이싱·관측 플랫폼으로 제품·AI 엔지니어링 팀에 판매."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.braintrust.dev/pricing",
+      "note": [
+        "AI evaluation, tracing and observability platform for product and AI engineering teams, with an open-source SDK.",
+        "오픈소스 SDK를 갖춘 AI 평가·트레이싱·관측 플랫폼으로 제품·AI 엔지니어링 팀에 판매."
+      ]
+    },
+    {
+      "name": "Scale AI",
+      "price": "Custom (contact sales)",
+      "free": [
+        "Frontier data solutions: RL data, human data, test-and-evals for AI labs, governments and enterprises.",
+        "프런티어 데이터 솔루션: AI 랩·정부·기업을 위한 RL 데이터, 인적 데이터, 테스트·평가 서비스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://scale.com/pricing",
+      "note": [
+        "Frontier data solutions: RL data, human data, test-and-evals for AI labs, governments and enterprises.",
+        "프런티어 데이터 솔루션: AI 랩·정부·기업을 위한 RL 데이터, 인적 데이터, 테스트·평가 서비스."
+      ]
+    },
+    {
+      "name": "Labelbox",
+      "price": "Custom (contact sales; project budgets from $100k)",
+      "free": [
+        "\"The RL data engine for AI teams\": datasets, expert feedback on demand and RL rubrics/environments via Alignerr experts.",
+        "'AI 팀을 위한 RL 데이터 엔진': 데이터셋, 주문형 전문가 피드백, Alignerr 전문가를 통한 RL 루브릭·환경 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://labelbox.com/pricing/",
+      "note": [
+        "\"The RL data engine for AI teams\": datasets, expert feedback on demand and RL rubrics/environments via Alignerr experts.",
+        "'AI 팀을 위한 RL 데이터 엔진': 데이터셋, 주문형 전문가 피드백, Alignerr 전문가를 통한 RL 루브릭·환경 제공."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "#992 `hud jobs cancel --all --trace-id X` cancels all active jobs and ignores `--trace-id`",
+        "#992 `hud jobs cancel --all --trace-id X` cancels all active jobs and ignores `--trace-id`"
+      ],
+      "url": "https://github.com/hud-evals/hud-python/issues/992",
+      "note": [
+        "Cancel command with a trace filter cancels every active job instead of only the matching trace.",
+        "trace 필터를 줘도 모든 활성 작업이 취소되는 CLI 버그."
+      ]
+    },
+    {
+      "title": [
+        "#976 hud trace get crashes on string tool arguments after truncated Claude output",
+        "#976 hud trace get crashes on string tool arguments after truncated Claude output"
+      ],
+      "url": "https://github.com/hud-evals/hud-python/issues/976",
+      "note": [
+        "Trace viewer crashes when a tool call is a plain string after Claude output is truncated.",
+        "Claude 출력이 잘린 뒤 도구 인자가 문자열이면 trace 조회가 크래시한다."
+      ]
+    },
+    {
+      "title": [
+        "#974 Harbor import refuses earlier runs after a task is renamed, though instruction, environment and tests are unchanged",
+        "#974 Harbor import refuses earlier runs after a task is renamed, though instruction, environment and tests are unchanged"
+      ],
+      "url": "https://github.com/hud-evals/hud-python/issues/974",
+      "note": [
+        "Renaming a task breaks Harbor imports of earlier runs even when the task content is identical.",
+        "과제 이름만 바꿔도 내용이 같아도 이전 실행의 Harbor 가져오기가 거부된다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/hud-evals/",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/hud_evals",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/hud-evals/hud-python",
+      "kind": [
+        "Open-source SDK repo",
+        "오픈소스 SDK 저장소"
+      ]
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/wkjtmHYYjm",
+      "kind": [
+        "Community",
+        "커뮤니티"
+      ]
+    },
+    {
+      "name": "Y Combinator",
+      "url": "https://www.ycombinator.com/companies/hud",
+      "kind": [
+        "Accelerator profile (W25)",
+        "액셀러레이터 프로필(YC W25)"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Three-step vendor onboarding",
+        "3단계 벤더 온보딩"
+      ],
+      "body": [
+        "Vendor onboarding today leans on manual handoffs and live guidance, and vendors who stall before their first submission never reach listing or quality feedback.",
+        "벤더 온보딩이 수동 인계와 실시간 안내에 기대고 있어, 첫 제출 전에 막힌 벤더는 등록과 품질 피드백까지 가지 못합니다."
+      ],
+      "hypothesis": [
+        "A three-step checklist with a walkthrough video lifts first-submission rate for new vendors within 7 days.",
+        "3단계 체크리스트와 안내 영상이 있으면 신규 벤더의 7일 내 첫 제출률이 오릅니다."
+      ],
+      "test": [
+        "A/B new vendors 50/50 for 4 weeks (about 200 vendors): checklist plus video against current onboarding, read out at day 7.",
+        "신규 벤더를 4주간 50대 50로 나눠(약 200곳) 체크리스트·영상군과 기존 온보딩을 비교하고 7일 차에 결과를 봅니다."
+      ],
+      "kpi": [
+        "Share of new vendors with a first submission within 7 days",
+        "7일 안에 첫 제출을 한 신규 벤더 비율"
+      ],
+      "guardrail": [
+        "Quality rejection rate does not rise more than 5 points",
+        "품질 반려율이 5포인트 넘게 오르지 않음"
+      ],
+      "evidence": {
+        "audit": [
+          "vendor-onboarding",
+          "manual-handoffs"
+        ],
+        "reviewTopics": [
+          "vendor onboarding",
+          "submission"
+        ],
+        "pages": [
+          0,
+          2
+        ],
+        "keywords": [
+          "rl environments",
+          "training data marketplace",
+          "data vendor"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Plain-language quality feedback",
+        "쉬운 말 품질 피드백"
+      ],
+      "body": [
+        "After review, vendors often get notes that do not say clearly what to fix, so resubmissions miss the same quality criteria.",
+        "리뷰 후 벤더가 받는 메모가 무엇을 고쳐야 하는지 분명하지 않아, 재제출도 같은 기준에서 다시 떨어집니다."
+      ],
+      "hypothesis": [
+        "A scored rubric plus one plain-language next fix raises successful resubmission within 14 days.",
+        "점수형 루브릭과 쉬운 말의 다음 수정 하나를 주면 14일 안 성공 재제출이 늘어납니다."
+      ],
+      "test": [
+        "A/B reviewed submissions for 4 weeks: rubric with plain next fix against current feedback notes, read out on 14-day resubmission success.",
+        "4주간 리뷰 대상 제출을 A/B로 나눠 루브릭·다음 수정 병기군과 기존 피드백 메모를 14일 재제출 성공으로 비교합니다."
+      ],
+      "kpi": [
+        "Successful resubmission within 14 days",
+        "14일 안 성공 재제출률"
+      ],
+      "guardrail": [
+        "Reviewer minutes per submission do not grow more than 20 percent",
+        "제출당 리뷰어 소요 시간이 20퍼센트 넘게 늘지 않음"
+      ],
+      "evidence": {
+        "audit": [
+          "quality-feedback"
+        ],
+        "reviewTopics": [
+          "review feedback",
+          "resubmission"
+        ],
+        "keywords": [
+          "reward hacking",
+          "grader",
+          "rl environment quality"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Curated starter bundles for labs",
+        "랩 맞춤 스타터 번들"
+      ],
+      "body": [
+        "Research teams search and assess environments one by one before requesting access, so a new team starts slowly and strong assets stay buried in the catalog.",
+        "리서치 팀이 접근 요청 전에 환경을 하나씩 찾아 평가해야 해서 새 팀의 시작이 느리고 좋은 자산이 카탈로그에 묻힙니다."
+      ],
+      "hypothesis": [
+        "A pre-matched shortlist of five assets for new research teams raises shortlist to access request conversion.",
+        "신규 리서치 팀에 맞춤 자산 다섯 개를 먼저 보여 주면 목록에서 접근 요청으로 가는 전환이 오릅니다."
+      ],
+      "test": [
+        "Alternate weeks for 6 weeks: new research teams receive a curated shortlist against self-serve search, compare access request rate.",
+        "6주간 격주로 신규 리서치 팀에 큐레이션 목록을 주는 주와 셀프서브 검색 주를 번갈아 운영해 접근 요청률을 비교합니다."
+      ],
+      "kpi": [
+        "Shortlist to access request rate",
+        "추천 목록에서 접근 요청 전환율"
+      ],
+      "guardrail": [
+        "Vendor approval rejections for recommended assets do not rise",
+        "추천 자산에 대한 벤더 승인 거절이 늘지 않음"
+      ],
+      "evidence": {
+        "audit": [
+          "buyer-discovery"
+        ],
+        "reviewTopics": [
+          "discovery",
+          "access request"
+        ],
+        "keywords": [
+          "agent evaluation dataset",
+          "rl environments",
+          "coding agent evals"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Preview tasks before access request",
+        "접근 요청 전 태스크 미리보기"
+      ],
+      "body": [
+        "A research team cannot judge whether an environment fits its training need without requesting access first, which adds a vendor round trip to every assessment.",
+        "리서치 팀이 학습 목표에 맞는지 판단하려면 먼저 접근을 요청해야 해서, 평가마다 벤더 왕복이 붙습니다."
+      ],
+      "hypothesis": [
+        "Showing a sanitized sample of tasks and eval results on the asset page lifts asset view to access request rate.",
+        "자산 페이지에 정제된 샘플 태스크와 평가 결과를 보여 주면 조회에서 접근 요청으로 가는 전환이 오릅니다."
+      ],
+      "test": [
+        "A/B asset pages for 6 weeks: sample preview against current detail page, primary readout is access requests per 100 asset views.",
+        "6주간 자산 페이지를 A/B로 나눠 샘플 미리보기와 현재 상세 페이지를 자산 조회 100회당 접근 요청으로 비교합니다."
+      ],
+      "kpi": [
+        "Access requests per 100 asset views",
+        "자산 조회 100회당 접근 요청 수"
+      ],
+      "guardrail": [
+        "Vendor opt-out rate from preview stays under 10 percent",
+        "미리보기 거부 벤더 비율 10퍼센트 미만 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "asset-page",
+          "discovery"
+        ],
+        "reviewTopics": [
+          "preview",
+          "dataset sample"
+        ],
+        "keywords": [
+          "rl environment examples",
+          "training data sample",
+          "agent traces"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Domain landing pages for vendors",
+        "벤더용 도메인 랜딩 페이지"
+      ],
+      "body": [
+        "Domain specialists looking to sell finance, robotics or browser-use data land on general pages that do not speak to their vertical or show what a good task looks like.",
+        "금융, 로봇, 브라우저 사용 데이터를 팔려는 전문가가 일반 페이지에 도착해 자기 분야 이야기도, 좋은 태스크 예시도 보지 못합니다."
+      ],
+      "hypothesis": [
+        "One landing page per high-demand domain, with the vendor walkthrough and example tasks, converts more specialist visitors into vendor signups.",
+        "수요 높은 도메인마다 안내 영상과 예시 태스크를 담은 랜딩 페이지를 두면 전문 방문자가 벤더 가입으로 더 많이 전환됩니다."
+      ],
+      "test": [
+        "Ship three domain pages over 4 weeks and compare vendor signup rate with the generic vendor page, using a 4-week holdout where traffic allows.",
+        "4주간 도메인 페이지 세 개를 배포하고 일반 벤더 페이지와 가입률을 비교하며, 트래픽이 허락하면 4주 홀드아웃을 둡니다."
+      ],
+      "kpi": [
+        "Vendor signup rate from domain pages",
+        "도메인 페이지에서의 벤더 가입률"
+      ],
+      "guardrail": [
+        "Bounce rate on new pages is not worse than the site median",
+        "새 페이지 이탈률이 사이트 중앙값보다 나쁘지 않음"
+      ],
+      "evidence": {
+        "audit": [
+          "seo",
+          "vendor-acquisition"
+        ],
+        "reviewTopics": [
+          "vendor signup"
+        ],
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "keywords": [
+          "sell training data",
+          "rl environments for ai",
+          "synthetic data vendor"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "hud|hud\\.ai|datavendor|human union data"
+    },
+    {
+      "id": "rl-environments",
+      "name": [
+        "RL environments",
+        "RL 환경"
+      ],
+      "color": "#b4532a",
+      "match": "rl environment|reinforcement learning environment|training environment|rl task|harbor"
+    },
+    {
+      "id": "training-data",
+      "name": [
+        "Training data marketplace",
+        "학습 데이터 마켓"
+      ],
+      "color": "#7c5cbf",
+      "match": "training data|data marketplace|dataset|synthetic data|data vendor|sell data|license data"
+    },
+    {
+      "id": "evals",
+      "name": [
+        "Evals & QA",
+        "평가와 QA"
+      ],
+      "color": "#0e7490",
+      "match": "eval|evaluation|benchmark|grader|reward hacking|trace|qa agent"
+    },
+    {
+      "id": "competitors",
+      "name": [
+        "Competitors",
+        "경쟁사"
+      ],
+      "color": "#be185d",
+      "match": "mercor|gdpval|expertcrowd|toptal|scale ai"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#6b7280",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "rl-environments",
+    "training-data",
+    "evals",
+    "competitors",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

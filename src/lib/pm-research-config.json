@@ -1,0 +1,67 @@
+{
+  "brand": "HUD",
+  "feedback": {
+    "repo": "hud-evals/hud-python",
+    "query": "\"graded as a real 0\"",
+    "logo": "/brand/strategy/github.svg",
+    "label": {
+      "en": "Open HUD bug reports",
+      "ko": "HUD 오류 제보 보기"
+    },
+    "title": {
+      "en": "HUD bug reports",
+      "ko": "HUD 오류 제보"
+    },
+    "linkLabel": "GitHub Issues"
+  },
+  "integrations": {
+    "slack": {
+      "logo": "/brand/strategy/slack.png",
+      "href": "https://slack.com/",
+      "en": "Slack",
+      "ko": "Slack"
+    },
+    "notion": {
+      "logo": "/brand/strategy/notion.svg",
+      "href": "https://www.notion.so/",
+      "en": "Notion",
+      "ko": "Notion"
+    },
+    "gmail": {
+      "logo": "/brand/strategy/gmail.png",
+      "href": "https://mail.google.com/",
+      "en": "Gmail",
+      "ko": "Gmail"
+    },
+    "calendar": {
+      "logo": "/brand/strategy/googlecalendar.svg",
+      "href": "https://calendar.google.com/",
+      "en": "Google Calendar",
+      "ko": "Google Calendar"
+    },
+    "googleanalytics": {
+      "logo": "/brand/strategy/analytics.svg",
+      "href": "https://analytics.google.com/",
+      "en": "Google Analytics",
+      "ko": "Google Analytics"
+    },
+    "posthog": {
+      "logo": "/brand/strategy/posthog.svg",
+      "href": "https://posthog.com/",
+      "en": "PostHog",
+      "ko": "PostHog"
+    },
+    "sentry": {
+      "logo": "/brand/strategy/sentry.svg",
+      "href": "https://sentry.io/",
+      "en": "Sentry",
+      "ko": "Sentry"
+    },
+    "grafana": {
+      "logo": "/brand/strategy/grafana.svg",
+      "href": "https://grafana.com/",
+      "en": "Grafana",
+      "ko": "Grafana"
+    }
+  }
+}

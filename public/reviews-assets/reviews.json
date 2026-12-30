@@ -1,0 +1,1863 @@
+{
+  "reviews": [
+    {
+      "id": "at-hud-sdk-20261103",
+      "companyId": "hud",
+      "company": "HUD",
+      "platform": "Agent Tested",
+      "rating": 3,
+      "date": "2026-11-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "HUD SDK",
+      "titleI18n": [
+        "HUD SDK",
+        "HUD SDK"
+      ],
+      "summary": [
+        "An independent hands-on lab test scored the HUD SDK 3/5: multi-turn MCP tool tasks graded correctly, but model-side failures (429s, empty replies) and broken sandboxes are scored 0.0 as wrong answers with exit 0, agent timeouts count as wrong answers, MCP tools ignore tool_timeout_seconds, and hud 0.6.22 pins an unpatched FastMCP 4.0.9.",
+        "독립 랩이 HUD SDK를 직접 테스트해 3/5점을 줬다. 멀티턴 MCP 도구 과제는 정확히 채점됐지만 모델 측 오류(429·빈 응답)와 망가진 샌드박스가 오답(0.0)으로 채점되면서 exit 0으로 보고되고, 에이전트 타임아웃도 오답 처리되며, MCP 도구는 tool_timeout_seconds를 무시하고, hud 0.6.22는 패치되지 않은 FastMCP 4.0.9를 고정한다."
+      ],
+      "text": "An independent hands-on lab test scored the HUD SDK 3/5: multi-turn MCP tool tasks graded correctly, but model-side failures (429s, empty replies) and broken sandboxes are scored 0.0 as wrong answers with exit 0, agent timeouts count as wrong answers, MCP tools ignore tool_timeout_seconds, and hud 0.6.22 pins an unpatched FastMCP 4.0.9.",
+      "topic": "reliability",
+      "url": "https://agenttested.dev/directory/hud-sdk",
+      "listingUrl": "https://agenttested.dev/directory/hud-sdk",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "anchor-hud-20261224",
+      "companyId": "hud",
+      "company": "HUD",
+      "platform": "Anchor Terminal",
+      "rating": 3,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "HUD — Grade C, 55.8/100 (desk review)",
+      "titleI18n": [
+        "HUD — Grade C, 55.8/100 (desk review)",
+        "HUD — C등급, 55.8/100 (문서 기반 평가)"
+      ],
+      "summary": [
+        "Anchor Terminal first graded HUD 55.8/100 (grade C, medium confidence) on 24 Dec 2026: a public OpenAPI file with 154 operations, a read-only MCP server and documented rate limits are strengths, but there is no status page, SLA or changelog, API keys have no scopes, a new team starts with zero credits ($10 or Pro plan needed before a hosted run), one route was deprecated and sunset the same day (19 Nov 2026), and the privacy policy gives no retention periods; reliability 42/100, payments and pricing 25/100.",
+        "앵커터미널은 2026년 12월 24일 HUD에 55.8/100(C등급, 신뢰도 보통)을 처음 부여했다. 154개 오퍼레이션의 공개 OpenAPI, 읽기 전용 MCP 서버, 문서화된 요청 한도는 강점이지만 상태 페이지·SLA·변경 로그가 없고 API 키에 스코프가 없으며 신규 팀 크레딧이 0(호스팅 실행 전 $10 또는 Pro 플랜 필요), 한 라우트가 2026년 11월 19일 같은 날 폐기·종료 예고됐고 개인정보처리방침에 보관 기간이 없다. 신뢰성 42/100, 결제·가격 25/100."
+      ],
+      "text": "Anchor Terminal first graded HUD 55.8/100 (grade C, medium confidence) on 24 Dec 2026: a public OpenAPI file with 154 operations, a read-only MCP server and documented rate limits are strengths, but there is no status page, SLA or changelog, API keys have no scopes, a new team starts with zero credits ($10 or Pro plan needed before a hosted run), one route was deprecated and sunset the same day (19 Nov 2026), and the privacy policy gives no retention periods; reliability 42/100, payments and pricing 25/100.",
+      "topic": "reliability",
+      "url": "https://www.anchorterminal.com/tools/hud",
+      "listingUrl": "https://www.anchorterminal.com/tools/hud",
+      "collectedAt": "2026-12-29"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "hud",
+      "company": "HUD",
+      "platform": "G2",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.g2.com/products/hud/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 seller profile for HUD exists (g2.com/sellers/hud-2026-08-19) but shows 0 reviews: \"There are not enough reviews for HUD for G2 to provide buying insight.\" rating 0 here means no rating yet."
+    },
+    {
+      "companyId": "hud",
+      "company": "HUD",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/hud.ai",
+      "collectedAt": "2026-12-29",
+      "notes": "No Trustpilot business profile for hud.ai (404 on 2026-12-29)."
+    },
+    {
+      "companyId": "hud",
+      "company": "HUD",
+      "platform": "Agent Tested",
+      "rating": 3,
+      "reviewCount": 1,
+      "url": "https://agenttested.dev/directory/hud-sdk",
+      "collectedAt": "2026-12-29",
+      "notes": "Hands-on lab score 3/5 on a 1-5 rubric, last tested 2026-11-03 on hud 0.6.22; \"No external reviews collected yet\"."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-29",
+  "officialSources": [
+    {
+      "url": "https://docs.hud.ai/platform/billing.md",
+      "type": "official website"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-outlier-6b32e216",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Refuse to let people sign up",
+      "titleI18n": [
+        "Refuse to let people sign up",
+        "가입 자체를 못 하게 만든다"
+      ],
+      "summary": [
+        "Phone verification loops back to the Create Profile page with no explanation, so the reviewer cannot sign up.",
+        "휴대폰 인증을 하면 설명도 없이 프로필 생성 페이지로 되돌아가 가입을 끝낼 수 없다고 한다."
+      ],
+      "text": "Phone verification loops back to the Create Profile page with no explanation, so the reviewer cannot sign up.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b32e2162790ccfc5b869f6b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32e2162790ccfc5b869f6b",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-alignerr-6b32b5a0",
+      "companyId": "alignerr",
+      "company": "Alignerr",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "They pay less than they owe",
+      "titleI18n": [
+        "They pay less than they owe",
+        "받아야 할 금액보다 적게 지급한다"
+      ],
+      "summary": [
+        "The reviewer says Alignerr pays less than owed and late, and removes people from projects without notice after a lot of positively reviewed work.",
+        "받아야 할 금액보다 적고 늦게 지급하며, 좋은 평가를 받은 작업을 많이 한 뒤에도 예고 없이 프로젝트에서 제외한다고 한다."
+      ],
+      "text": "The reviewer says Alignerr pays less than owed and late, and removes people from projects without notice after a lot of positively reviewed work.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b32b5a006e7bac428d84c5c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b32b5a006e7bac428d84c5c",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-6b30ce31",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "An unstable working environment…",
+      "titleI18n": [
+        "An unstable working environment…",
+        "불안정한 근무 환경…"
+      ],
+      "summary": [
+        "The reviewer describes every second being monitored, mistakes rarely tolerated, no trust, and pay kept as low as possible.",
+        "매초 모니터링되고 실수가 거의 용납되지 않으며 신뢰가 없고 보수를 최대한 낮게 주는 환경이라고 설명한다."
+      ],
+      "text": "The reviewer describes every second being monitored, mistakes rarely tolerated, no trust, and pay kept as low as possible.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b30ce31168b31ecf40c64af",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b30ce31168b31ecf40c64af",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-micro1-6b31896a",
+      "companyId": "micro1",
+      "company": "micro1",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The INITIAL attempt was disconnected..",
+      "titleI18n": [
+        "The INITIAL attempt was disconnected..",
+        "첫 시도가 끊겼다.."
+      ],
+      "summary": [
+        "The first AI interview disconnected, the second completed but gave no final result, and account setup is blocked until a result exists.",
+        "첫 AI 면접이 끊겼고 두 번째는 끝까지 진행됐지만 최종 결과가 없었으며, 결과가 나오기 전에는 계정 설정도 안 된다고 한다."
+      ],
+      "text": "The first AI interview disconnected, the second completed but gave no final result, and account setup is blocked until a result exists.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b31896a1fbf26f00d4b4513",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b31896a1fbf26f00d4b4513",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-micro1-6b313cf4",
+      "companyId": "micro1",
+      "company": "micro1",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Serious technical failures undermine the fairness of Micro1’s AI recruitment process",
+      "titleI18n": [
+        "Serious technical failures undermine the fairness of Micro1’s AI recruitment process",
+        "심각한 기술 장애가 Micro1 AI 채용의 공정성을 훼손한다"
+      ],
+      "summary": [
+        "During a Legal Expert interview the AI interviewer Zara became unresponsive and asked incomplete questions, forcing the candidate to stop, yet an automated notice followed.",
+        "Legal Expert 면접에서 AI 면접관 Zara가 응답하지 않고 불완전한 질문을 해 면접을 중단해야 했는데, 이후 자동 통지가 왔다고 한다."
+      ],
+      "text": "During a Legal Expert interview the AI interviewer Zara became unresponsive and asked incomplete questions, forcing the candidate to stop, yet an automated notice followed.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b313cf4d2ece5098c17b36b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b313cf4d2ece5098c17b36b",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-6b2f7a0d",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I was deactivate mid-onboarding the s2s…",
+      "titleI18n": [
+        "I was deactivate mid-onboarding the s2s…",
+        "s2s 온보딩 도중 비활성화됐다…"
+      ],
+      "summary": [
+        "A contributor was deactivated mid-onboarding for the s2s Tagalog project right before their first task, and support only sent an automated email.",
+        "지원자는 s2s 타갈로그 프로젝트 온보딩 중 첫 과제를 시작하기 직전에 비활성화됐고, 고객지원은 자동 이메일만 보냈다고 한다."
+      ],
+      "text": "A contributor was deactivated mid-onboarding for the s2s Tagalog project right before their first task, and support only sent an automated email.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6b2f7a0d80ef96d7d173b567",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2f7a0d80ef96d7d173b567",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-da-6b2e8d35",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Robbed of close to 8000$.",
+      "titleI18n": [
+        "Robbed of close to 8000$.",
+        "거의 8,000달러를 빼앗겼다."
+      ],
+      "summary": [
+        "After weeks of hourly projects, about $8,000 was pending when the account was frozen or blocked after one flagged submission.",
+        "몇 주간 시급 프로젝트를 한 뒤 약 8,000달러가 지급 대기 중이었는데, 한 제출 건이 문제로 표시되자 계정이 동결·차단됐다고 한다."
+      ],
+      "text": "After weeks of hourly projects, about $8,000 was pending when the account was frozen or blocked after one flagged submission.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2e8d355da8cf1bd3f01c30",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2e8d355da8cf1bd3f01c30",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-6b2d1955",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Permanently banned without clear reason after submitting an appeal",
+      "titleI18n": [
+        "Permanently banned without clear reason after submitting an appeal",
+        "이의신청 후 이유 없이 영구 정지"
+      ],
+      "summary": [
+        "The account was deactivated while the reviewer was reading instructions, and the appeal ended in a permanent ban with no transparent explanation or proof of a violation.",
+        "안내를 읽는 중 계정이 비활성화됐고, 이의신청 결과 위반 증거나 투명한 설명 없이 영구 정지됐다고 한다."
+      ],
+      "text": "The account was deactivated while the reviewer was reading instructions, and the appeal ended in a permanent ban with no transparent explanation or proof of a violation.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6b2d1955f62d13d824c33fe5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2d1955f62d13d824c33fe5",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-6b2cd97d",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Stay away",
+      "titleI18n": [
+        "Stay away",
+        "멀리 하세요"
+      ],
+      "summary": [
+        "The reviewer says Outlier never really pays and bans for no reason, and claims its five-star reviews are AI generated.",
+        "실제로 돈을 주지 않고 이유 없이 정지하며, 별점 5점 리뷰는 AI가 만든 것이라고 주장한다."
+      ],
+      "text": "The reviewer says Outlier never really pays and bans for no reason, and claims its five-star reviews are AI generated.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2cd97dd7504e7966739abc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2cd97dd7504e7966739abc",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-6b2c7bea",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Appen recruited Russian speakers",
+      "titleI18n": [
+        "Appen recruited Russian speakers",
+        "Appen이 러시아어 화자를 모집했다"
+      ],
+      "summary": [
+        "An applicant waited 59 days for Appen to review identity and location verification, then the application was closed without explanation.",
+        "지원자는 신원·위치 확인 심사를 59일 기다린 끝에 설명 없이 지원이 종료됐다고 한다."
+      ],
+      "text": "An applicant waited 59 days for Appen to review identity and location verification, then the application was closed without explanation.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6b2c7bea6c390f95978a609e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2c7bea6c390f95978a609e",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-da-6b2d56b6",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Demanding Application Process with Little Transparency or Accountability",
+      "titleI18n": [
+        "Demanding Application Process with Little Transparency or Accountability",
+        "투명성과 책임감이 부족한 까다로운 지원 절차"
+      ],
+      "summary": [
+        "The reviewer cites hours of unpaid qualifying assessments, inconsistent assignments and confusing instructions.",
+        "몇 시간씩 걸리는 무급 자격 평가, 일감의 불규칙함, 이해하기 어려운 지시를 지적한다."
+      ],
+      "text": "The reviewer cites hours of unpaid qualifying assessments, inconsistent assignments and confusing instructions.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b2d56b67400faa53782f962",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2d56b67400faa53782f962",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-da-6b2bfe9a",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Account deactivated without explanation or any meaningful avenue for appeal",
+      "titleI18n": [
+        "Account deactivated without explanation or any meaningful avenue for appeal",
+        "설명도, 실질적 이의 절차도 없이 계정 비활성화"
+      ],
+      "summary": [
+        "The account was restricted with a generic message about quality standards or Terms of Service, with no detail on which applied and no real appeal path.",
+        "품질 기준 또는 이용약관 위반이라는 획일적 메시지만 받고 계정이 제한됐으며, 무엇이 문제인지 설명도 실질적 이의 경로도 없었다고 한다."
+      ],
+      "text": "The account was restricted with a generic message about quality standards or Terms of Service, with no detail on which applied and no real appeal path.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6b2bfe9a60a8f5d4b21e7e55",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2bfe9a60a8f5d4b21e7e55",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-6b292938",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "You will never see your money",
+      "titleI18n": [
+        "You will never see your money",
+        "돈은 절대 못 받는다"
+      ],
+      "summary": [
+        "The reviewer worked multiple projects, was promised a solid amount that never reached earnings, and could not reach support or log in to the app.",
+        "여러 프로젝트를 했고 상당한 금액을 약속받았지만 수익에 반영되지 않았으며, 고객지원 연락과 앱 로그인도 되지 않았다고 한다."
+      ],
+      "text": "The reviewer worked multiple projects, was promised a solid amount that never reached earnings, and could not reach support or log in to the app.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2929381fed9ce8ed1e625a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2929381fed9ce8ed1e625a",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-92d4495a",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No payout or update after completing Project Arrietty (Ticket #01287891)",
+      "titleI18n": [
+        "No payout or update after completing Project Arrietty (Ticket #01287891)",
+        "Project Arrietty 완료 후 보수도 회신도 없다 (티켓 #01287891)"
+      ],
+      "summary": [
+        "Submitted Project Arrietty sessions in the Appen Mobile app in November 2026 with acceptance screens, opened tickets, and still has no QA status or reward.",
+        "2026년 11월 앱에서 승인 화면과 함께 Project Arrietty 세션을 제출하고 티켓도 열었지만, 아직 검수 결과도 보수도 받지 못했다고 말한다."
+      ],
+      "text": "Submitted Project Arrietty sessions in the Appen Mobile app in November 2026 with acceptance screens, opened tickets, and still has no QA status or reward.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b291e84a54df0e592d4495a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b291e84a54df0e592d4495a",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-turing-6b25c93b",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Do not trust this company.roject and…",
+      "titleI18n": [
+        "Do not trust this company.roject and…",
+        "이 회사를 믿지 마세요. 프로젝트…"
+      ],
+      "summary": [
+        "The reviewer was accepted to a project and logged in at the agreed time, but no one showed up and there was no response or feedback.",
+        "프로젝트에 합격해 정해진 시간에 접속했지만 아무도 나타나지 않았고 응답이나 피드백도 없었다고 한다."
+      ],
+      "text": "The reviewer was accepted to a project and logged in at the agreed time, but no one showed up and there was no response or feedback.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b25c93bf51377de9de32204",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b25c93bf51377de9de32204",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-da-6b240220",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Earned balance held for 6 months with no usable payout option",
+      "titleI18n": [
+        "Earned balance held for 6 months with no usable payout option",
+        "6개월째 묶인 수익, 쓸 수 있는 출금 수단 없음"
+      ],
+      "summary": [
+        "An earned balance has been unpaid since June because PayPal does not operate in Türkiye and Payoneer closed the reviewer’s account; support only sends canned replies.",
+        "튀르키예에서는 페이팔을 쓸 수 없고 페이오니어 계정이 닫혀 6월부터 수익을 출금하지 못하고 있으며, 고객지원은 정형 답변만 보낸다고 한다."
+      ],
+      "text": "An earned balance has been unpaid since June because PayPal does not operate in Türkiye and Payoneer closed the reviewer’s account; support only sends canned replies.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b240220c65a76ed4659dd22",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b240220c65a76ed4659dd22",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-c1871b5c",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Told my travel was fine, then deactivated for it, and support won't listen",
+      "titleI18n": [
+        "Told my travel was fine, then deactivated for it, and support won't listen",
+        "여행 문제없다더니 그걸로 계정 정지, 고객지원은 듣지 않는다"
+      ],
+      "summary": [
+        "An Aether contributor says support confirmed in writing that working from Algeria was allowed, then deactivated the account for exactly that on 15 Dec 2026.",
+        "Aether 기여자는 고객지원이 알제리에서의 작업이 허용된다고 서면으로 확인해 줬는데, 2026년 12월 15일 바로 그 이유로 계정이 비활성화됐다고 말한다."
+      ],
+      "text": "An Aether contributor says support confirmed in writing that working from Algeria was allowed, then deactivated the account for exactly that on 15 Dec 2026.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b212cfd1b578d36c1871b5c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b212cfd1b578d36c1871b5c",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-9daa5832",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-12-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Waste of time!",
+      "titleI18n": [
+        "Waste of time!",
+        "시간 낭비!"
+      ],
+      "summary": [
+        "After the application, video interview and acceptance, the reviewer found no jobs ever listed on the platform and asks why Outlier keeps recruiting.",
+        "지원서와 영상 면접, 합격까지 거쳤는데 플랫폼에 일감이 전혀 없다며, 왜 계속 사람을 모집하는지 묻는다."
+      ],
+      "text": "After the application, video interview and acceptance, the reviewer found no jobs ever listed on the platform and asks why Outlier keeps recruiting.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b201ab0c646ede19daa5832",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b201ab0c646ede19daa5832",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-da-6b1eecf2",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible, Terrible, Terrible.",
+      "titleI18n": [
+        "Terrible, Terrible, Terrible.",
+        "최악, 최악, 최악."
+      ],
+      "summary": [
+        "The reviewer calls onboarding over-complicated for other platforms and says money owed cannot be withdrawn while support takes about five days per reply.",
+        "온보딩이 다른 AI 학습 사이트들보다 훨씬 복잡하고, 받을 돈도 출금이 안 되며 고객지원 응답은 한 번에 5일씩 걸린다고 한다."
+      ],
+      "text": "The reviewer calls onboarding over-complicated for other platforms and says money owed cannot be withdrawn while support takes about five days per reply.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b1eecf278f3d3cf5775296a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1eecf278f3d3cf5775296a",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-96a57e0f",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-13",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Trash",
+      "titleI18n": [
+        "Trash",
+        "쓰레기"
+      ],
+      "summary": [
+        "A contributor with high accuracy says they were banned randomly with no warning and no clear reason given.",
+        "정확도 높은 기여자였는데 경고도 명확한 사유도 없이 무작위로 계정이 차단됐다고 말한다."
+      ],
+      "text": "A contributor with high accuracy says they were banned randomly with no warning and no clear reason given.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b1e7f8e019e578296a57e0f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1e7f8e019e578296a57e0f",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-eac5f72a",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "STAY AWAY FROM THIS PLATFORM",
+      "titleI18n": [
+        "STAY AWAY FROM THIS PLATFORM",
+        "이 플랫폼은 피하라"
+      ],
+      "summary": [
+        "Accuses Outlier of deactivating accounts just before payday under a vague 'Community Guidelines' excuse and keeping the pending balance.",
+        "급여일 직전에 '커뮤니티 가이드라인'이라는 모호한 핑계로 계정을 정지시키고 미지급 잔액을 가져간다고 비난한다."
+      ],
+      "text": "Accuses Outlier of deactivating accounts just before payday under a vague 'Community Guidelines' excuse and keeping the pending balance.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b1dc3a3bf7770f6eac5f72a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1dc3a3bf7770f6eac5f72a",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-turing-6b1bd84a",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "They advertise referral rewards, then reject your identity verification",
+      "titleI18n": [
+        "They advertise referral rewards, then reject your identity verification",
+        "추천 보상을 광고한 뒤 신원 인증을 거절한다"
+      ],
+      "summary": [
+        "The reviewer says genuine documents were rejected at identity verification with no clear explanation, blocking the referral rewards Turing promotes.",
+        "진짜 신분증을 냈는데도 명확한 설명 없이 신원 인증이 거절돼, Turing이 광고하는 추천 보상을 받을 수 없게 됐다고 한다."
+      ],
+      "text": "The reviewer says genuine documents were rejected at identity verification with no clear explanation, blocking the referral rewards Turing promotes.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6b1bd84ac98e21e914d8a501",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1bd84ac98e21e914d8a501",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-c210cda0",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Extremely disappointing support service.",
+      "titleI18n": [
+        "Extremely disappointing support service.",
+        "극도로 실망스러운 고객 지원"
+      ],
+      "summary": [
+        "Says an onboarding assessment confirmed as passed was followed three seconds later by removal from the project, and support refused to restore access.",
+        "온보딩 평가를 통과했다는 확인이 뜬 지 3초 만에 프로젝트에서 제외됐고, 고객지원은 접근 복구를 거부했다고 말한다."
+      ],
+      "text": "Says an onboarding assessment confirmed as passed was followed three seconds later by removal from the project, and support refused to restore access.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b1c481784f57c9dc210cda0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1c481784f57c9dc210cda0",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-40d00a85",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Deactivated after a platform technical glitch despite being a former Oracle with zero recent activity",
+      "titleI18n": [
+        "Deactivated after a platform technical glitch despite being a former Oracle with zero recent activity",
+        "플랫폼 기술 오류 뒤 계정 비활성화, 한때 Oracle 등급이었지만 최근 활동은 없었다"
+      ],
+      "summary": [
+        "A former Oracle-status contributor says a platform error broke the video skill screening and Outlier then permanently deactivated the account instead of allowing a retake.",
+        "한때 Oracle 등급이던 기여자는 영상 스킬 심사 중 플랫폼 오류가 났는데, 재응시를 허용하는 대신 계정을 영구 비활성화했다고 말한다."
+      ],
+      "text": "A former Oracle-status contributor says a platform error broke the video skill screening and Outlier then permanently deactivated the account instead of allowing a retake.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b1a8bb34bb3aa4c40d00a85",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1a8bb34bb3aa4c40d00a85",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-eec0ecf0",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Worst Freelance Platform – Unfair, Biased, and Completely Unaccountable",
+      "titleI18n": [
+        "Worst Freelance Platform – Unfair, Biased, and Completely Unaccountable",
+        "최악의 프리랜스 플랫폼, 불공정하고 편향적이며 책임지지 않는다"
+      ],
+      "summary": [
+        "Claims tasks go to insiders, pay rates rest on unrealistic time estimates, and accounts are deactivated without warning when workload drops.",
+        "일감은 내부 인맥에게 돌아가고 보수는 비현실적인 소요시간 추정에 기반하며, 일감이 줄면 경고 없이 계정을 비활성화한다고 주장한다."
+      ],
+      "text": "Claims tasks go to insiders, pay rates rest on unrealistic time estimates, and accounts are deactivated without warning when workload drops.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b19888f6bb1e216eec0ecf0",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b19888f6bb1e216eec0ecf0",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-6b16b124",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Appen Poliwag – A disgraceful experience for independent contractors",
+      "titleI18n": [
+        "Appen Poliwag – A disgraceful experience for independent contractors",
+        "Appen Poliwag – 독립 계약자에게 수치스러운 경험"
+      ],
+      "summary": [
+        "After 70+ hours on the Poliwag transcription project, the reviewer reports QA decisions contradicting guidelines, no effective dispute mechanism, lost hours from technical failures and unanswered emails.",
+        "Poliwag 전사 프로젝트에서 70시간 넘게 일한 뒤, 가이드라인과 상충하는 QA 판정, 실효성 없는 이의 절차, 기술 장애로 인한 작업 시간 손실, 답 없는 메일을 겪었다고 한다."
+      ],
+      "text": "After 70+ hours on the Poliwag transcription project, the reviewer reports QA decisions contradicting guidelines, no effective dispute mechanism, lost hours from technical failures and unanswered emails.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b16b1247e9cbf808de52b53",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b16b1247e9cbf808de52b53",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-5293bf2d",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I suspect that this is not a legitimate recruitment service",
+      "titleI18n": [
+        "I suspect that this is not a legitimate recruitment service",
+        "정상적인 채용 서비스가 아닌 것 같다"
+      ],
+      "summary": [
+        "Suspects a scheme to harvest LinkedIn, GitHub, national ID and facial-verification data, noting the account was closed for a 'policy violation' 10 minutes later.",
+        "링크드인·깃허브·신분증·얼굴 인증 자료를 모으는 수법이 의심된다며, AI 면접을 본 지 10분 만에 '정책 위반'으로 계정이 닫혔다고 말한다."
+      ],
+      "text": "Suspects a scheme to harvest LinkedIn, GitHub, national ID and facial-verification data, noting the account was closed for a 'policy violation' 10 minutes later.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b167131a3274b2f5293bf2d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b167131a3274b2f5293bf2d",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-dataannotation-a73b847e",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Extremely frustrating experience – feels like a scam",
+      "titleI18n": [
+        "Extremely frustrating experience – feels like a scam",
+        "극도로 답답한 경험, 사기처럼 느껴진다"
+      ],
+      "summary": [
+        "A Google sign-in redirect loop keeps asking the reviewer to sign up again while saying the email already exists, leaving the account inaccessible.",
+        "구글 로그인 뒤 다시 가입하라는 화면이 반복되고 이메일이 이미 존재한다고 떠서 계정에 접근할 수 없다고 말한다."
+      ],
+      "text": "A Google sign-in redirect loop keeps asking the reviewer to sign up again while saying the email already exists, leaving the account inaccessible.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b17083c6fde124fa73b847e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b17083c6fde124fa73b847e",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-dataannotation-008f23be",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No projects and no tech support",
+      "titleI18n": [
+        "No projects and no tech support",
+        "프로젝트도 없고 기술 지원도 없다"
+      ],
+      "summary": [
+        "A programmer says the project dashboard has been empty for a month, with no introductory testing and support ignoring questions about account status.",
+        "프로그래머라고 밝힌 작성자는 한 달째 프로젝트 대시보드가 비어 있고, 기술 지원도 계정 상태 문의를 무시한다고 말한다."
+      ],
+      "text": "A programmer says the project dashboard has been empty for a month, with no introductory testing and support ignoring questions about account status.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b16a2659ec3aa55008f23be",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b16a2659ec3aa55008f23be",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-dataannotation-f1280f1c",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "10 days of work and my entire balance withheld",
+      "titleI18n": [
+        "10 days of work and my entire balance withheld",
+        "10일간 일했는데 잔액 전액이 보류됐다"
+      ],
+      "summary": [
+        "After 10 days of full-time work the reviewer was accused of misusing the timing system, had the whole balance withheld, and says the account was deleted.",
+        "10일간 전일제로 일한 뒤 시간 기록 시스템을 악용했다는 혐의를 받고 잔액 전액이 보류됐으며 계정도 삭제됐다고 말한다."
+      ],
+      "text": "After 10 days of full-time work the reviewer was accused of misusing the timing system, had the whole balance withheld, and says the account was deleted.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b158d15c2f7ae95f1280f1c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b158d15c2f7ae95f1280f1c",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-micro1-56b3a7a6",
+      "companyId": "micro1",
+      "company": "micro1",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "You guys need to provide long-term jobs…",
+      "titleI18n": [
+        "You guys need to provide long-term jobs…",
+        "장기 일자리를 제공해야 한다"
+      ],
+      "summary": [
+        "Complains that micro1 offers only short gigs lasting days or weeks tied to a single project, and asks for real long-term jobs.",
+        "프로젝트 하나에 묶인 며칠·몇 주짜리 단기 일감만 준다며, 진짜 장기 일자리를 달라고 요구한다."
+      ],
+      "text": "Complains that micro1 offers only short gigs lasting days or weeks tied to a single project, and asks for real long-term jobs.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b14a7decce3d60956b3a7a6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b14a7decce3d60956b3a7a6",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-718fe393",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Not worth trying",
+      "titleI18n": [
+        "Not worth trying",
+        "시도할 가치 없음"
+      ],
+      "summary": [
+        "Describes long onboarding webinars and personal ID demands, then permanent deactivation for an unexplained rule violation with earnings lost.",
+        "몇 시간짜리 온보딩 웨비나와 신분증 요구를 거쳤는데, 설명 없는 규칙 위반으로 영구 비활성화돼 수익도 못 받았다고 말한다."
+      ],
+      "text": "Describes long onboarding webinars and personal ID demands, then permanent deactivation for an unexplained rule violation with earnings lost.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b12a7eb65233675718fe393",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b12a7eb65233675718fe393",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-dataannotation-0f9e31d7",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Prevent workers from receiving pay...",
+      "titleI18n": [
+        "Prevent workers from receiving pay...",
+        "일한 사람들이 보수를 못 받게 한다"
+      ],
+      "summary": [
+        "Says DataAnnotation blocks payment for completed projects, removes workers without notice, and ignores contractors' emails.",
+        "완료한 프로젝트의 보수를 막고, 예고 없이 작업자를 내보내며, 계약자 메일에 답하지 않는다고 주장한다."
+      ],
+      "text": "Says DataAnnotation blocks payment for completed projects, removes workers without notice, and ignores contractors' emails.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b1252fbdc3e85150f9e31d7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1252fbdc3e85150f9e31d7",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-micro1-44b741cf",
+      "companyId": "micro1",
+      "company": "micro1",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The experience is not palatable",
+      "titleI18n": [
+        "The experience is not palatable",
+        "경험이 좋지 않았다"
+      ],
+      "summary": [
+        "Says the AI interviewer Zara keeps asking irrelevant, repetitive questions and hardly anyone passes the interview.",
+        "AI 면접관 Zara가 무관한 질문을 반복하고, 면접을 통과하는 사람이 거의 없다고 말한다."
+      ],
+      "text": "Says the AI interviewer Zara keeps asking irrelevant, repetitive questions and hardly anyone passes the interview.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6b1302cfc143a21e44b741cf",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1302cfc143a21e44b741cf",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-turing-b9c8e72b",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Promises are not kept",
+      "titleI18n": [
+        "Promises are not kept",
+        "약속을 지키지 않는다"
+      ],
+      "summary": [
+        "Says the Zoom sessions were supposed to be paid but were left out of the November payout.",
+        "줌 세션이 유급이어야 했는데 11월 지급액에 포함되지 않았다고 말한다."
+      ],
+      "text": "Says the Zoom sessions were supposed to be paid but were left out of the November payout.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b126725d38cf5b6b9c8e72b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b126725d38cf5b6b9c8e72b",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-outlier-e18d5cb1",
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Got banned for following their own support instructions and called a fraud for no reason",
+      "titleI18n": [
+        "Got banned for following their own support instructions and called a fraud for no reason",
+        "지원팀 안내대로 했더니 차단되고 이유 없이 사기꾼 취급"
+      ],
+      "summary": [
+        "Says the account worked fine in Morocco; before a trip to Egypt he confirmed with the chatbot, support twice and project QMs that travel was allowed, then was banned.",
+        "모로코에서 문제없이 일했고, 이집트 여행 전 챗봇과 고객지원, 프로젝트 PM에게 이동이 허용된다고 확인했는데도 차단됐다고 말한다."
+      ],
+      "text": "Says the account worked fine in Morocco; before a trip to Egypt he confirmed with the chatbot, support twice and project QMs that travel was allowed, then was banned.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b0d8ede4f9414e8e18d5cb1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0d8ede4f9414e8e18d5cb1",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-dataannotation-aa9813c3",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Never given a reason for being fired",
+      "titleI18n": [
+        "Never given a reason for being fired",
+        "해고 사유를 끝내 알려주지 않았다"
+      ],
+      "summary": [
+        "A high earner of about six months got the 'dash of death' with no explanation and says the company ignores the questions it does not want to answer.",
+        "약 6개월간 고소득자였는데 아무 설명 없이 대시보드가 비워졌고, 회사는 답하기 싫은 질문을 무시한다고 말한다."
+      ],
+      "text": "A high earner of about six months got the 'dash of death' with no explanation and says the company ignores the questions it does not want to answer.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6b0ca62d6d181a05aa9813c3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0ca62d6d181a05aa9813c3",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-micro1-b55a872a",
+      "companyId": "micro1",
+      "company": "micro1",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Passed the AI interview, then blocked at ID verification because I'm from Ukraine",
+      "titleI18n": [
+        "Passed the AI interview, then blocked at ID verification because I'm from Ukraine",
+        "AI 면접은 통과했지만 우크라이나 국적이라 신원 확인에서 막혔다"
+      ],
+      "summary": [
+        "After passing the AI interview for a Russian Bilingual Expert role and getting a certification email, the reviewer was refused at ID verification because Ukrainian documents are not supported.",
+        "러시아어 이중언어 전문가 직무의 AI 면접을 통과해 인증 메일까지 받았지만, 우크라이나 신분증은 지원되지 않는다며 신원 확인에서 막혔다고 말한다."
+      ],
+      "text": "After passing the AI interview for a Russian Bilingual Expert role and getting a certification email, the reviewer was refused at ID verification because Ukrainian documents are not supported.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6b0d70382db76201b55a872a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0d70382db76201b55a872a",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-6b07c88b",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Uncredited Audit Hours ($823.20) &…",
+      "titleI18n": [
+        "Uncredited Audit Hours ($823.20) &…",
+        "인정되지 않은 감사 시간($823.20) &…"
+      ],
+      "summary": [
+        "Only 7 of 35 audited hours for the September 2026 billing cycle were credited, leaving $823.20 unpaid after more than 45 days of follow-up.",
+        "2026년 9월 정산 주기에서 감사된 35시간 중 7시간만 인정돼 $823.20이 45일 넘게 미지급 상태라고 한다."
+      ],
+      "text": "Only 7 of 35 audited hours for the September 2026 billing cycle were credited, leaving $823.20 unpaid after more than 45 days of follow-up.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b07c88b4c4dbd3fabdee125",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b07c88b4c4dbd3fabdee125",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-turing-464444f4",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Problem with payment",
+      "titleI18n": [
+        "Problem with payment",
+        "보수 지급 문제"
+      ],
+      "summary": [
+        "Hired at an agreed $30 hourly rate, the contractor says Turing switched to per-task pay, then promised a follow-up payment that never came over two weeks.",
+        "시급 30달러로 계약했는데 Turing이 태스크당 정산으로 바꿨고, 지급하겠다고 한 뒤 2주 넘게 답도 보수도 없었다고 말한다."
+      ],
+      "text": "Hired at an agreed $30 hourly rate, the contractor says Turing switched to per-task pay, then promised a follow-up payment that never came over two weeks.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b06dc25905ef90c464444f4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b06dc25905ef90c464444f4",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-dataannotation-a584c017",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Listed jobs disappear after you log in",
+      "titleI18n": [
+        "Listed jobs disappear after you log in",
+        "로그인하면 올라와 있던 공고가 사라진다"
+      ],
+      "summary": [
+        "Roles advertised on the job board all led to 'no open projects' after sign-in, with no application form, which the reviewer calls misleading.",
+        "채용 게시판에 올라온 공고가 로그인하면 모두 '배정된 프로젝트 없음'으로 이어지고 지원서도 없다며 기만적이라고 말한다."
+      ],
+      "text": "Roles advertised on the job board all led to 'no open projects' after sign-in, with no application form, which the reviewer calls misleading.",
+      "topic": "eligibility",
+      "url": "https://www.trustpilot.com/reviews/6b0607bb0d7ffcaea584c017",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0607bb0d7ffcaea584c017",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-micro1-6b38b161",
+      "companyId": "micro1",
+      "company": "micro1",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This feels more like a data collection scam than a genuine interview",
+      "titleI18n": [
+        "This feels more like a data collection scam than a genuine interview",
+        "진짜 면접이라기보다 데이터 수집 사기 같다"
+      ],
+      "summary": [
+        "Suspects the AI interview is really harvesting how people think through scenarios in order to improve micro1's own models.",
+        "AI 면접이 지원자들의 사고 방식을 모아 자사 모델을 개선하려는 데이터 수집에 가깝다고 의심한다."
+      ],
+      "text": "Suspects the AI interview is really harvesting how people think through scenarios in order to improve micro1's own models.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b02cd86f2e21ca06b38b161",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b02cd86f2e21ca06b38b161",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-micro1-9afa73e9",
+      "companyId": "micro1",
+      "company": "micro1",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Didn't pay me despite getting the job done",
+      "titleI18n": [
+        "Didn't pay me despite getting the job done",
+        "일을 끝냈는데도 보수는 주지 않았다"
+      ],
+      "summary": [
+        "Was selected within 12 hours and completed an Expert AI Editor project, then was told he did not meet the 'passing score' and was not paid.",
+        "12시간 만에 선발돼 Expert AI 편집자 프로젝트를 마쳤는데, '합격 점수'에 못 미쳤다며 보수를 주지 않았다고 말한다."
+      ],
+      "text": "Was selected within 12 hours and completed an Expert AI Editor project, then was told he did not meet the 'passing score' and was not paid.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b00ad622558a8ae9afa73e9",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b00ad622558a8ae9afa73e9",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-alignerr-faf2194e",
+      "companyId": "alignerr",
+      "company": "Alignerr",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Removed all of sudden even with 90%+ acceptance work - no reason given",
+      "titleI18n": [
+        "Removed all of sudden even with 90%+ acceptance work - no reason given",
+        "작업 승인율 90%가 넘는데도 갑자기 제명, 사유 없음"
+      ],
+      "summary": [
+        "A contributor with a 90%+ task acceptance rate was removed from Alignerr with no warning or reason, and weeks of funds are on hold.",
+        "작업 승인율이 90%가 넘던 기여자가 경고도 사유도 없이 제명됐고, 몇 주치 자금도 보류 중이라고 말한다."
+      ],
+      "text": "A contributor with a 90%+ task acceptance rate was removed from Alignerr with no warning or reason, and weeks of funds are on hold.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6afedc3003bb2f0cfaf2194e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afedc3003bb2f0cfaf2194e",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-alignerr-656c3cc4",
+      "companyId": "alignerr",
+      "company": "Alignerr",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A scam, avoid at all cost",
+      "titleI18n": [
+        "A scam, avoid at all cost",
+        "사기, 무조건 피하라"
+      ],
+      "summary": [
+        "After passing the AI interview and starting the Code Behaviors project, the reviewer woke the next morning suspended with no explanation, appeal or pay for a full day's work.",
+        "AI 면접을 통과해 Code Behaviors 프로젝트를 시작하고 하루를 꼬박 일했는데, 다음 날 아무 설명도 이의 제기 절차도 없이 정지됐고 보수도 없었다고 말한다."
+      ],
+      "text": "After passing the AI interview and starting the Code Behaviors project, the reviewer woke the next morning suspended with no explanation, appeal or pay for a full day's work.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6afce6f87d8efa34656c3cc4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afce6f87d8efa34656c3cc4",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-turing-752c2052",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Full-on scam",
+      "titleI18n": [
+        "Full-on scam",
+        "완전한 사기"
+      ],
+      "summary": [
+        "A week after signing a contract the reviewer had no logins, pay access or task details, and says ten emails and Slack messages drew no reply.",
+        "계약 일주일 뒤에도 로그인 정보, 보수 접근 권한, 업무 내용을 받지 못했고 메일과 슬랙 메시지 열 통에 답이 없었다고 말한다."
+      ],
+      "text": "A week after signing a contract the reviewer had no logins, pay access or task details, and says ten emails and Slack messages drew no reply.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/reviews/6afc8460596e3de3752c2052",
+      "listingUrl": "https://www.trustpilot.com/reviews/6afc8460596e3de3752c2052",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-alignerr-e1233a9b",
+      "companyId": "alignerr",
+      "company": "Alignerr",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Suspending without any issue and also not paying what you worked",
+      "titleI18n": [
+        "Suspending without any issue and also not paying what you worked",
+        "문제없이 정지시키고 일한 대가도 주지 않는다"
+      ],
+      "summary": [
+        "Says workers are suspended mid-project, once half the work is done, without any reason, and not paid for the work.",
+        "프로젝트가 절반쯤 진행됐을 때 아무 이유 없이 작업자를 정지시키고 일한 대가도 주지 않는다고 말한다."
+      ],
+      "text": "Says workers are suspended mid-project, once half the work is done, without any reason, and not paid for the work.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6af51f7452c5079ce1233a9b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af51f7452c5079ce1233a9b",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-dataannotation-d858edd5",
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A cold and cheap place to work with no regards for the employee.",
+      "titleI18n": [
+        "A cold and cheap place to work with no regards for the employee.",
+        "직원을 배려하지 않는 차갑고 인색한 일터"
+      ],
+      "summary": [
+        "After two years of good work the dashboard was wiped of all projects with no explanation and emails asking whether it was an error went unanswered.",
+        "2년간 성실히 일했는데 아무 설명 없이 대시보드의 프로젝트가 모두 사라졌고, 오류인지 묻는 메일에도 답이 없었다고 말한다."
+      ],
+      "text": "After two years of good work the dashboard was wiped of all projects with no explanation and emails asking whether it was an error went unanswered.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6af221eb34544e2dd858edd5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af221eb34544e2dd858edd5",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-turing-2cd3241b",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I would give ZERO stars if i could",
+      "titleI18n": [
+        "I would give ZERO stars if i could",
+        "가능하면 0점을 주고 싶다"
+      ],
+      "summary": [
+        "Says repeated requests to delete profile data went unanswered for weeks and criticises the pay grades as terrible.",
+        "프로필 데이터 삭제를 여러 차례 요청했지만 몇 주째 답이 없었고 보수 등급도 형편없다고 말한다."
+      ],
+      "text": "Says repeated requests to delete profile data went unanswered for weeks and criticises the pay grades as terrible.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6af232db16c599572cd3241b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af232db16c599572cd3241b",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-alignerr-93621593",
+      "companyId": "alignerr",
+      "company": "Alignerr",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Deactivated with no details, 124 tracked hours unpaid",
+      "titleI18n": [
+        "Deactivated with no details, 124 tracked hours unpaid",
+        "설명 없이 비활성화, 추적된 124시간 미지급"
+      ],
+      "summary": [
+        "Flagged on 17 Sep 2026 with a one-line notice and deactivated the next day; seven weeks of emails brought only template replies and no pay for 124 tracked hours.",
+        "2026년 9월 17일 한 줄 통보로 표시된 뒤 다음 날 비활성화됐고, 7주간 메일을 보냈지만 형식적 답변뿐 124시간치 보수는 받지 못했다고 말한다."
+      ],
+      "text": "Flagged on 17 Sep 2026 with a one-line notice and deactivated the next day; seven weeks of emails brought only template replies and no pay for 124 tracked hours.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aeec8d367474fbf93621593",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aeec8d367474fbf93621593",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-mercor-6aed6f68",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Bought the Required Computer, Then the Project Was Paused Before I Could StartAccepted an offer",
+      "titleI18n": [
+        "Bought the Required Computer, Then the Project Was Paused Before I Could StartAccepted an offer",
+        "필수 컴퓨터를 구매했는데 시작 전에 프로젝트가 중단됐다 (오퍼 수락)"
+      ],
+      "summary": [
+        "A contributor accepted a Mercor offer for Project Odin, bought the specified Apple computer, then was told the client had paused the project from 5 Nov 2026 with no confirmed restart date.",
+        "지원자가 Mercor의 Project Odin 오퍼를 수락하고 지정된 애플 컴퓨터를 구매했는데, 이후 고객사가 2026년 11월 5일부터 프로젝트를 중단했고 재개일도 확정되지 않았다는 통보를 받았다."
+      ],
+      "text": "A contributor accepted a Mercor offer for Project Odin, bought the specified Apple computer, then was told the client had paused the project from 5 Nov 2026 with no confirmed restart date.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aed6f68ffb8e878c407ae7e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aed6f68ffb8e878c407ae7e",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-mercor-6aecea47",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I did some trial work for this company…",
+      "titleI18n": [
+        "I did some trial work for this company…",
+        "이 회사에서 시험 작업을 했는데…"
+      ],
+      "summary": [
+        "The reviewer did trial work, passed onboarding stages, then had the offer revoked and warns that a project can end even before it starts.",
+        "시험 작업을 하고 온보딩 단계를 통과했는데 오퍼가 취소됐다며, 프로젝트는 시작 전에도 끝날 수 있다고 경고한다."
+      ],
+      "text": "The reviewer did trial work, passed onboarding stages, then had the offer revoked and warns that a project can end even before it starts.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6aecea47ae4c679275cb83d3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aecea47ae4c679275cb83d3",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-2af5f542",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Worked 102 hours on Project Origami, paid for only 42",
+      "titleI18n": [
+        "Worked 102 hours on Project Origami, paid for only 42",
+        "Project Origami에서 102시간 일했는데 42시간분만 지급"
+      ],
+      "summary": [
+        "Worked 102 hours on Project Origami batches 3 and 4 and got $172 for 42 hours instead of $418 earned, calling CrowdGen a scam.",
+        "Project Origami 3·4차 배치에서 102시간을 일했는데, 받아야 할 418달러 대신 42시간분 172달러만 받았다며 CrowdGen을 사기라고 비난한다."
+      ],
+      "text": "Worked 102 hours on Project Origami batches 3 and 4 and got $172 for 42 hours instead of $418 earned, calling CrowdGen a scam.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6adba80c874a7bec2af5f542",
+      "listingUrl": "https://www.trustpilot.com/reviews/6adba80c874a7bec2af5f542",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-6aa2a4d5",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Corporate Wage Theft on Project Origami — 47 Hours Slashed to 9",
+      "titleI18n": [
+        "Corporate Wage Theft on Project Origami — 47 Hours Slashed to 9",
+        "Project Origami의 기업 임금 착취 — 47시간이 9시간으로 깎였다"
+      ],
+      "summary": [
+        "The reviewer worked 47 hours on Project Origami, then rules changed retroactively to a piece rate and only 9 hours were paid; the Maven platform kept freezing.",
+        "Project Origami에서 47시간 일했는데 규정이 소급 변경돼 건당 단가로 바뀌며 9시간분만 지급됐고, Maven 플랫폼은 계속 멈췄다고 한다."
+      ],
+      "text": "The reviewer worked 47 hours on Project Origami, then rules changed retroactively to a piece rate and only 9 hours were paid; the Maven platform kept freezing.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aa2a4d50499acdb7e48e82c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa2a4d50499acdb7e48e82c",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-7596c36c",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Blatant Wage Theft and Exploitation: Worked 62+ Hours on Project Origami, Paid for Just 4.85 Hours!",
+      "titleI18n": [
+        "Blatant Wage Theft and Exploitation: Worked 62+ Hours on Project Origami, Paid for Just 4.85 Hours!",
+        "노골적 임금 착취: Project Origami 62시간 넘게 일했는데 4.85시간분만 지급"
+      ],
+      "summary": [
+        "Worked 62 hours on 413 units under a $4.10/hour contract but was paid for only 4.85 hours, blaming constant freezing and latency in Appen's Maven tool.",
+        "시급 4.10달러 계약으로 413개 단위에 62시간을 작업했는데 4.85시간분만 지급됐고, Maven 도구의 잦은 멈춤과 지연 탓이라고 주장한다."
+      ],
+      "text": "Worked 62 hours on 413 units under a $4.10/hour contract but was paid for only 4.85 hours, blaming constant freezing and latency in Appen's Maven tool.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a9ecf672e987e5a7596c36c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a9ecf672e987e5a7596c36c",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-mercor-6a8ed45d",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My experience working on a project…",
+      "titleI18n": [
+        "My experience working on a project…",
+        "프로젝트에서 일한 경험…"
+      ],
+      "summary": [
+        "A contributor reports no live communication, training or clear task instructions, and being removed without a clear explanation as payment time approached.",
+        "작성자는 실시간 소통·교육·명확한 과제 설명이 없었고, 지급 시점이 다가오자 명확한 설명 없이 제거됐다고 말한다."
+      ],
+      "text": "A contributor reports no live communication, training or clear task instructions, and being removed without a clear explanation as payment time approached.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a8ed45d6d2aff6910e179cb",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a8ed45d6d2aff6910e179cb",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-turing-d315b482",
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Withdrawal withheld for 2+ months",
+      "titleI18n": [
+        "Withdrawal withheld for 2+ months",
+        "출금이 두 달 넘게 보류됐다"
+      ],
+      "summary": [
+        "A withdrawal requested on 8 June 2026 was still blocked on 8 August despite repeated follow-ups and promises of escalation.",
+        "2026년 6월 8일 요청한 출금이 후속 문의와 상급 이관 약속에도 8월 8일까지 막혀 있었다고 말한다."
+      ],
+      "text": "A withdrawal requested on 8 June 2026 was still blocked on 8 August despite repeated follow-ups and promises of escalation.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a76d70a822caac1d315b482",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a76d70a822caac1d315b482",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-appen-6a71a43c",
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "CrowdGen / Appen doesn't pay freelancers",
+      "titleI18n": [
+        "CrowdGen / Appen doesn't pay freelancers",
+        "CrowdGen / Appen은 프리랜서에게 돈을 주지 않는다"
+      ],
+      "summary": [
+        "After passing the qualification test, the reviewer completed 20 tasks on Project Sirius and reports unpaid work and unfair account termination.",
+        "자격 시험을 통과하고 Project Sirius에서 20개 과제를 마쳤지만 임금을 못 받고 부당하게 계정이 종료됐다고 주장한다."
+      ],
+      "text": "After passing the qualification test, the reviewer completed 20 tasks on Project Sirius and reports unpaid work and unfair account termination.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a71a43ca2bd5b193811fe2f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a71a43ca2bd5b193811fe2f",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-mercor-6a57fd5e",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "This is a scam",
+      "titleI18n": [
+        "This is a scam",
+        "이건 사기다"
+      ],
+      "summary": [
+        "The reviewer says training is unpaid with little guidance, 32 hours of work was cancelled before submission, and pay is effectively awful.",
+        "무급 교육에 안내도 거의 없었고 32시간 작업한 과제가 제출 전에 취소됐으며 실질 급여가 형편없다고 주장한다."
+      ],
+      "text": "The reviewer says training is unpaid with little guidance, 32 hours of work was cancelled before submission, and pay is effectively awful.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a57fd5ee054bc9ccc2b1646",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a57fd5ee054bc9ccc2b1646",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-labelbox-6a55a2e5",
+      "companyId": "labelbox",
+      "company": "Labelbox",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "HORRIBLE SERVICE - WHERE'S MY MONEY???",
+      "titleI18n": [
+        "HORRIBLE SERVICE - WHERE'S MY MONEY???",
+        "최악의 서비스 - 내 돈은 어디에???"
+      ],
+      "summary": [
+        "With a billing issue the reviewer could only talk to an AI chatbot and was ignored when escalating to a human; a good project pays well, but billing problems leave you \"cooked\".",
+        "정산 문제가 생기면 AI 챗봇과만 대화하게 되고 사람에게 연결하려 해도 무시당한다며, 좋은 프로젝트는 보수가 괜찮지만 정산이 꼬이면 끝장이라고 말한다."
+      ],
+      "text": "With a billing issue the reviewer could only talk to an AI chatbot and was ignored when escalating to a human; a good project pays well, but billing problems leave you \"cooked\".",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a55a2e53492a1d237a623a6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a55a2e53492a1d237a623a6",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-mercor-6a53bad8",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "If I could give this company minus 10…",
+      "titleI18n": [
+        "If I could give this company minus 10…",
+        "이 회사에 마이너스 10점을 줄 수 있다면…"
+      ],
+      "summary": [
+        "A candidate calls the treatment of their application unacceptable and says they will leave bad reviews.",
+        "지원자는 자신의 지원 과정에서 받은 처우를 용납할 수 없다며 부정적 리뷰를 남기겠다고 말한다."
+      ],
+      "text": "A candidate calls the treatment of their application unacceptable and says they will leave bad reviews.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a53bad8aaad5e841ef7831c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a53bad8aaad5e841ef7831c",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "tp-mercor-6a459c82",
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My recent interaction with Owen Wu of Mercor",
+      "titleI18n": [
+        "My recent interaction with Owen Wu of Mercor",
+        "Mercor의 Owen Wu와 최근 대화한 경험"
+      ],
+      "summary": [
+        "The reviewer describes a ten-minute Zoom call with Mercor staffer Owen Wu as condescending and dismissive.",
+        "작성자는 Mercor 직원 Owen Wu와의 10분 줌 통화가 거만하고 무성의했다고 전한다."
+      ],
+      "text": "The reviewer describes a ten-minute Zoom call with Mercor staffer Owen Wu as condescending and dismissive.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6a459c82d7acd9e762d9e9e4",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a459c82d7acd9e762d9e9e4",
+      "collectedAt": "2026-12-29"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 141,
+      "url": "https://www.g2.com/products/mercor/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 page (indexed snapshot, last updated 2026-11-27): 4.3/5 from 141 reviews, 137 in last 12 months; 5★53% 4★35% 3★8% 2★0% 1★2%."
+    },
+    {
+      "companyId": "mercor",
+      "company": "Mercor",
+      "platform": "Trustpilot",
+      "rating": 2.2,
+      "reviewCount": 8,
+      "url": "https://www.trustpilot.com/review/mercor.com",
+      "collectedAt": "2026-12-29",
+      "notes": "Trustpilot: 2.2/5 from 8 reviews; seven 2026-H2 reviews are all 1★ (talent side)."
+    },
+    {
+      "companyId": "surge-ai",
+      "company": "Surge AI",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 80,
+      "url": "https://www.g2.com/products/surge-ai/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 page: 4.3/5, 80 reviews (79 in last 12 months); 5★52% 4★43% 3★3% 2★0% 1★0%. G2 vendor directory shows 81 total reviews."
+    },
+    {
+      "companyId": "scale-ai",
+      "company": "Scale AI",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 24,
+      "url": "https://www.g2.com/sellers/scale-ai",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 seller aggregate: 4.5/5 from 24 reviews across Scale GenAI Platform (21 reviews, 4.6/5) and one other product. No Trustpilot profile found for Scale AI itself (scale.com is a different company)."
+    },
+    {
+      "companyId": "outlier",
+      "company": "Outlier",
+      "platform": "Trustpilot",
+      "rating": 3.9,
+      "reviewCount": 6101,
+      "url": "https://www.trustpilot.com/review/outlier.ai",
+      "collectedAt": "2026-12-29",
+      "notes": "Trustpilot: 3.9/5 from 6,101 reviews (5,942 in the current filter); page 1 reviews span 2026-12-24..29."
+    },
+    {
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "Trustpilot",
+      "rating": 1.3,
+      "reviewCount": 376,
+      "url": "https://www.trustpilot.com/review/appen.com",
+      "collectedAt": "2026-12-29",
+      "notes": "Trustpilot: 1.3/5 from 376 reviews (366 in filter); latest page is overwhelmingly 1★ payment complaints."
+    },
+    {
+      "companyId": "appen",
+      "company": "Appen",
+      "platform": "G2",
+      "rating": 4.2,
+      "reviewCount": 35,
+      "url": "https://www.g2.com/products/appen/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2: 4.2/5, 35 reviews (3 in last 12 months); 5★48% 4★40% 3★8% 2★2% 1★0%."
+    },
+    {
+      "companyId": "labelbox",
+      "company": "Labelbox",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 48,
+      "url": "https://www.g2.com/products/labelbox/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2: 4.5/5, 48 reviews (1 in last 12 months); 5★72% 4★20% 3★4% 2★0% 1★2%."
+    },
+    {
+      "companyId": "labelbox",
+      "company": "Labelbox",
+      "platform": "Trustpilot",
+      "rating": 3.2,
+      "reviewCount": 5,
+      "url": "https://www.trustpilot.com/review/labelbox.com",
+      "collectedAt": "2026-12-29",
+      "notes": "Trustpilot: 3.2/5 from 5 reviews (worker-side)."
+    },
+    {
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "Trustpilot",
+      "rating": 3.4,
+      "reviewCount": 244,
+      "url": "https://www.trustpilot.com/review/turing.com",
+      "collectedAt": "2026-12-29",
+      "notes": "Trustpilot: 3.4/5 from 244 reviews (237 in filter)."
+    },
+    {
+      "companyId": "turing",
+      "company": "Turing",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 23,
+      "url": "https://www.g2.com/sellers/turing",
+      "collectedAt": "2026-12-29",
+      "notes": "G2 seller aggregate: 4.3/5 from 23 reviews (Turing.com 20, Turing Services 3); 5★56% 4★39% 3★4%."
+    },
+    {
+      "companyId": "micro1",
+      "company": "micro1",
+      "platform": "Trustpilot",
+      "rating": 4.7,
+      "reviewCount": 11668,
+      "url": "https://www.trustpilot.com/review/micro1.ai",
+      "collectedAt": "2026-12-29",
+      "notes": "Trustpilot: 4.7/5 from 11,668 reviews (11,232 in filter); mostly 5★ AI-interview reviews."
+    },
+    {
+      "companyId": "alignerr",
+      "company": "Alignerr",
+      "platform": "Trustpilot",
+      "rating": 4.5,
+      "reviewCount": 3303,
+      "url": "https://www.trustpilot.com/review/alignerr.com",
+      "collectedAt": "2026-12-29",
+      "notes": "Trustpilot: 4.5/5 from 3,303 reviews (3,250 in filter); Labelbox's expert platform."
+    },
+    {
+      "companyId": "dataannotation",
+      "company": "DataAnnotation",
+      "platform": "Trustpilot",
+      "rating": 3.6,
+      "reviewCount": 2017,
+      "url": "https://www.trustpilot.com/review/dataannotation.tech",
+      "collectedAt": "2026-12-29",
+      "notes": "Trustpilot: 3.6/5 from 2,017 reviews (1,990 in filter); page 1 is dominated by December 1-2★ bans and payment holds."
+    },
+    {
+      "companyId": "snorkel-ai",
+      "company": "Snorkel AI",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 11,
+      "url": "https://www.g2.com/products/snorkel-ai/reviews",
+      "collectedAt": "2026-12-29",
+      "notes": "G2: 4.3/5, 11 reviews (11 in last 12 months); no Trustpilot reviews (snorkel.ai profile shows 0)."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-29",
+    "pages": [],
+    "counts": {
+      "outlier": 15,
+      "alignerr": 5,
+      "micro1": 7,
+      "dataannotation": 12,
+      "appen": 9,
+      "turing": 7,
+      "mercor": 6,
+      "labelbox": 1
+    }
+  },
+  "brandLogos": {
+    "hud": "/brand/agent-mochi.webp",
+    "mercor": "",
+    "surge-ai": "",
+    "scale-ai": "",
+    "outlier": "",
+    "appen": "",
+    "labelbox": "",
+    "turing": "",
+    "micro1": "",
+    "alignerr": "",
+    "dataannotation": "",
+    "snorkel-ai": ""
+  },
+  "names": {
+    "hud": "HUD",
+    "mercor": "Mercor",
+    "surge-ai": "Surge AI",
+    "scale-ai": "Scale AI",
+    "outlier": "Outlier",
+    "appen": "Appen",
+    "labelbox": "Labelbox",
+    "turing": "Turing",
+    "micro1": "micro1",
+    "alignerr": "Alignerr",
+    "dataannotation": "DataAnnotation",
+    "snorkel-ai": "Snorkel AI"
+  },
+  "profiles": {
+    "hud": {
+      "model": [
+        "AI training data marketplace & RL environment / agent evaluation platform",
+        "AI 학습 데이터 마켓플레이스·RL 환경/에이전트 평가 플랫폼"
+      ],
+      "price": [
+        "From No subscription (credits from $10)",
+        "시작가 No subscription (credits from $10)"
+      ],
+      "priceUrl": "https://docs.hud.ai/platform/billing.md",
+      "difference": [
+        "HUD sells a platform for building, running, evaluating and QA-ing reinforcement-learning (RL) environments and tasksets for AI agents, plus DataVendor, a marketplace where companies license proprietary data and builders sell RL environments and tasksets to AI labs.",
+        "HUD는 AI 에이전트용 강화학습(RL) 환경과 태스크셋을 만들고 실행·평가·QA하는 플랫폼을 팔고, 기업이 자체 데이터를 AI 랩에 라이선싱하거나 빌더가 RL 환경·태스크셋을 판매하는 마켓플레이스 DataVendor를 함께 운영합니다."
+      ]
+    }
+  },
+  "ownId": "hud"
+}

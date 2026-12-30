@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "brand": "HUD",
+    "role": "Product Manager, Platform",
+    "roleKo": "플랫폼 프로덕트 매니저",
+    "updatedAt": "2026-12-29",
+    "roleFocus": [
+      {
+        "en": "Own the marketplace lifecycle: vendor onboarding, submissions, quality feedback and offerings",
+        "ko": "벤더 온보딩·제출·품질 피드백·등록 상품까지 마켓플레이스 제품 수명주기 총괄"
+      },
+      {
+        "en": "Help research teams discover, assess and access environments and training data",
+        "ko": "리서치 팀이 환경과 학습 데이터를 찾고 평가하고 쓰도록 개선"
+      },
+      {
+        "en": "Turn manual marketplace processes into reliable platform workflows",
+        "ko": "수작업 마켓 절차를 믿을 수 있는 플랫폼 흐름으로 전환"
+      },
+      {
+        "en": "Track marketplace health, adoption and user experience with product data",
+        "ko": "제품 데이터로 마켓 건강도·도입률·사용자 경험을 측정"
+      }
+    ],
+    "facts": [
+      {
+        "en": "HUD's homepage claims 4,831,034 task runs, 13,764 environments built and 22,297,355 inference calls; Y Combinator lists over 50 businesses using HUD.",
+        "ko": "HUD 홈페이지는 태스크 실행 4,831,034건, 구축 환경 13,764개, 추론 호출 22,297,355건을 내세우고, YC는 HUD를 쓰는 기업이 50곳 넘는다고 소개합니다."
+      },
+      {
+        "en": "Pricing lives only in the docs: hud.ai/pricing returns 404, and the docs list Pay as you go, Pro at $50/mo and Enterprise custom, with prepaid credits from $10.",
+        "ko": "요금제는 문서에만 있습니다. hud.ai/pricing은 404이고, 문서에는 Pay as you go, 월 $50 Pro, 별도 협의 Enterprise가 있으며 크레딧은 최소 $10부터 선불입니다."
+      },
+      {
+        "en": "Vaneform estimates 83,460 visits to hud.ai in November 2026, up 58.01% from 52,820 in October, with 60.9% from the United States.",
+        "ko": "Vaneform 추정으로 hud.ai는 2026년 11월 방문 83,460회로 10월 52,820회보다 58.01% 늘었고, 60.9%가 미국에서 왔습니다."
+      },
+      {
+        "en": "An independent map of 39 RL-environment vendors (Reddit, Nov 2026) found only two publish a price, and HUD is one of them.",
+        "ko": "39개 RL 환경 벤더를 정리한 독립 시장 지도(레딧, 2026년 11월)에 따르면 가격을 공개한 곳은 두 곳뿐이고 HUD가 그중 하나입니다."
+      },
+      {
+        "en": "Anchor Terminal first graded HUD 55.8/100 (grade C) on 24 Dec 2026: reliability 42/100, payments and pricing 25/100, no status page, SLA or changelog.",
+        "ko": "앵커터미널은 2026년 12월 24일 HUD에 55.8/100(C등급)을 줬습니다. 신뢰성 42/100, 결제·가격 25/100이며 상태 페이지·SLA·변경 로그가 없습니다."
+      }
+    ]
+  }
+}

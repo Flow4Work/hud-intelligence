@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://jobs.ashbyhq.com/hud/ed3cca5d-1662-4312-9756-8cb61d63d4cf",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "vendor_onboarding_started",
+      "Vendor opens the onboarding checklist for the first time",
+      "client",
+      "vendor_id,source,cohort"
+    ],
+    [
+      "vendor_onboarding_step_completed",
+      "Vendor completes one onboarding step",
+      "client",
+      "vendor_id,step_name,step_index"
+    ],
+    [
+      "vendor_onboarding_completed",
+      "Vendor finishes onboarding and reaches the submission screen",
+      "server",
+      "vendor_id,days_since_start"
+    ],
+    [
+      "submission_created",
+      "Vendor submits an environment or training dataset for review",
+      "server",
+      "vendor_id,asset_type,domain"
+    ],
+    [
+      "submission_review_started",
+      "Reviewer opens a submission for quality review",
+      "server",
+      "submission_id,reviewer_id"
+    ],
+    [
+      "submission_quality_feedback_sent",
+      "Scored feedback rubric is delivered to the vendor",
+      "server",
+      "submission_id,score,verdict"
+    ],
+    [
+      "submission_resubmitted",
+      "Vendor resubmits after receiving feedback",
+      "server",
+      "submission_id,revision_number,days_since_feedback"
+    ],
+    [
+      "listing_published",
+      "Approved asset goes live on the marketplace",
+      "server",
+      "asset_id,asset_type,domain"
+    ],
+    [
+      "buyer_search_performed",
+      "Research team runs a catalog search",
+      "client",
+      "query,domain,filters_applied,result_count"
+    ],
+    [
+      "asset_assessed",
+      "Research team opens an asset detail page or eval report",
+      "client",
+      "asset_id,buyer_org"
+    ],
+    [
+      "access_requested",
+      "Research team requests access to an asset",
+      "server",
+      "asset_id,buyer_org,request_type"
+    ],
+    [
+      "access_granted",
+      "Vendor approves access for a research team",
+      "server",
+      "asset_id,buyer_org,days_to_grant"
+    ]
+  ]
+}
