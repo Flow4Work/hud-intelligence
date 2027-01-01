@@ -1,86 +1,37 @@
 {
-  "collectedAt": "2026-12-29",
-  "source": "Google Trends",
-  "sourceUrl": "https://trends.google.com/trends/explore",
-  "geo": "Worldwide",
-  "title": {
-    "en": "Newly Emerging AI Data Marketplace Searches",
-    "ko": "새로 떠오르는 AI 데이터 마켓 검색어"
-  },
-  "window": {
-    "last": [
-      "2026-11-29",
-      "2026-12-28"
-    ],
-    "prev": [
-      "2026-10-30",
-      "2026-11-28"
-    ]
-  },
-  "metric": "Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day average",
-  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 최근 60일 최고치=100), 30일 평균",
-  "tested": 340,
-  "note": "Google Trends daily search interest, worldwide, English queries, one 5-keyword joint run (Sep 29 - Dec 29, 2026 series; each query indexed to its 60-day peak = 100). Average of the last 30 complete days (Nov 29 - Dec 28, 2026) vs the previous 30 days (Oct 30 - Nov 28, 2026). 340 queries were checked around what HUD runs - a marketplace and platform where data vendors and domain experts sell RL environments and training data to AI labs, and where labs and research teams buy it - plus rising related-query sweeps. Most established AI-data and agent-eval head terms were flat or down over the Christmas window, while one new cluster of buying-and-selling intent climbed and held for three straight weeks in December: AI data buyers (+336.2%), how to sell data to AI (+293.1%), AI procurement tools (+289.3%), sell data to AI (+228.6%) and AI data procurement (+151.2%). Low-volume queries that only start from a Dec 11 sampling break (e.g. sell your data to AI, domain expert AI, scale AI alternative) and AI model-name or year-planning terms were dropped.",
-  "fields": [
+  "fields": [],
+  "title": { "en": "AI data platform opportunities", "ko": "AI 데이터 플랫폼 기회" },
+  "priorities": [
     {
-      "id": "field-1",
-      "query": "ai data buyers",
-      "en": "AI data buyers",
-      "ko": "AI 데이터 구매자",
-      "shortEn": "AI data buyers",
-      "shortKo": "AI 데이터 구매자",
-      "prev": 9.93,
-      "last": 43.33,
-      "growth": 336.2,
-      "breakout": false
+      "id": "desktop-benchmarks",
+      "label": { "en": "Computer use benchmark", "ko": "컴퓨터 조작 벤치마크" },
+      "action": { "en": "Let buyers replay desktop and browser tasks.", "ko": "구매자가 데스크톱·브라우저 과제를 재현하게 합니다." },
+      "search": {
+        "prior": 3,
+        "recent": 5,
+        "month": "2026-12",
+        "url": "https://trends.google.com/explore?q=rl%2520environments%2Cagent%2520evals%2Cterminal%2520bench%2Ccomputer%2520use%2520benchmark%2Cbrowsergym&date=all"
+      }
     },
     {
-      "id": "field-2",
-      "query": "how to sell data to ai",
-      "en": "How to sell data to AI",
-      "ko": "AI에 데이터 파는 법",
-      "shortEn": "How to sell data to AI",
-      "shortKo": "데이터 파는 법",
-      "prev": 11.03,
-      "last": 43.37,
-      "growth": 293.1,
-      "breakout": false
+      "id": "grader-calibration",
+      "label": { "en": "Grader calibration", "ko": "자동 채점 기준 조정" },
+      "action": { "en": "Show vendors which rubric check failed.", "ko": "공급자에게 어떤 채점 항목에서 실패했는지 보여 줍니다." }
     },
     {
-      "id": "field-3",
-      "query": "ai procurement tools",
-      "en": "AI procurement tools",
-      "ko": "AI 조달 도구",
-      "shortEn": "AI buying tools",
-      "shortKo": "AI 조달 도구",
-      "prev": 11.5,
-      "last": 44.77,
-      "growth": 289.3,
-      "breakout": false
+      "id": "environment-reliability",
+      "label": { "en": "RL sandbox reliability", "ko": "강화학습 샌드박스 안정성" },
+      "action": { "en": "Run a clean setup check before submission.", "ko": "제출 전 깨끗한 환경에서 실행 여부를 점검합니다." }
     },
     {
-      "id": "field-4",
-      "query": "sell data to ai",
-      "en": "Sell data to AI",
-      "ko": "AI에 데이터 판매",
-      "shortEn": "Sell data to AI",
-      "shortKo": "AI에 데이터 판매",
-      "prev": 13.63,
-      "last": 44.8,
-      "growth": 228.6,
-      "breakout": false
+      "id": "interoperability",
+      "label": { "en": "Agent trace portability", "ko": "에이전트 실행 기록 호환" },
+      "action": { "en": "Import traces from external eval harnesses.", "ko": "외부 에이전트 평가 도구에서 실행 기록을 가져옵니다." }
     },
     {
-      "id": "field-5",
-      "query": "ai data procurement",
-      "en": "AI data procurement",
-      "ko": "AI 데이터 조달",
-      "shortEn": "AI data buying",
-      "shortKo": "AI 데이터 조달",
-      "prev": 18.83,
-      "last": 47.3,
-      "growth": 151.2,
-      "breakout": false
+      "id": "data-licensing",
+      "label": { "en": "Training data usage rights", "ko": "학습 데이터 사용 권리" },
+      "action": { "en": "Show usage and resale rights before sampling.", "ko": "샘플을 열기 전에 사용·재판매 권리를 보여 줍니다." }
     }
   ]
 }
